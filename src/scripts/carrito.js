@@ -37,6 +37,7 @@ export function montarCarrito() {
 
   const base = (document.documentElement.dataset.base || "/").replace(/\/?$/, "/");
   const whatsapp = panel.dataset.whatsapp || "";
+  const beneficios = panel.dataset.beneficios || "";
   const fondo = document.getElementById("carritoFondo");
   const globo = document.querySelector(".carrito-globo");
 
@@ -193,6 +194,12 @@ export function montarCarrito() {
           ${totales.estimado && totales.porCotizar
             ? `<p class="carrito-nota">Más ${totales.porCotizar} ${totales.porCotizar === 1 ? "artículo" : "artículos"} sin precio en la web: te lo cotizamos por WhatsApp.</p>`
             : ""}
+          ${beneficios ? `<a class="carrito-gancho" href="${beneficios}" target="_blank" rel="noopener">
+            <span class="carrito-gancho-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span>
+            <span><strong>Juega y gana hasta 5 % de descuento</strong>
+            <small>Regístrate en Beneficios P1000 y usa tu premio en esta compra o la siguiente.</small></span>
+            <span class="carrito-gancho-flecha" aria-hidden="true">→</span>
+          </a>` : ""}
           <button type="submit" class="btn btn-turquesa carrito-enviar">
             Enviar pedido por WhatsApp
           </button>

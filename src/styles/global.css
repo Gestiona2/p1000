@@ -1807,3 +1807,16 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .rail-item img { width: 100%; height: auto; }
   .rail-texto { padding: 8px 10px 10px; }
 }
+
+/* Acceso a Beneficios P1000 (Gancho) antes de enviar el pedido */
+.carrito-gancho {
+  display: flex; align-items: center; gap: 12px; margin: 4px 0 12px; padding: 12px 14px;
+  background: #FBB73E; color: #032F53; border-radius: var(--radio); text-decoration: none;
+  transition: transform .15s ease, background-color .15s ease;
+}
+.carrito-gancho:hover { background: #f9a915; transform: translateY(-1px); }
+.carrito-gancho:focus-visible { outline: 3px solid #032F53; outline-offset: 2px; }
+.carrito-gancho strong { display: block; font-size: .95rem; line-height: 1.25; }
+.carrito-gancho small { display: block; font-size: .8rem; line-height: 1.35; margin-top: 2px; }
+.carrito-gancho-icono { display: flex; flex: none; }
+.carrito-gancho-flecha { margin-left: auto; font-weight: 700; font-size: 1.2rem; }

@@ -58,3 +58,8 @@
 - [ ] Cambiar `site` en `astro.config.mjs` por el dominio real.
 - [ ] Elegir hosting y crear el repositorio del sitio con su remoto.
 - [ ] Escribir `AGENTS.md` y `TUTORIAL.md` del sitio antes de entregar.
+
+## Decisiones 2026-12-08
+- Perfumes: originales (confirmado por el dueño). Margen objetivo $20–35 mil por unidad.
+- Domicilio: no incluido; gratis desde 3 productos.
+- Ruleta 2/3/5 % con captura de datos autorizada (Ley 1581) → se envía a Gancho. **Pendiente:** cómo recibe Gancho los datos (URL/endpoint, llave, campos).
