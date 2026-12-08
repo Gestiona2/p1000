@@ -47,6 +47,7 @@ const titulo = `${categoria.nombre} · P1000`;
       </div>
 
       {lista.length > 0 && (
+        <>
         <div class="barra-busqueda">
           <label class="campo-busqueda">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -60,15 +61,48 @@ const titulo = `${categoria.nombre} · P1000`;
               aria-label={`Buscar productos en ${categoria.nombre}`}
             />
           </label>
-          {grupos.map((g) => (
-            <div class="chips-sub" role="group" aria-label={`Filtrar por ${g.grupo.toLowerCase()}`} data-grupo={g.grupo}>
-              <span class="chips-titulo">{g.grupo}</span>
-              <button type="button" class="chip activa" data-sub="" aria-pressed="true">Todo</button>
-              {g.opciones.map((s) => <button type="button" class="chip" data-sub={s.slug} aria-pressed="false">{s.nombre}</button>)}
+          {grupos.length > 0 && (
+            <button type="button" class="filtros-abrir" id="filtrosAbrir" aria-controls="filtrosHoja" aria-expanded="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"></path></svg>
+              Filtros <span class="filtros-num" id="filtrosNum" hidden>0</span>
+            </button>
+          )}
+        {grupos.length > 0 && (
+          <div class="filtros-fondo" id="filtrosFondo" hidden></div>
+        )}
+        {grupos.length > 0 && (
+          <div class="filtros-hoja" id="filtrosHoja" role="dialog" aria-label="Filtros" data-abierta="false">
+            <div class="filtros-hoja-cabeza">
+              <strong>Filtros</strong>
+              <button type="button" class="filtros-cerrar" id="filtrosCerrar" aria-label="Cerrar filtros">✕</button>
             </div>
-          ))}
+            <div class="filtros-grupos">
+              {grupos.map((g) => (
+                <div class="filtro" data-grupo={g.grupo}>
+                  <button type="button" class="filtro-boton" aria-expanded="false">
+                    <span class="filtro-nombre">{g.grupo}</span>
+                    <span class="filtro-valor">Todo</span>
+                    <svg class="filtro-flecha" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  <div class="filtro-opciones" role="group" aria-label={`Filtrar por ${g.grupo.toLowerCase()}`}>
+                    <button type="button" class="chip activa" data-sub="" aria-pressed="true">Todo</button>
+                    {g.opciones.map((s) => <button type="button" class="chip" data-sub={s.slug} aria-pressed="false">{s.nombre}</button>)}
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div class="filtros-hoja-pie">
+              <button type="button" class="btn-limpiar" data-limpiar>Limpiar</button>
+              <button type="button" class="btn btn-azul" id="filtrosVer">Ver resultados</button>
+            </div>
+          </div>
+        )}
+        </div>
+        <div class="filtros-estado">
+          <div class="filtros-activos" id="filtrosActivos"></div>
           <span class="contador" id="contador">{lista.length} referencias</span>
         </div>
+        </>
       )}
     </div>
   </header>
@@ -114,19 +148,103 @@ const titulo = `${categoria.nombre} · P1000`;
     if (!input || !grid) return;
 
     var elegidos = {};
-    Array.prototype.slice.call(document.querySelectorAll(".chips-sub")).forEach(function (grupo) {
-      var chips = Array.prototype.slice.call(grupo.querySelectorAll(".chip"));
-      chips.forEach(function (chip) {
+    var hoja = document.getElementById("filtrosHoja");
+    var fondo = document.getElementById("filtrosFondo");
+    var abrirBtn = document.getElementById("filtrosAbrir");
+    var activos = document.getElementById("filtrosActivos");
+    var num = document.getElementById("filtrosNum");
+    var verBtn = document.getElementById("filtrosVer");
+    var filtros = Array.prototype.slice.call(document.querySelectorAll(".filtro"));
+    var esCelular = function () { return window.matchMedia("(max-width: 760px)").matches; };
+
+    function cerrarMenus(excepto) {
+      filtros.forEach(function (f) {
+        if (f === excepto) return;
+        f.classList.remove("abierto");
+        f.querySelector(".filtro-boton").setAttribute("aria-expanded", "false");
+      });
+    }
+    function abrirHoja(abrir) {
+      if (!hoja) return;
+      hoja.dataset.abierta = abrir ? "true" : "false";
+      fondo.hidden = !abrir;
+      abrirBtn.setAttribute("aria-expanded", abrir ? "true" : "false");
+      document.body.classList.toggle("sin-scroll", abrir);
+    }
+    function elegir(grupo, sub) {
+      if (sub) elegidos[grupo] = sub; else delete elegidos[grupo];
+      filtros.forEach(function (f) {
+        if (f.dataset.grupo !== grupo) return;
+        var nombre = "Todo";
+        f.querySelectorAll(".chip").forEach(function (c) {
+          var si = c.dataset.sub === (sub || "");
+          c.classList.toggle("activa", si);
+          c.setAttribute("aria-pressed", si ? "true" : "false");
+          if (si && sub) nombre = c.textContent;
+        });
+        f.querySelector(".filtro-valor").textContent = nombre;
+        f.classList.toggle("con-valor", !!sub);
+      });
+      pintarActivos();
+      filtrar();
+    }
+    function pintarActivos() {
+      var claves = Object.keys(elegidos);
+      if (num) { num.textContent = claves.length; num.hidden = claves.length === 0; }
+      if (!activos) return;
+      activos.innerHTML = "";
+      claves.forEach(function (g) {
+        var chip = document.querySelector('.filtro[data-grupo="' + g + '"] .chip[data-sub="' + elegidos[g] + '"]');
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "filtro-activo";
+        b.setAttribute("aria-label", "Quitar filtro " + (chip ? chip.textContent : ""));
+        b.innerHTML = "<span></span><span aria-hidden='true'>✕</span>";
+        b.firstChild.textContent = chip ? chip.textContent : elegidos[g];
+        b.addEventListener("click", function () { elegir(g, ""); });
+        activos.appendChild(b);
+      });
+      if (claves.length > 1) {
+        var l = document.createElement("button");
+        l.type = "button";
+        l.className = "btn-limpiar";
+        l.textContent = "Limpiar todo";
+        l.addEventListener("click", limpiar);
+        activos.appendChild(l);
+      }
+    }
+    function limpiar() {
+      Object.keys(elegidos).forEach(function (g) { elegir(g, ""); });
+    }
+    filtros.forEach(function (f) {
+      var boton = f.querySelector(".filtro-boton");
+      boton.addEventListener("click", function () {
+        if (esCelular()) return;
+        var abrir = !f.classList.contains("abierto");
+        cerrarMenus(f);
+        f.classList.toggle("abierto", abrir);
+        boton.setAttribute("aria-expanded", abrir ? "true" : "false");
+      });
+      f.querySelectorAll(".chip").forEach(function (chip) {
         chip.addEventListener("click", function () {
-          elegidos[grupo.dataset.grupo] = chip.dataset.sub;
-          chips.forEach(function (c) {
-            c.classList.toggle("activa", c === chip);
-            c.setAttribute("aria-pressed", c === chip ? "true" : "false");
-          });
-          filtrar();
+          elegir(f.dataset.grupo, chip.dataset.sub);
+          if (!esCelular()) cerrarMenus();
         });
       });
     });
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest || !e.target.closest(".filtro")) cerrarMenus();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { cerrarMenus(); abrirHoja(false); }
+    });
+    if (abrirBtn) abrirBtn.addEventListener("click", function () { abrirHoja(true); });
+    if (fondo) fondo.addEventListener("click", function () { abrirHoja(false); });
+    var cerrarBtn = document.getElementById("filtrosCerrar");
+    if (cerrarBtn) cerrarBtn.addEventListener("click", function () { abrirHoja(false); });
+    if (verBtn) verBtn.addEventListener("click", function () { abrirHoja(false); });
+    document.querySelectorAll("[data-limpiar]").forEach(function (b) { b.addEventListener("click", limpiar); });
+
     function cumpleFiltros(tarjeta) {
       var subs = " " + (tarjeta.dataset.sub || "") + " ";
       return Object.keys(elegidos).every(function (g) {
@@ -159,6 +277,7 @@ const titulo = `${categoria.nombre} · P1000`;
       verMasCaja.hidden = faltan <= 0;
       if (faltan > 0) verMas.textContent = "Ver " + Math.min(faltan, TANDA) + " más (quedan " + faltan + ")";
       contador.textContent = visibles + (visibles === 1 ? " referencia" : " referencias");
+      if (verBtn) verBtn.textContent = visibles ? "Ver " + visibles + (visibles === 1 ? " resultado" : " resultados") : "Sin resultados";
       vacio.hidden = visibles !== 0;
       grid.hidden = visibles === 0;
     }
