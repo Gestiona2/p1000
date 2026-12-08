@@ -49,6 +49,8 @@ export function montarCarrito() {
   const colorPar = document.getElementById("parColor");
 
   let productoModal = null;
+  // En celular el pedido se ve en dos pestañas: productos y datos.
+  let pestana = "productos";
   let focoModal = null;
   let overflowPrevio = "";
 
@@ -79,6 +81,7 @@ export function montarCarrito() {
     const previos = leerFormulario();
 
     if (lineas.length === 0) {
+      pestana = "productos";
       cuerpo.innerHTML = `
         <div class="carrito-vacio">
           <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
@@ -91,7 +94,20 @@ export function montarCarrito() {
       return;
     }
 
+    const unidades = p.unidades();
+    const resumen = `${unidades} ${unidades === 1 ? "artículo" : "artículos"}`;
     cuerpo.innerHTML = `
+      <div class="carrito-pestanas" role="tablist" aria-label="Pasos del pedido">
+        <button type="button" role="tab" data-pestana="productos" aria-selected="${pestana === "productos"}">
+          <b>1</b> Productos <span class="carrito-pestana-num">${unidades}</span>
+        </button>
+        <button type="button" role="tab" data-pestana="datos" aria-selected="${pestana === "datos"}">
+          <b>2</b> Tus datos y envío
+        </button>
+      </div>
+      <div class="carrito-columnas" data-activa="${pestana}">
+      <section class="carrito-col carrito-col-productos" aria-label="Productos del pedido">
+      <h3 class="carrito-col-titulo">Productos <span>${resumen}</span></h3>
       <div class="carrito-lista">
         ${lineas
           .map(
@@ -128,8 +144,13 @@ export function montarCarrito() {
           )
           .join("")}
       </div>
+      <button type="button" class="btn btn-azul carrito-seguir" data-pestana="datos">
+        Continuar con mis datos →
+      </button>
+      </section>
 
-      <form class="carrito-datos" id="formPedido" novalidate>
+      <form class="carrito-col carrito-datos" id="formPedido" novalidate>
+        <button type="button" class="carrito-volver" data-pestana="productos">← Ver mis productos (${resumen})</button>
         <h3>Datos de contacto</h3>
         <label>Nombre y apellido
           <input name="nombre" required autocomplete="name" placeholder="Ana Gómez" value="${escapar(previos.nombre || "")}">
@@ -170,7 +191,8 @@ export function montarCarrito() {
             disponibilidad y entrega antes de cerrar la compra.
           </p>
         </div>
-      </form>`;
+      </form>
+      </div>`;
 
     cuerpo.querySelector("#formPedido").addEventListener("submit", enviarPedido);
     cuerpo.querySelector("#formPedido").addEventListener("input", (evento) => {
@@ -186,6 +208,7 @@ export function montarCarrito() {
     const pendientes = pedido.faltantes();
     if (pendientes.length > 0) {
       const falta = pendientes[0];
+      cambiarPestana("productos");
       avisar(
         `Falta ${falta.faltaTalla ? "la talla" : "el color"} del par ${falta.numero} de ${falta.titulo}. Quítalo y agrégalo de nuevo.`
       );
@@ -210,6 +233,27 @@ export function montarCarrito() {
     window.open(enlaceWhatsApp(whatsapp, mensaje), "_blank", "noopener");
     avisar("Pedido enviado. Revisa WhatsApp.");
   }
+
+  function cambiarPestana(nueva) {
+    pestana = nueva;
+    const columnas = cuerpo.querySelector(".carrito-columnas");
+    if (!columnas) return;
+    columnas.dataset.activa = nueva;
+    cuerpo.querySelectorAll("[role=tab]").forEach((tab) => {
+      tab.setAttribute("aria-selected", String(tab.dataset.pestana === nueva));
+    });
+    cuerpo.scrollTop = 0;
+    columnas.querySelectorAll(".carrito-col").forEach((col) => { col.scrollTop = 0; });
+  }
+
+  cuerpo.addEventListener("click", (evento) => {
+    const boton = evento.target.closest("[data-pestana]");
+    if (!boton) return;
+    cambiarPestana(boton.dataset.pestana);
+    if (boton.dataset.pestana === "datos") {
+      cuerpo.querySelector("#formPedido [name=nombre]")?.focus({ preventScroll: true });
+    }
+  });
 
   function opcionesColor(producto) {
     const lista = Array.isArray(producto?.colores)
