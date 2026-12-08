@@ -21,7 +21,6 @@ const ordenadas = [...categorias].sort((a, b) => a.orden - b.orden);
 const activas = ordenadas.filter((c) => c.activo);
 const visibles = productos.filter((p) => p.stock !== false && catalogosDe(p).some((s) => activas.some((c) => c.slug === s)));
 const conteo = (slug) => visibles.filter((p) => enCatalogo(p, slug)).length;
-const fotoDe = (slug) => visibles.find((p) => enCatalogo(p, slug))?.imagenes?.[0];
 
 const flash = visibles.filter((p) => promoVigente(p));
 const ofertas = visibles.filter((p) => oferta(p).descuento).sort((a, b) => oferta(b).ahorro - oferta(a).ahorro);
@@ -82,14 +81,13 @@ const colores = ["azul", "turquesa", "amarillo", "azul-2", "tinta"];
     <div class="rail-catalogos">
       {ordenadas.map((c, i) => {
         const n = conteo(c.slug);
-        const foto = fotoDe(c.slug);
         return (
           <a href={`/${c.slug}`} class={`rail-item fondo-${colores[i % colores.length]}`}>
             <span class="rail-texto">
               <strong>{c.corto}</strong>
               <small>{n > 0 ? `${n} referencias` : "Próximamente"}</small>
             </span>
-            {foto ? <img src={foto} alt="" width="160" height="160" loading="lazy" /> : <img class="rail-svg" src={c.imagen} alt="" width="160" height="160" loading="lazy" />}
+            <img class="rail-foto" src={c.imagen} alt="" width="1200" height="800" loading="lazy" />
           </a>
         );
       })}

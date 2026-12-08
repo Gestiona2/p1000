@@ -36,9 +36,15 @@ const titulo = `${categoria.nombre} · P1000`;
         <span>/</span>
         <span>{categoria.nombre}</span>
       </nav>
-      <span class="eyebrow">Catálogo</span>
-      <h1>{categoria.titulo}</h1>
-      <p>{categoria.descripcion}</p>
+      <div class="catalogo-intro">
+        <div>
+          <h1>{categoria.titulo}</h1>
+          <p>{categoria.descripcion}</p>
+        </div>
+        {categoria.imagen && (
+          <img class="catalogo-portada" src={categoria.imagen} alt="" width="1200" height="800" />
+        )}
+      </div>
 
       {lista.length > 0 && (
         <div class="barra-busqueda">
