@@ -63,3 +63,12 @@
 - Perfumes: originales (confirmado por el dueño). Margen objetivo $20–35 mil por unidad.
 - Domicilio: no incluido; gratis desde 3 productos.
 - Ruleta 2/3/5 % con captura de datos autorizada (Ley 1581) → se envía a Gancho. **Pendiente:** cómo recibe Gancho los datos (URL/endpoint, llave, campos).
+
+## Perfumería cargada desde referencia (2026-12-08)
+- 574 perfumes importados con `tools/importar_perfumes_referencia.py` desde el catálogo de **referencia** de distritoperfume.co (NO es el proveedor de P1000; el dueño confirma que lo que se vende es original).
+- Sin precio (todos «Consultar precio»): los precios de la referencia no son los nuestros. Ir llenando `precio` a medida que se validen.
+- `codigo_proveedor` vacío en todos: pendiente.
+- Fotos **provisionales** tomadas de la referencia: reemplazar por fotos propias o del proveedor real.
+- Descripciones redactadas por nosotros desde la clasificación (perfil, notas, ocasión); no se copió el texto de la referencia.
+- Excluidos: los que la referencia nombra «1.1» o «Tipo Original», bolsas, perfumeros recargables, combos de reventa y repetidos «Caja Eco».
+- Filtros nuevos: Para · Origen (Árabes / Internacionales) · Tipo · Aroma · Ocasión.

@@ -70,13 +70,13 @@
   },
   {
     "slug": "perfumeria",
-    "nombre": "Perfumería árabe",
+    "nombre": "Perfumería",
     "corto": "Perfumería",
-    "titulo": "Perfumería árabe",
-    "descripcion": "Fragancias para dama, caballero y unisex. Consulta presentaciones y disponibilidad.",
+    "titulo": "Perfumería",
+    "descripcion": "Perfumes árabes e internacionales para dama, caballero y unisex. Filtra por aroma y ocasión, y consulta precio por WhatsApp.",
     "imagen": "/img/categorias/perfumeria.webp",
     "orden": 2,
-    "activo": false,
+    "activo": true,
     "unidad": "unidad",
     "pide_talla": false,
     "subcategorias": [
@@ -96,6 +96,16 @@
         "grupo": "Para"
       },
       {
+        "slug": "arabes",
+        "nombre": "Árabes",
+        "grupo": "Origen"
+      },
+      {
+        "slug": "internacionales",
+        "nombre": "Internacionales",
+        "grupo": "Origen"
+      },
+      {
         "slug": "perfume",
         "nombre": "Perfume",
         "grupo": "Tipo"
@@ -107,8 +117,73 @@
       },
       {
         "slug": "sets",
-        "nombre": "Sets de regalo",
+        "nombre": "Sets y estuches",
         "grupo": "Tipo"
+      },
+      {
+        "slug": "dulce",
+        "nombre": "Dulce",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "citrico",
+        "nombre": "Cítrico",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "fresco",
+        "nombre": "Fresco",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "floral",
+        "nombre": "Floral",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "frutal",
+        "nombre": "Frutal",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "amaderado",
+        "nombre": "Amaderado",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "especiado",
+        "nombre": "Especiado",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "oriental",
+        "nombre": "Oriental intenso",
+        "grupo": "Aroma"
+      },
+      {
+        "slug": "noche",
+        "nombre": "Noche y fiesta",
+        "grupo": "Ocasión"
+      },
+      {
+        "slug": "cita",
+        "nombre": "Para seducir",
+        "grupo": "Ocasión"
+      },
+      {
+        "slug": "trabajo",
+        "nombre": "Trabajo",
+        "grupo": "Ocasión"
+      },
+      {
+        "slug": "diario",
+        "nombre": "Día a día",
+        "grupo": "Ocasión"
+      },
+      {
+        "slug": "lujoso",
+        "nombre": "Huele a lujo",
+        "grupo": "Ocasión"
       }
     ]
   },

@@ -1820,3 +1820,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .carrito-gancho small { display: block; font-size: .8rem; line-height: 1.35; margin-top: 2px; }
 .carrito-gancho-icono { display: flex; flex: none; }
 .carrito-gancho-flecha { margin-left: auto; font-weight: 700; font-size: 1.2rem; }
+
+/* Catálogos grandes: carga por tandas */
+.ver-mas { display: flex; justify-content: center; padding: 8px 0 32px; }
+.ver-mas .btn { min-width: 240px; }

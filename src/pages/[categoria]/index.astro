@@ -79,6 +79,9 @@ const titulo = `${categoria.nombre} · P1000`;
         <div class="grid-productos" id="grid">
           {lista.map((producto) => <ProductCard producto={producto} />)}
         </div>
+        <div class="ver-mas" id="verMasCaja" hidden>
+          <button type="button" class="btn btn-azul" id="verMas">Ver más</button>
+        </div>
         <div class="vacio" id="sinResultados" hidden>
           <h2>No encontramos esa referencia</h2>
           <p>Prueba con otra palabra o escríbenos y la buscamos por ti.</p>
@@ -139,19 +142,32 @@ const titulo = `${categoria.nombre} · P1000`;
         .replace(/[\u0300-\u036f]/g, "");
     }
 
-    function filtrar() {
+    var TANDA = 40;
+    var limite = TANDA;
+    var verMas = document.getElementById("verMas");
+    var verMasCaja = document.getElementById("verMasCaja");
+    function filtrar(reiniciar) {
+      if (reiniciar !== false) limite = TANDA;
       var consulta = normalizar(input.value.trim());
       var visibles = 0;
       tarjetas.forEach(function (tarjeta) {
         var coincide = (!consulta || normalizar(tarjeta.dataset.buscar).indexOf(consulta) !== -1) && cumpleFiltros(tarjeta);
-        tarjeta.hidden = !coincide;
         if (coincide) visibles++;
+        tarjeta.hidden = !coincide || visibles > limite;
       });
+      var faltan = visibles - limite;
+      verMasCaja.hidden = faltan <= 0;
+      if (faltan > 0) verMas.textContent = "Ver " + Math.min(faltan, TANDA) + " más (quedan " + faltan + ")";
       contador.textContent = visibles + (visibles === 1 ? " referencia" : " referencias");
       vacio.hidden = visibles !== 0;
       grid.hidden = visibles === 0;
     }
 
     input.addEventListener("input", filtrar);
+    verMas.addEventListener("click", function () {
+      limite += TANDA;
+      filtrar(false);
+    });
+    filtrar();
   })();
 </script>
