@@ -7,6 +7,13 @@
  * No hay sumas ni precios: P1000 confirma valor y disponibilidad en el chat.
  */
 
+import { precioCOP } from "../lib/formato.js";
+
+const precioValido = (valor) => {
+  const numero = Number(valor);
+  return Number.isFinite(numero) && numero > 0 ? Math.round(numero) : null;
+};
+
 export const ENTREGAS = {
   coordinar: "Coordinar por WhatsApp",
   domicilio: "Envío a domicilio",
@@ -28,6 +35,7 @@ const copiarLinea = (linea) => ({
   slug: linea.slug,
   categoria: linea.categoria || "calzado",
   ref: linea.ref || "",
+  precio: precioValido(linea.precio),
   titulo: linea.titulo,
   imagen: linea.imagen || "",
   colorReferencia: linea.colorReferencia || "",
@@ -46,6 +54,17 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
 
     unidades: () => lineas.reduce((suma, l) => suma + l.pares.length, 0),
 
+    /** Suma lo que tiene precio y cuenta lo que hay que cotizar. */
+    totales: () =>
+      lineas.reduce(
+        (t, l) => {
+          if (l.precio) t.estimado += l.precio * l.pares.length;
+          else t.porCotizar += l.pares.length;
+          return t;
+        },
+        { estimado: 0, porCotizar: 0 }
+      ),
+
     agregar(producto, par = {}) {
       const talla = limpiar(par.talla);
       const color = limpiar(par.color) || limpiar(producto.color);
@@ -55,6 +74,7 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
           slug: producto.slug,
           categoria: producto.categoria || "calzado",
           ref: limpiar(producto.ref),
+          precio: precioValido(producto.precio),
           titulo: producto.titulo,
           imagen: producto.imagen || "",
           colorReferencia: producto.color || "",
@@ -105,6 +125,7 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
               slug: linea.slug,
   categoria: linea.categoria || "calzado",
   ref: linea.ref || "",
+  precio: precioValido(linea.precio),
               titulo: linea.titulo,
               numero: indice + 1,
               faltaTalla: !par.talla,
@@ -136,6 +157,9 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
           return pares.length
             ? {
                 slug: l.slug,
+                categoria: l.categoria || "calzado",
+                ref: limpiar(l.ref),
+                precio: precioValido(l.precio),
                 titulo: l.titulo,
                 imagen: l.imagen || "",
                 colorReferencia,
@@ -169,6 +193,11 @@ export function armarMensaje(pedido, datos) {
 
   for (const linea of lineas) {
     partes.push(`• ${linea.titulo}${linea.ref ? ` (Ref: ${linea.ref})` : ""}`);
+    partes.push(
+      linea.precio
+        ? `   Precio web: ${precioCOP(linea.precio)} c/u`
+        : "   Precio: por cotizar"
+    );
     linea.pares.forEach((par, indice) => {
       partes.push(
         `   ${linea.categoria === "calzado" ? "Par" : "Unidad"} ${indice + 1}: ${linea.categoria === "calzado" ? "talla" : "opción"} ${par.talla} · color ${par.color}`
@@ -176,6 +205,13 @@ export function armarMensaje(pedido, datos) {
     });
   }
 
+  const { estimado, porCotizar } = pedido.totales();
+  partes.push("");
+  if (estimado > 0) {
+    partes.push(`*Total estimado:* ${precioCOP(estimado)}${porCotizar ? ` + ${porCotizar} por cotizar` : ""}`);
+  } else {
+    partes.push("*Total:* por cotizar");
+  }
   partes.push("");
   partes.push("*Datos de contacto*");
   partes.push(`Nombre: ${datos.nombre}`);
@@ -188,7 +224,7 @@ export function armarMensaje(pedido, datos) {
   if (datos.nota) partes.push(`Nota: ${datos.nota}`);
   partes.push("");
   partes.push(
-    "Quedo pendiente de precio, disponibilidad y coordinación de la entrega. ¡Gracias!"
+    "Quedo pendiente de la confirmación de precio, disponibilidad y entrega. ¡Gracias!"
   );
 
   return partes.join("\n");

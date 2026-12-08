@@ -5,7 +5,7 @@
  * misma referencia, se agregan uno por uno y el mensaje los enumera.
  */
 import { crearPedido, armarMensaje, ENTREGAS } from "./pedido.js";
-import { enlaceWhatsApp } from "../lib/formato.js";
+import { enlaceWhatsApp, precioCOP } from "../lib/formato.js";
 
 const CLAVE = "p1000-pedido-v2";
 
@@ -96,13 +96,14 @@ export function montarCarrito() {
 
     const unidades = p.unidades();
     const resumen = `${unidades} ${unidades === 1 ? "artículo" : "artículos"}`;
+    const totales = p.totales();
     cuerpo.innerHTML = `
       <div class="carrito-pestanas" role="tablist" aria-label="Pasos del pedido">
         <button type="button" role="tab" data-pestana="productos" aria-selected="${pestana === "productos"}">
           <b>1</b> Productos <span class="carrito-pestana-num">${unidades}</span>
         </button>
         <button type="button" role="tab" data-pestana="datos" aria-selected="${pestana === "datos"}">
-          <b>2</b> Tus datos y envío
+          <b>2</b> Tus datos
         </button>
       </div>
       <div class="carrito-columnas" data-activa="${pestana}">
@@ -136,7 +137,9 @@ export function montarCarrito() {
               <button type="button" class="carrito-otro-par" data-otro-par="${linea.slug}">
                 + Agregar otro par
               </button>
-              <span class="carrito-linea-unitario">Precio por confirmar</span>
+              ${linea.precio
+                ? `<span class="carrito-linea-unitario">${precioCOP(linea.precio)} c/u${linea.pares.length > 1 ? ` · ${precioCOP(linea.precio * linea.pares.length)}` : ""}</span>`
+                : `<span class="carrito-linea-unitario carrito-cotizar">Precio por cotizar</span>`}
             </div>
             <button type="button" class="carrito-quitar" data-quitar="${linea.slug}"
                     aria-label="Quitar toda la referencia ${escapar(linea.titulo)}">×</button>
@@ -181,8 +184,15 @@ export function montarCarrito() {
         <div class="carrito-total">
           <div class="carrito-total-linea">
             <span>Pedido</span>
-            <strong>${lineas.length} ${lineas.length === 1 ? "referencia" : "referencias"} · ${p.unidades()} ${p.unidades() === 1 ? "par" : "pares"}</strong>
+            <strong>${resumen}</strong>
           </div>
+          <div class="carrito-total-linea carrito-total-valor">
+            <span>Total estimado</span>
+            <strong>${totales.estimado ? precioCOP(totales.estimado) : "Por cotizar"}</strong>
+          </div>
+          ${totales.estimado && totales.porCotizar
+            ? `<p class="carrito-nota">Más ${totales.porCotizar} ${totales.porCotizar === 1 ? "artículo" : "artículos"} sin precio en la web: te lo cotizamos por WhatsApp.</p>`
+            : ""}
           <button type="submit" class="btn btn-turquesa carrito-enviar">
             Enviar pedido por WhatsApp
           </button>
@@ -393,6 +403,7 @@ export function montarCarrito() {
         slug: agregar.dataset.agregar,
         categoria: agregar.dataset.categoria || "calzado",
         ref: agregar.dataset.ref || "",
+        precio: agregar.dataset.precio || null,
         titulo: agregar.dataset.titulo,
         color: agregar.dataset.color || "",
         colores: Array.isArray(colores) ? colores : [],

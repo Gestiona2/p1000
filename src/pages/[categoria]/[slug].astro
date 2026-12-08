@@ -86,7 +86,9 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
           <span>
             {promo.descuento
               ? `Ahorras ${precioCOP(promo.ahorro)}. Confirma tallas y disponibilidad por WhatsApp.`
-              : "Confirma el valor final y la disponibilidad por WhatsApp."}
+              : producto.precio
+                ? "Confirma tallas y disponibilidad por WhatsApp."
+                : "Te cotizamos el precio y la disponibilidad por WhatsApp."}
           </span>
         </div>
 
@@ -135,6 +137,7 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
             data-agregar={producto.slug}
             data-categoria={producto.categoria}
             data-ref={producto.codigo_proveedor || ""}
+            data-precio={producto.precio ?? ""}
             data-titulo={producto.titulo}
             data-color={producto.color || ""}
             data-colores={JSON.stringify(colores)}

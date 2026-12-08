@@ -10,7 +10,7 @@ export function precioCOP(valor) {
 }
 
 export function precioTexto(producto) {
-  return precioCOP(producto?.precio) ?? "Precio por confirmar";
+  return precioCOP(producto?.precio) ?? "Consultar precio";
 }
 
 /**

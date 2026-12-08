@@ -65,6 +65,7 @@ const buscar = [producto.titulo, producto.marca, producto.color, producto.descri
         data-agregar={producto.slug}
         data-categoria={producto.categoria}
         data-ref={producto.codigo_proveedor || ""}
+        data-precio={producto.precio ?? ""}
         data-titulo={producto.titulo}
         data-color={producto.color || ""}
         data-colores={JSON.stringify(colores)}
