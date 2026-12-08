@@ -9,8 +9,8 @@
 import productos from "../datos/productos.json";
 import { oferta, promoVigente, precioCOP, precioTexto } from "../lib/formato.js";
 
-const base = import.meta.env.BASE_URL;
-const enlace = (ruta) => `${base}${ruta}`.replace(/\/{2,}/g, "/");
+// La integración de la subcarpeta agrega la base; aquí solo va la ruta desde la raíz.
+const enlace = (ruta) => `/${ruta}`.replace(/\/{2,}/g, "/");
 
 const formatoVence = new Intl.DateTimeFormat("es-CO", {
   timeZone: "America/Bogota",
