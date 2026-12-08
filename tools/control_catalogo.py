@@ -40,7 +40,10 @@ EXITO = PatternFill("solid", fgColor="01ADB1")
 COLUMNAS_PRODUCTO = [
     ("slug", "Código (no tocar)", GRIS, 26, False),
     ("titulo", "Nombre", AMARILLO, 32, True),
-    ("categoria", "Categoría", AMARILLO, 18, True),
+    ("codigo_proveedor", "Código del proveedor (interno; sale en el WhatsApp como Ref)", AMARILLO, 20, True),
+    ("categoria", "Catálogo principal", AMARILLO, 18, True),
+    ("categorias", "También en (otros catálogos, separados por coma)", AMARILLO, 24, True),
+    ("subcategorias", "Subcategorías (separadas por coma; ver hoja Subcategorías)", AMARILLO, 32, True),
     ("marca", "Marca", AMARILLO, 16, True),
     ("color", "Color", AMARILLO, 26, True),
     ("material", "Material", AMARILLO, 22, True),
@@ -54,6 +57,13 @@ COLUMNAS_PRODUCTO = [
     ("promo_flash_vence", "Vence (AAAA-MM-DD HH:MM, hora Bogotá; vacío = no vence sola)", AMARILLO, 30, True),
     ("promo_flash_donde", "¿Dónde aplica la promoción? (texto libre)", AMARILLO, 34, True),
     ("descripcion", "Descripción", AMARILLO, 60, True),
+]
+
+COLUMNAS_SUBCATEGORIA = [
+    ("categoria", "Catálogo", AMARILLO, 16, True),
+    ("grupo", "Grupo (Para, Tipo, Material, Edad...)", AMARILLO, 22, True),
+    ("nombre", "Nombre que ve el cliente", AMARILLO, 28, True),
+    ("slug", "Código (vacío = se crea solo)", GRIS, 22, True),
 ]
 
 COLUMNAS_CATEGORIA = [
@@ -70,6 +80,35 @@ SI = {"SI", "SÍ", "TRUE", "VERDADERO", "1"}
 NO = {"NO", "FALSE", "FALSO", "0"}
 VENCE_PLANILLA = re.compile(r"^(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})$")
 VENCE_ISO = re.compile(r"^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2}):00-05:00$")
+
+
+def letra(columnas, campo):
+    return get_column_letter(next(i for i, (c, *_r) in enumerate(columnas, start=1) if c == campo))
+
+
+def normalizar(texto):
+    import unicodedata
+    texto = unicodedata.normalize("NFD", str(texto or "").strip().lower())
+    texto = "".join(ch for ch in texto if unicodedata.category(ch) != "Mn")
+    return re.sub(r"[^a-z0-9]+", "-", texto).strip("-")
+
+
+def lista_texto(valor):
+    if valor is None or (isinstance(valor, str) and not valor.strip()):
+        return []
+    return [parte.strip() for parte in re.split(r"[,;]+", str(valor)) if parte.strip()]
+
+
+def subcategorias_validas(categorias, slugs):
+    """Mapa {texto normalizado: slug} con las subcategorías de esos catálogos."""
+    mapa = {}
+    for c in categorias:
+        if c["slug"] not in slugs:
+            continue
+        for s in c.get("subcategorias") or []:
+            mapa[normalizar(s["slug"])] = s["slug"]
+            mapa[normalizar(s["nombre"])] = s["slug"]
+    return mapa
 
 
 def cargar_json(ruta):
@@ -170,7 +209,7 @@ def leer_tallas(valor, quien, errores):
     return salida
 
 
-def validar_productos(productos, slugs_categoria):
+def validar_productos(productos, slugs_categoria, categorias=()):
     errores = []
     vistos = set()
     for p in productos:
@@ -182,6 +221,15 @@ def validar_productos(productos, slugs_categoria):
             errores.append(f"{slug}: falta el nombre")
         if p.get("categoria") not in slugs_categoria:
             errores.append(f"{slug}: la categoría '{p.get('categoria')}' no existe en categorias.json")
+        for extra in p.get("categorias") or []:
+            if extra not in slugs_categoria:
+                errores.append(f"{slug}: el catálogo '{extra}' de 'También en' no existe")
+        if categorias:
+            propios = {p.get("categoria"), *(p.get("categorias") or [])}
+            validas = set(subcategorias_validas(categorias, propios).values())
+            for sub in p.get("subcategorias") or []:
+                if sub not in validas:
+                    errores.append(f"{slug}: la subcategoría '{sub}' no existe en sus catálogos")
         precio = p.get("precio")
         antes = p.get("precio_antes")
         if precio is not None and (not isinstance(precio, int) or precio <= 0):
@@ -242,11 +290,16 @@ def generar():
     hoja = libro.active
     preparar_hoja(hoja, COLUMNAS_PRODUCTO, productos, "032F53", "Productos")
 
+    PRE = letra(COLUMNAS_PRODUCTO, "precio")
+    ANT = letra(COLUMNAS_PRODUCTO, "precio_antes")
     for fila, p in enumerate(productos, start=2):
         valores = {
             "slug": p.get("slug"),
             "titulo": p.get("titulo"),
+            "codigo_proveedor": p.get("codigo_proveedor"),
             "categoria": p.get("categoria"),
+            "categorias": ", ".join(p.get("categorias") or []),
+            "subcategorias": ", ".join(p.get("subcategorias") or []),
             "marca": p.get("marca"),
             "color": p.get("color"),
             "material": p.get("material"),
@@ -254,8 +307,8 @@ def generar():
             "precio": p.get("precio"),
             "precio_antes": p.get("precio_antes"),
             "descuento": (
-                f'=IF(I{fila}="","",IF(OR(H{fila}="",H{fila}<=0),"",'
-                f'ROUND((I{fila}-H{fila})/I{fila}*100)))'
+                f'=IF({ANT}{fila}="","",IF(OR({PRE}{fila}="",{PRE}{fila}<=0),"",'
+                f'ROUND(({ANT}{fila}-{PRE}{fila})/{ANT}{fila}*100)))'
             ),
             "stock": a_si_no(p.get("stock")),
             "destacado": a_si_no(p.get("destacado")),
@@ -268,7 +321,7 @@ def generar():
             celda = hoja.cell(row=fila, column=col, value=valores[campo])
             celda.font = FUENTE
             celda.fill = fondo
-            celda.alignment = Alignment(vertical="top", wrap_text=campo in ("descripcion", "tallas"))
+            celda.alignment = Alignment(vertical="top", wrap_text=campo in ("descripcion", "tallas", "subcategorias"))
 
     hoja_cat = libro.create_sheet("Categorías")
     preparar_hoja(hoja_cat, COLUMNAS_CATEGORIA, categorias, "01ADB1", "Categorías")
@@ -280,6 +333,19 @@ def generar():
             celda.font = FUENTE
             celda.fill = fondo
             celda.alignment = Alignment(vertical="top", wrap_text=campo == "descripcion")
+
+    subs = [
+        {"categoria": c["slug"], "grupo": s.get("grupo") or "Tipo", "nombre": s["nombre"], "slug": s["slug"]}
+        for c in categorias for s in (c.get("subcategorias") or [])
+    ]
+    hoja_sub = libro.create_sheet("Subcategorías")
+    preparar_hoja(hoja_sub, COLUMNAS_SUBCATEGORIA, subs + [{}] * 40, "FBB73E", "Subcategorías")
+    for fila in range(2, len(subs) + 42):
+        datos_fila = subs[fila - 2] if fila - 2 < len(subs) else {}
+        for col, (campo, _e, fondo, _a, _ed) in enumerate(COLUMNAS_SUBCATEGORIA, start=1):
+            celda = hoja_sub.cell(row=fila, column=col, value=datos_fila.get(campo))
+            celda.font = FUENTE
+            celda.fill = fondo
 
     listas = libro.create_sheet("Listas")
     listas.sheet_state = "hidden"
@@ -298,8 +364,13 @@ def generar():
         hoja_destino.add_data_validation(dv)
         dv.add(f"{col_letra}2:{col_letra}{ultima}")
 
-    desplegable(hoja, "C", f"Listas!$A$1:$A${len(categorias)}", "Elige una categoría de la lista.")
-    for col in ("K", "L", "M"):
+    desplegable(hoja, letra(COLUMNAS_PRODUCTO, "categoria"), f"Listas!$A$1:$A${len(categorias)}", "Elige una categoría de la lista.")
+    dv_sub = DataValidation(type="list", formula1=f"Listas!$A$1:$A${len(categorias)}", allow_blank=True)
+    dv_sub.error = "Elige un catálogo de la lista."
+    dv_sub.showErrorMessage = True
+    hoja_sub.add_data_validation(dv_sub)
+    dv_sub.add(f"A2:A{len(subs) + 41}")
+    for col in (letra(COLUMNAS_PRODUCTO, c) for c in ("stock", "destacado", "promo_flash")):
         desplegable(hoja, col, "Listas!$B$1:$B$2", "Escribe SI o NO.")
     ultima_cat = max(len(categorias) + 1, 2)
     dv_cat = DataValidation(type="list", formula1="Listas!$B$1:$B$2", allow_blank=False)
@@ -312,7 +383,7 @@ def generar():
     entero.error = "Escribe un número entero mayor que cero, sin puntos ni $ (por ejemplo 120000)."
     entero.showErrorMessage = True
     hoja.add_data_validation(entero)
-    entero.add(f"H2:I{ultima}")
+    entero.add(f"{PRE}2:{ANT}{ultima}")
     dv_orden = DataValidation(type="whole", operator="greaterThanOrEqual", formula1=0, allow_blank=False)
     dv_orden.error = "El orden debe ser un número entero (1, 2, 3...)."
     dv_orden.showErrorMessage = True
@@ -344,6 +415,15 @@ def generar():
         "11. Guarda el archivo y envíamelo. Yo reviso fila por fila: si algo está mal, te digo",
         "    qué producto, qué pasa y cómo se escribe bien. Nada se publica hasta corregirlo.",
         "12. Las fotos no se editan aquí: van en la carpeta del sitio y las administro yo.",
+        "13. 'Código del proveedor' es interno: el cliente no lo ve en la página, pero llega en el",
+        "    pedido de WhatsApp como 'Ref' para que sepas a qué proveedor preguntarle el precio.",
+        "14. Un producto puede estar en varios catálogos: el principal define su página y en",
+        "    'También en' escribes los otros, separados por coma (ej.: tecnologia, jugueteria).",
+        "15. 'Subcategorías' admite varias separadas por coma (ej.: Hombre, Deportivo, Cuero).",
+        "    Puedes escribir el nombre o el código. Deben existir en la hoja 'Subcategorías'",
+        "    de alguno de los catálogos del producto.",
+        "16. En la hoja 'Subcategorías' puedes agregar nuevas en las filas vacías: catálogo,",
+        "    grupo (Para, Tipo, Material, Edad...) y nombre. El código se crea solo.",
     ]
     for i, linea in enumerate(lineas, start=1):
         celda = instrucciones.cell(row=i, column=1, value=linea)
@@ -377,7 +457,7 @@ def _titulo_de(columnas, campo):
     return campo
 
 
-def construir_productos(filas, base, slugs_categoria):
+def construir_productos(filas, base, slugs_categoria, categorias=()):
     errores = []
     por_slug = {p["slug"]: p for p in base}
     vistos = set()
@@ -392,12 +472,33 @@ def construir_productos(filas, base, slugs_categoria):
             errores.append(f"{slug}: no existe en el catálogo. No agregues filas.")
             continue
         p = dict(por_slug[slug])
-        for campo in ("titulo", "marca", "color", "material", "descripcion", "promo_flash_donde"):
+        for campo in ("titulo", "codigo_proveedor", "marca", "color", "material", "descripcion", "promo_flash_donde"):
             valor = f[campo]
             p[campo] = None if valor is None or (isinstance(valor, str) and not valor.strip()) else str(valor).strip()
         categoria = f["categoria"]
         p["categoria"] = None if categoria is None or not str(categoria).strip() else str(categoria).strip()
         p["tallas"] = leer_tallas(f["tallas"], slug, errores)
+        extras = []
+        por_nombre = {normalizar(c["slug"]): c["slug"] for c in categorias}
+        por_nombre.update({normalizar(c.get("nombre")): c["slug"] for c in categorias})
+        por_nombre.update({normalizar(c.get("corto")): c["slug"] for c in categorias})
+        for texto in lista_texto(f["categorias"]):
+            extra = por_nombre.get(normalizar(texto), texto)
+            if extra != p["categoria"] and extra not in extras:
+                extras.append(extra)
+        p["categorias"] = extras
+        mapa = subcategorias_validas(categorias, {p["categoria"], *extras})
+        subs = []
+        for texto in lista_texto(f["subcategorias"]):
+            sub = mapa.get(normalizar(texto))
+            if sub is None:
+                errores.append(
+                    f"{slug}: la subcategoría '{texto}' no existe en sus catálogos. "
+                    f"Revisa la hoja Subcategorías o agrégala allí."
+                )
+            elif sub not in subs:
+                subs.append(sub)
+        p["subcategorias"] = subs
 
         for campo in ("precio", "precio_antes"):
             valor = f[campo]
@@ -458,14 +559,53 @@ def construir_categorias(filas, base):
     return categorias, errores
 
 
-def revisar(ruta_xlsx):
+def construir_subcategorias(filas, categorias):
+    errores = []
+    slugs = {c["slug"] for c in categorias}
+    nuevas = {c["slug"]: [] for c in categorias}
+    for n, f in enumerate(filas, start=2):
+        if not any(f.values()):
+            continue
+        cat = str(f["categoria"] or "").strip()
+        nombre = str(f["nombre"] or "").strip()
+        if cat not in slugs:
+            errores.append(f"Subcategorías fila {n}: el catálogo '{cat}' no existe")
+            continue
+        if not nombre:
+            errores.append(f"Subcategorías fila {n}: falta el nombre")
+            continue
+        sub_slug = normalizar(f["slug"] or nombre)
+        if any(s["slug"] == sub_slug for s in nuevas[cat]):
+            errores.append(f"Subcategorías fila {n}: '{nombre}' está repetida en {cat}")
+            continue
+        nuevas[cat].append({"slug": sub_slug, "nombre": nombre, "grupo": str(f["grupo"] or "Tipo").strip()})
+    salida = [dict(c, subcategorias=nuevas[c["slug"]]) for c in categorias]
+    return salida, errores
+
+
+def leer_libro(ruta_xlsx):
     libro = load_workbook(ruta_xlsx, data_only=False)
     base_p = cargar_json(RUTA_PRODUCTOS)
     base_c = cargar_json(RUTA_CATEGORIAS)
-    slugs_categoria = {c["slug"] for c in base_c}
-    productos, errores_p = construir_productos(leer_filas(libro["Productos"], COLUMNAS_PRODUCTO), base_p, slugs_categoria)
     categorias, errores_c = construir_categorias(leer_filas(libro["Categorías"], COLUMNAS_CATEGORIA), base_c)
-    errores = errores_p + errores_c + validar_productos(productos, slugs_categoria) + validar_categorias(categorias)
+    errores_s = []
+    if "Subcategorías" in libro.sheetnames:
+        filas_sub = [
+            dict(zip([c for c, *_ in COLUMNAS_SUBCATEGORIA], fila))
+            for fila in libro["Subcategorías"].iter_rows(min_row=2, max_col=len(COLUMNAS_SUBCATEGORIA), values_only=True)
+        ]
+        categorias, errores_s = construir_subcategorias(filas_sub, categorias)
+    slugs_categoria = {c["slug"] for c in categorias}
+    productos, errores_p = construir_productos(
+        leer_filas(libro["Productos"], COLUMNAS_PRODUCTO), base_p, slugs_categoria, categorias
+    )
+    errores = (errores_p + errores_c + errores_s
+               + validar_productos(productos, slugs_categoria, categorias) + validar_categorias(categorias))
+    return productos, categorias, errores
+
+
+def revisar(ruta_xlsx):
+    productos, categorias, errores = leer_libro(ruta_xlsx)
     if errores:
         print(f"{len(errores)} problema(s) en {ruta_xlsx}:\n")
         for mensaje in errores[:80]:
@@ -479,13 +619,7 @@ def revisar(ruta_xlsx):
 
 
 def aplicar(ruta_xlsx):
-    libro = load_workbook(ruta_xlsx, data_only=False)
-    base_p = cargar_json(RUTA_PRODUCTOS)
-    base_c = cargar_json(RUTA_CATEGORIAS)
-    slugs_categoria = {c["slug"] for c in base_c}
-    productos, errores_p = construir_productos(leer_filas(libro["Productos"], COLUMNAS_PRODUCTO), base_p, slugs_categoria)
-    categorias, errores_c = construir_categorias(leer_filas(libro["Categorías"], COLUMNAS_CATEGORIA), base_c)
-    errores = errores_p + errores_c + validar_productos(productos, slugs_categoria) + validar_categorias(categorias)
+    productos, categorias, errores = leer_libro(ruta_xlsx)
     if errores:
         print(f"{len(errores)} problema(s), no se aplicó nada:\n")
         for mensaje in errores[:80]:

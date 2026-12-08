@@ -99,7 +99,7 @@ export function montarCarrito() {
           <article class="carrito-linea" data-linea="${linea.slug}">
             <img src="${base}${linea.imagen.replace(/^\/+/, "")}" alt="" width="64" height="64" loading="lazy">
             <div class="carrito-linea-datos">
-              <a href="${base}calzado/${linea.slug}">${escapar(linea.titulo)}</a>
+              <a href="${base}${linea.categoria}/${linea.slug}">${escapar(linea.titulo)}</a>
               ${linea.colorReferencia ? `<span class="carrito-linea-color">${escapar(linea.colorReferencia)}</span>` : ""}
               <ul class="carrito-pares">
                 ${linea.pares
@@ -107,7 +107,7 @@ export function montarCarrito() {
                     (par, indice) => `
                   <li>
                     <span>
-                      <b>Par ${indice + 1}</b>
+                      <b>${linea.categoria === "calzado" ? "Par" : "Unidad"} ${indice + 1}</b>
                       · Talla ${escapar(par.talla || "por confirmar")}
                       · ${escapar(par.color || "color por confirmar")}
                     </span>
@@ -347,6 +347,8 @@ export function montarCarrito() {
       }
       const producto = {
         slug: agregar.dataset.agregar,
+        categoria: agregar.dataset.categoria || "calzado",
+        ref: agregar.dataset.ref || "",
         titulo: agregar.dataset.titulo,
         color: agregar.dataset.color || "",
         colores: Array.isArray(colores) ? colores : [],

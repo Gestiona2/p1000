@@ -1,5 +1,9 @@
 # Pendientes
 
+## ⚠️ DATOS DE PRUEBA (2026-12-08)
+
+- [ ] Precios, descuentos, 2 promos flash, tallas y subcategorías de las 11 referencias son DE PRUEBA, solo para ver el diseño. Reemplazar con datos reales antes de publicar en el dominio del cliente. Respaldo sin prueba: `git show HEAD:src/datos/productos.json` más los cambios de catálogos.
+
 ## Bloqueantes para publicar
 
 - [x] Número de WhatsApp inicial: **313 476 9855** (`573134769855`).
@@ -23,6 +27,8 @@
 - [ ] Confirmar nombres oficiales de las 11 referencias.
 - [ ] Completar descripción y stock de cada producto.
 - [ ] Cargar fotos de perfumería, ropa infantil y juguetería.
+- [x] Catálogos definidos: calzado (adulto, niños), perfumería (dama, caballero, unisex), juguetería, relojería, tecnología. Un producto puede estar en varios (`categorias`). Ropa infantil retirada.
+- [ ] Cada producto lleva `codigo_proveedor` (sale en el WhatsApp como «Ref»). Pedir el código con cada catálogo.
 - [ ] Activar los otros catálogos en `src/datos/categorias.json` (`"activo": true`) cuando existan sus productos y fotos. `activo` solo los muestra normales; no crea contenido.
 - [x] El pedido ya ofrece coordinar por WhatsApp, envío a domicilio o recogida; las condiciones se acuerdan en la conversación.
 - [x] Páginas legales creadas (`/privacidad` y `/tratamiento-de-datos`).

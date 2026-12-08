@@ -8,14 +8,15 @@ P1000 es el nombre de la tienda y su eslogan es **«Tu tienda, mil posibilidades
 La identidad sale del manual de marca y de los vectores del logo entregados por el
 cliente (azul `#032F53`, turquesa `#01ADB1`, amarillo `#FBB73E`; Montserrat + Inter).
 
-- `/` — portada con los cuatro catálogos
-- `/calzado` — catálogo de calzado nacional (11 referencias)
-- `/calzado/[slug]` — ficha de cada referencia, con galería y colores de la misma línea
-- `/ofertas` — referencias con descuento vigente
+- `/` — portada tipo tienda: ofertas flash con cuenta regresiva, descuentos, destacados y una fila por catálogo
+- `/[catalogo]` — calzado, perfumería, juguetería, relojería y tecnología, con buscador y filtros por subcategoría (Para, Tipo, Material, Edad)
+- `/[catalogo]/[slug]` — ficha de cada producto, con galería; se pide por par (calzado) o por unidad
+- `/ofertas` — productos con descuento vigente
 - `/privacidad` y `/tratamiento-de-datos` — textos legales
-- `/perfumeria` — perfumería árabe (próximamente)
-- `/ropa-ninos` — ropa infantil (próximamente)
-- `/jugueteria` — juguetería (próximamente)
+
+Un producto puede estar en varios catálogos (`categoria` principal + `categorias`) y tener
+varias subcategorías (`subcategorias`). `codigo_proveedor` es interno y llega en el
+WhatsApp como «Ref».
 
 Los productos sin precio definido muestran **«Precio por confirmar»**, nunca un valor
 inventado.
@@ -83,7 +84,11 @@ python3 tools/control_catalogo.py aplicar Control-P1000.xlsx
 `revisar` no escribe nada: señala fila por fila qué está mal y cómo corregirlo.
 `aplicar` solo escribe si no hay errores, actualiza `productos.json` y
 `categorias.json`, y vuelve a generar la planilla. El descuento se recalcula siempre;
-la columna de Excel es solo informativa. No se agregan ni borran filas desde Excel.
+la columna de Excel es solo informativa. No se agregan ni borran filas de productos desde Excel.
+
+La planilla también lleva el código del proveedor (sale en el WhatsApp como «Ref»), los
+otros catálogos donde aparece cada producto («También en») y sus subcategorías, que se
+escriben por nombre o código. La hoja «Subcategorías» permite crear nuevas en filas vacías.
 
 ## Fotos del calzado
 

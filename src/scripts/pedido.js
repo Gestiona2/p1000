@@ -26,6 +26,8 @@ const copiarPar = (par) => ({
 
 const copiarLinea = (linea) => ({
   slug: linea.slug,
+  categoria: linea.categoria || "calzado",
+  ref: linea.ref || "",
   titulo: linea.titulo,
   imagen: linea.imagen || "",
   colorReferencia: linea.colorReferencia || "",
@@ -51,6 +53,8 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
       if (!linea) {
         linea = {
           slug: producto.slug,
+          categoria: producto.categoria || "calzado",
+          ref: limpiar(producto.ref),
           titulo: producto.titulo,
           imagen: producto.imagen || "",
           colorReferencia: producto.color || "",
@@ -99,6 +103,8 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
           if (!par.talla || !par.color) {
             pendientes.push({
               slug: linea.slug,
+  categoria: linea.categoria || "calzado",
+  ref: linea.ref || "",
               titulo: linea.titulo,
               numero: indice + 1,
               faltaTalla: !par.talla,
@@ -162,10 +168,10 @@ export function armarMensaje(pedido, datos) {
   const partes = ["*Nuevo pedido — P1000*", ""];
 
   for (const linea of lineas) {
-    partes.push(`• ${linea.titulo}`);
+    partes.push(`• ${linea.titulo}${linea.ref ? ` (Ref: ${linea.ref})` : ""}`);
     linea.pares.forEach((par, indice) => {
       partes.push(
-        `   Par ${indice + 1}: talla ${par.talla} · color ${par.color}`
+        `   ${linea.categoria === "calzado" ? "Par" : "Unidad"} ${indice + 1}: ${linea.categoria === "calzado" ? "talla" : "opción"} ${par.talla} · color ${par.color}`
       );
     });
   }

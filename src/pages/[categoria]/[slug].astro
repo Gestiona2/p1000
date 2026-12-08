@@ -1,19 +1,25 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import productos from "../../datos/productos.json";
+import categorias from "../../datos/categorias.json";
+import { subcategoriasDe } from "../../lib/categorias.js";
 import sitio from "../../datos/sitio.json";
 import { precioTexto, precioCOP, oferta, enlaceWhatsApp, mensajeProducto } from "../../lib/formato.js";
 
 export function getStaticPaths() {
   return productos.map((producto) => ({
-    params: { slug: producto.slug },
+    params: { categoria: producto.categoria, slug: producto.slug },
     props: { producto },
   }));
 }
 
 const { producto } = Astro.props;
+const cat = categorias.find((c) => c.slug === producto.categoria) ?? { slug: producto.categoria, corto: producto.categoria, unidad: "unidad", pide_talla: false, subcategorias: [] };
+const sub = cat.subcategorias?.find((s) => subcategoriasDe(producto).includes(s.slug));
+const esPar = cat.unidad === "par";
+const unidad = esPar ? "par" : "unidad";
 const relacionados = productos.filter(
-  (p) => p.marca === producto.marca && p.slug !== producto.slug
+  (p) => p.categoria === producto.categoria && p.marca && p.marca === producto.marca && p.slug !== producto.slug
 );
 const whatsapp = enlaceWhatsApp(sitio.whatsapp, mensajeProducto(producto));
 const imagenes = producto.imagenes?.length ? producto.imagenes : ["/img/placeholder.svg"];
@@ -26,12 +32,12 @@ const colores = [...new Set([...(producto.colores || []), producto.color].filter
 const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
 ---
 
-<Layout titulo={titulo} descripcion={descripcion} activa="calzado">
+<Layout titulo={titulo} descripcion={descripcion} activa={cat.slug}>
   <div class="envoltura producto">
     <nav class="migas" aria-label="Ruta">
       <a href="/">Inicio</a>
       <span>/</span>
-      <a href="/calzado">Calzado</a>
+      <a href={`/${cat.slug}`}>{cat.corto}</a>
       <span>/</span>
       <span>{producto.titulo}</span>
     </nav>
@@ -66,7 +72,7 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
       </div>
 
       <div class="info-producto">
-        <span class="eyebrow">Calzado</span>
+        <span class="eyebrow">{cat.corto}{sub ? ` · ${sub.nombre}` : ""}</span>
         {producto.marca && <p class="marca-producto">{producto.marca}</p>}
         <h1>{producto.titulo}</h1>
         {producto.color && <p class="info-color">Color: {producto.color}</p>}
@@ -91,7 +97,7 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
           <dd>{producto.marca ?? "Por confirmar"}</dd>
           <dt>Color</dt>
           <dd>{producto.color ?? "Por confirmar"}</dd>
-          <dt>Tallas</dt>
+          <dt>{cat.pide_talla ? "Tallas" : "Presentación"}</dt>
           <dd class={tallas ? "" : "pendiente"}>{tallas ?? "Por confirmar"}</dd>
           <dt>Material</dt>
           <dd class={material ? "" : "pendiente"}>{material ?? "Por confirmar"}</dd>
@@ -101,14 +107,14 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
 
         <div class="acciones-detalle">
           <div class="elegir-par" id="formParDetalle">
-            <label>Talla de este par
+            <label>{cat.pide_talla ? `Talla de este ${unidad}` : "Presentación"}
               <select name="talla">
                 {opcionesTalla.length > 0
                   ? opcionesTalla.map((talla) => <option value={talla}>{talla}</option>)
                   : <option value="Por confirmar">Por confirmar</option>}
               </select>
             </label>
-            <label>Color de este par
+            <label>{`Color de est${esPar ? "e par" : "a unidad"}`}
               <select name="color">
                 {colores.length > 0
                   ? colores.map((color) => <option value={color} selected={color === producto.color}>{color}</option>)
@@ -118,8 +124,8 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
           </div>
           <p class="nota-par">
             {opcionesTalla.length > 0
-              ? "Elige la talla y el color de cada par. Si vas a pedir varios, agrégalos uno por uno."
-              : "Todavía no tenemos las tallas cargadas: el pedido queda como “por confirmar” y se acuerda por WhatsApp."}
+              ? `Elige las opciones de cada ${unidad}. Si vas a pedir varios, agrégalos uno por uno.`
+              : "Todavía no tenemos estas opciones cargadas: el pedido queda como “por confirmar” y se acuerda por WhatsApp."}
           </p>
 
           <button
@@ -127,6 +133,8 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
             class="btn btn-azul"
             id="agregarDetalle"
             data-agregar={producto.slug}
+            data-categoria={producto.categoria}
+            data-ref={producto.codigo_proveedor || ""}
             data-titulo={producto.titulo}
             data-color={producto.color || ""}
             data-colores={JSON.stringify(colores)}
@@ -138,7 +146,7 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
               <path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 7H6" />
               <circle cx="10" cy="20" r="1.4" /><circle cx="18" cy="20" r="1.4" />
             </svg>
-            Agregar par al pedido
+            {`Agregar ${unidad} al pedido`}
           </button>
 
           <a href={whatsapp} class="btn btn-turquesa" target="_blank" rel="noopener">
@@ -147,7 +155,7 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
             </svg>
             Consultar por WhatsApp
           </a>
-          <a href="/calzado" class="btn btn-borde">Seguir mirando el catálogo</a>
+          <a href={`/${cat.slug}`} class="btn btn-borde">Seguir mirando el catálogo</a>
           <p class="nota-detalle">
             Las fotos muestran el estilo y el color de la referencia. Confirma características,
             tallas y precio antes de comprar.
@@ -164,7 +172,7 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
         <p>Misma línea, distinto acabado. Toca una referencia para verla completa.</p>
         <div class="variantes-grid">
           {relacionados.map((p) => (
-            <a href={`/calzado/${p.slug}`} class="variante" aria-label={`Ver ${p.titulo}`}>
+            <a href={`/${p.categoria}/${p.slug}`} class="variante" aria-label={`Ver ${p.titulo}`}>
               <img src={p.imagenes[0]} alt={p.titulo} loading="lazy" width="200" height="200" />
               <span>{p.color ?? p.titulo}</span>
             </a>

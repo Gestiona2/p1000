@@ -38,7 +38,7 @@ const items = productos
       colores: [...new Set([...(producto.colores || []), producto.color].filter(Boolean))],
       tallas: Array.isArray(producto.tallas) ? producto.tallas : [],
       foto: enlace(producto.imagenes[0].replace(/^\/+/, "")),
-      detalle: enlace(`calzado/${producto.slug}`),
+      detalle: enlace(`${producto.categoria}/${producto.slug}`),
       vigencia: vigencia(producto.promo_flash_vence),
     };
   });

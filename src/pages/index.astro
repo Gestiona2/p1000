@@ -1,120 +1,194 @@
 ---
+/**
+ * Portada tipo tienda: anuncio, portada compacta con producto real,
+ * catálogos, garantías, promo flash, ofertas, destacados y una fila por
+ * catálogo activo. Ofertas y promo flash solo aparecen si hay datos reales.
+ */
 import Layout from "../layouts/Layout.astro";
 import datos from "../datos/inicio.json";
 import sitio from "../datos/sitio.json";
 import categorias from "../datos/categorias.json";
 import productos from "../datos/productos.json";
 import ProductCard from "../components/ProductCard.astro";
+import { enCatalogo, catalogosDe } from "../lib/categorias.js";
 import { elegirDestacados } from "../lib/destacados.js";
-import { enlaceWhatsApp, oferta } from "../lib/formato.js";
+import { enlaceWhatsApp, oferta, promoVigente, precioTexto } from "../lib/formato.js";
 
-const { portada, categorias: bloqueCategorias, comoComprar, aviso } = datos;
+const { portada, comoComprar, garantias } = datos;
 const whatsapp = enlaceWhatsApp(sitio.whatsapp, "Hola P1000, quiero hacer un pedido.");
-const conteo = (slug) => productos.filter((p) => p.categoria === slug && p.stock).length;
+const destino = (href) => (href === "whatsapp" ? whatsapp : href);
 const ordenadas = [...categorias].sort((a, b) => a.orden - b.orden);
-const calzado = productos.filter((p) => p.categoria === "calzado");
-const escaparate = elegirDestacados(calzado, 4);
-const ofertas = calzado.filter((p) => oferta(p).descuento);
-const hayDestacado = escaparate.some((p) => p.destacado);
+const activas = ordenadas.filter((c) => c.activo);
+const visibles = productos.filter((p) => p.stock !== false && catalogosDe(p).some((s) => activas.some((c) => c.slug === s)));
+const conteo = (slug) => visibles.filter((p) => enCatalogo(p, slug)).length;
+const fotoDe = (slug) => visibles.find((p) => enCatalogo(p, slug))?.imagenes?.[0];
+
+const flash = visibles.filter((p) => promoVigente(p));
+const ofertas = visibles.filter((p) => oferta(p).descuento).sort((a, b) => oferta(b).ahorro - oferta(a).ahorro);
+const venceFlash = flash.map((p) => p.promo_flash_vence).filter(Boolean).sort()[0] || null;
+const vitrinaOfertas = ofertas.slice(0, 10);
+const vistos = new Set([...flash, ...vitrinaOfertas].map((p) => p.slug));
+const destacados = elegirDestacados(visibles, 5, { excluir: vistos });
+destacados.forEach((p) => vistos.add(p.slug));
+// Cada fila se completa hasta llenar filas de 5: primero lo que no se ha visto,
+// luego lo más relevante del mismo catálogo. Así no quedan tarjetas sueltas.
+const POR_FILA = 5;
+const completar = (nuevos, pool) => {
+  const total = Math.min(pool.length, Math.max(POR_FILA, Math.ceil(nuevos.length / POR_FILA) * POR_FILA), 10);
+  const salida = [...nuevos];
+  for (const p of pool) {
+    if (salida.length >= total) break;
+    if (!salida.includes(p)) salida.push(p);
+  }
+  return salida;
+};
+const filas = activas
+  .map((c) => {
+    const delCatalogo = visibles.filter((p) => enCatalogo(p, c.slug));
+    const nuevos = elegirDestacados(delCatalogo, 10, { excluir: vistos });
+    return { ...c, productos: nuevos.length ? completar(nuevos, elegirDestacados(delCatalogo, delCatalogo.length)) : [] };
+  })
+  .filter((f) => f.productos.length > 0);
+// Portada: primero lo que más vende hoy (flash, mayor descuento), luego destacados.
+const vitrina = [...new Set([...flash, ...ofertas, ...elegirDestacados(visibles, 4)])].slice(0, 4);
+const colores = ["azul", "turquesa", "amarillo", "azul-2", "tinta"];
 ---
 
 <Layout titulo={datos.meta.titulo} descripcion={datos.meta.descripcion} activa="inicio">
-  <header class="portada">
-    <div class="envoltura portada-inner">
-      <div>
-        <span class="eyebrow">{portada.encabezado}</span>
-        <h1>{portada.titulo}<span>{portada.tituloAcento}</span></h1>
+  <section class="inicio-portada">
+    <div class="envoltura inicio-portada-grid">
+      <div class="inicio-portada-texto">
+        <h1>{portada.titulo} <span>{portada.tituloAcento}</span></h1>
         <p>{portada.texto}</p>
         <div class="portada-botones">
-          <a href={portada.botonPrincipal.href} class="btn btn-amarillo">{portada.botonPrincipal.texto}</a>
-          <a href={portada.botonSecundario.href} class="btn btn-claro">{portada.botonSecundario.texto}</a>
+          <a href={destino(portada.botonPrincipal.href)} class="btn btn-amarillo">{portada.botonPrincipal.texto}</a>
+          <a href={destino(portada.botonSecundario.href)} class="btn btn-claro" target="_blank" rel="noopener">{portada.botonSecundario.texto}</a>
         </div>
       </div>
-
-      <div class="portada-visual">
-        <img src="/brand/isotipo.svg" alt="Símbolo de P1000" width="512" height="512" />
-        <div class="portada-datos" aria-label={`${portada.sello} ${portada.selloTexto}`}>
-          <strong>{portada.sello}</strong>
-          <span>{portada.selloTexto}</span>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <section class="seccion" id="catalogos">
-    <div class="envoltura">
-      <span class="eyebrow">{bloqueCategorias.encabezado}</span>
-      <h2 class="titulo-seccion">{bloqueCategorias.titulo}</h2>
-      <p class="lead">{bloqueCategorias.texto}</p>
-
-      <div class="grid-categorias">
-        {ordenadas.map((c) => {
-          const cantidad = conteo(c.slug);
-          return (
-            <a
-              href={`/${c.slug}`}
-              class={`tarjeta-categoria${c.activo ? "" : " inactiva"}`}
-            >
-              <img src={c.imagen} alt={c.nombre} loading="lazy" width="640" height="420" />
-              <div class="cuerpo">
-                <h3>{c.nombre}</h3>
-                <p>{c.descripcion}</p>
-                {cantidad > 0 ? (
-                  <span class="enlace">{cantidad} referencias · Ver catálogo</span>
-                ) : (
-                  <span class="etiqueta-pronto">Próximamente</span>
-                )}
-              </div>
-            </a>
-          );
-        })}
+      <div class="inicio-vitrina" aria-label="Productos de la temporada">
+        {vitrina.map((p, i) => (
+          <a href={`/${p.categoria}/${p.slug}`} class={`vitrina-item${i === 0 ? " vitrina-grande" : ""}`}>
+            <img src={p.imagenes[0]} alt={p.titulo} width="600" height="600" loading={i === 0 ? "eager" : "lazy"} />
+            {oferta(p).descuento && <span class="vitrina-badge">{promoVigente(p) ? "Flash " : ""}-{oferta(p).descuento}%</span>}
+            <span class="vitrina-dato"><b>{p.titulo}</b><small>{precioTexto(p)}</small></span>
+          </a>
+        ))}
       </div>
     </div>
   </section>
 
-  {escaparate.length > 0 && (
-    <section class="seccion" id="destacados">
-      <div class="envoltura">
-        <div class="seccion-cabeza">
-          <div>
-            <span class="eyebrow">Temporada</span>
-            <h2 class="titulo-seccion">{hayDestacado ? "Referencias destacadas" : "Recomendados para ti"}</h2>
-            <p class="lead">Una selección del calzado disponible. Cada par se agrega con su talla y color.</p>
-          </div>
-          <div class="seccion-enlaces">
-            <a class="btn btn-borde" href="/calzado">Ver todo el calzado</a>
-            {ofertas.length > 0 && <a class="btn btn-amarillo" href="/ofertas">Ver ofertas</a>}
-          </div>
+  <section class="envoltura bloque" id="catalogos" aria-labelledby="t-catalogos">
+    <h2 id="t-catalogos" class="sr-only">Catálogos</h2>
+    <div class="rail-catalogos">
+      {ordenadas.map((c, i) => {
+        const n = conteo(c.slug);
+        const foto = fotoDe(c.slug);
+        return (
+          <a href={`/${c.slug}`} class={`rail-item fondo-${colores[i % colores.length]}`}>
+            <span class="rail-texto">
+              <strong>{c.corto}</strong>
+              <small>{n > 0 ? `${n} referencias` : "Próximamente"}</small>
+            </span>
+            {foto ? <img src={foto} alt="" width="160" height="160" loading="lazy" /> : <img class="rail-svg" src={c.imagen} alt="" width="160" height="160" loading="lazy" />}
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="envoltura" aria-label="Cómo te atendemos">
+    <ul class="franja-garantias">
+      {garantias.map((g) => (
+        <li><strong>{g.titulo}</strong><span>{g.texto}</span></li>
+      ))}
+    </ul>
+  </section>
+
+  {flash.length > 0 && (
+    <section class="envoltura bloque">
+      <div class="banda-flash">
+        <div class="banda-flash-cabeza">
+          <h2>Ofertas flash</h2>
+          <p>{flash.length} {flash.length === 1 ? "precio especial" : "precios especiales"} por tiempo limitado o hasta agotar existencias.</p>
+          {venceFlash && (
+            <div class="cuenta" data-vence={venceFlash} aria-live="off">
+              <span>Terminan en</span>
+              <div class="cuenta-cifras">
+                <b data-u="d">--</b><small>días</small>
+                <b data-u="h">--</b><small>h</small>
+                <b data-u="m">--</b><small>min</small>
+                <b data-u="s">--</b><small>s</small>
+              </div>
+            </div>
+          )}
+          <a class="btn btn-amarillo" href="/ofertas">Ver todas las ofertas</a>
         </div>
-        <div class="grid-productos grilla-destacados">
-          {escaparate.map((producto) => <ProductCard producto={producto} />)}
-        </div>
+        <div class="banda-flash-items">{flash.slice(0, 4).map((p) => <ProductCard producto={p} />)}</div>
       </div>
     </section>
   )}
 
-  <section class="seccion seccion-suave" id="como-comprar">
-    <div class="envoltura">
-      <span class="eyebrow">{comoComprar.encabezado}</span>
-      <h2 class="titulo-seccion">{comoComprar.titulo}</h2>
+  {vitrinaOfertas.length > 0 && (
+    <section class="envoltura bloque">
+      <header class="bloque-cabeza">
+        <h2>Descuentos de temporada</h2>
+        <a href="/ofertas">Ver todas →</a>
+      </header>
+      <div class="grilla grilla-5">{vitrinaOfertas.map((p) => <ProductCard producto={p} />)}</div>
+    </section>
+  )}
 
-      <div class="grid-pasos" style="margin-top:34px">
-        {comoComprar.pasos.map((paso, i) => (
-          <article class="paso">
-            <div class="num">{i + 1}</div>
-            <h3>{paso.titulo}</h3>
-            <p>{paso.texto}</p>
-          </article>
-        ))}
+  {destacados.length > 0 && (
+    <section class="envoltura bloque">
+      <header class="bloque-cabeza">
+        <h2>Destacados</h2>
+        <a href="/calzado">Ver todo →</a>
+      </header>
+      <div class="grilla grilla-5">{destacados.map((p) => <ProductCard producto={p} />)}</div>
+    </section>
+  )}
+
+  {filas.map((f) => (
+    <section class="envoltura bloque">
+      <header class="bloque-cabeza">
+        <h2>{f.nombre}</h2>
+        <a href={`/${f.slug}`}>Ver el catálogo →</a>
+      </header>
+      <div class="grilla grilla-5">{f.productos.map((p) => <ProductCard producto={p} />)}</div>
+    </section>
+  ))}
+
+  <section class="envoltura bloque" id="como-comprar">
+    <div class="cierre">
+      <div class="cierre-texto">
+        <h2>{comoComprar.titulo}</h2>
+        <ol class="cierre-pasos">
+          {comoComprar.pasos.map((paso) => <li><strong>{paso.titulo}</strong><span>{paso.texto}</span></li>)}
+        </ol>
       </div>
-
-      <p class="aviso">{aviso}</p>
-
-      <div style="margin-top:34px">
-        <a href={whatsapp} class="btn btn-turquesa" target="_blank" rel="noopener">
-          Escribir por WhatsApp
-        </a>
-      </div>
+      <a href={whatsapp} class="btn btn-amarillo btn-grande" target="_blank" rel="noopener">Escribir por WhatsApp</a>
     </div>
   </section>
 </Layout>
+
+<script is:inline>
+  (function () {
+    var caja = document.querySelector(".cuenta[data-vence]");
+    if (!caja) return;
+    var fin = new Date(caja.dataset.vence).getTime();
+    var celdas = {};
+    caja.querySelectorAll("[data-u]").forEach(function (b) { celdas[b.dataset.u] = b; });
+    function dos(n) { return String(n).padStart(2, "0"); }
+    function pintar() {
+      var resta = Math.max(0, fin - Date.now());
+      var s = Math.floor(resta / 1000);
+      celdas.d.textContent = Math.floor(s / 86400);
+      celdas.h.textContent = dos(Math.floor((s % 86400) / 3600));
+      celdas.m.textContent = dos(Math.floor((s % 3600) / 60));
+      celdas.s.textContent = dos(s % 60);
+      if (resta === 0) clearInterval(reloj);
+    }
+    var reloj = setInterval(pintar, 1000);
+    pintar();
+  })();
+</script>

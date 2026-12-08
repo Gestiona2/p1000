@@ -1,17 +1,20 @@
 {
   "meta": {
     "titulo": "P1000 · Tu tienda, mil posibilidades",
-    "descripcion": "Calzado nacional, perfumería árabe, ropa infantil y juguetería. Catálogos de temporada con atención y pedidos por WhatsApp."
+    "descripcion": "Calzado nacional, perfumería árabe, juguetería, relojería y tecnología. Catálogos de temporada con atención y pedidos por WhatsApp."
   },
   "portada": {
-    "encabezado": "Temporada navideña",
     "titulo": "Tu tienda,",
     "tituloAcento": "mil posibilidades",
-    "texto": "Calzado, perfumería, ropa infantil y juguetes en un solo lugar. Mira el catálogo, elige lo que te guste y consúltanos por WhatsApp.",
-    "botonPrincipal": { "texto": "Ver calzado", "href": "/calzado" },
-    "botonSecundario": { "texto": "Cómo comprar", "href": "#como-comprar" },
-    "sello": "4 catálogos",
-    "selloTexto": "de temporada"
+    "texto": "Calzado para hombre, dama y niños, perfumería, juguetes, relojes y tecnología. Elige, arma tu pedido y lo confirmamos por WhatsApp.",
+    "botonPrincipal": {
+      "texto": "Ver catálogos",
+      "href": "#catalogos"
+    },
+    "botonSecundario": {
+      "texto": "Escribir por WhatsApp",
+      "href": "whatsapp"
+    }
   },
   "categorias": {
     "encabezado": "Catálogos",
@@ -22,10 +25,38 @@
     "encabezado": "Cómo comprar",
     "titulo": "Fácil, claro y con acompañamiento",
     "pasos": [
-      { "titulo": "Explora el catálogo", "texto": "Entra a la categoría, revisa las fotos y mira los detalles de cada referencia." },
-      { "titulo": "Consulta por WhatsApp", "texto": "Escríbenos con el producto que te gusta. Confirmamos tallas, precio y disponibilidad." },
-      { "titulo": "Recibe tu pedido", "texto": "Acordamos entrega y forma de pago por el mismo chat, sin complicaciones." }
+      {
+        "titulo": "Explora el catálogo",
+        "texto": "Entra a la categoría, revisa las fotos y mira los detalles de cada referencia."
+      },
+      {
+        "titulo": "Consulta por WhatsApp",
+        "texto": "Escríbenos con el producto que te gusta. Confirmamos tallas, precio y disponibilidad."
+      },
+      {
+        "titulo": "Recibe tu pedido",
+        "texto": "Acordamos entrega y forma de pago por el mismo chat, sin complicaciones."
+      }
     ]
   },
-  "aviso": "Los precios, tallas y la disponibilidad se confirman por WhatsApp antes de cerrar el pedido."
+  "aviso": "Los precios, tallas y la disponibilidad se confirman por WhatsApp antes de cerrar el pedido.",
+  "anuncio": "Temporada navideña · Pedidos por WhatsApp 313 476 9855",
+  "garantias": [
+    {
+      "titulo": "Pedido por WhatsApp",
+      "texto": "Arma el carrito y envíalo en un toque"
+    },
+    {
+      "titulo": "Precio confirmado",
+      "texto": "Te confirmamos valor y tallas antes de pagar"
+    },
+    {
+      "titulo": "Domicilio o recogida",
+      "texto": "Tú eliges cómo recibir"
+    },
+    {
+      "titulo": "Atención directa",
+      "texto": "Te responde una persona, no un robot"
+    }
+  ]
 }

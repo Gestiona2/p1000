@@ -5,6 +5,7 @@ import categorias from "../datos/categorias.json";
 import productos from "../datos/productos.json";
 import { enlaceWhatsApp, oferta } from "../lib/formato.js";
 import PromoFlash from "../components/PromoFlash.astro";
+import inicio from "../datos/inicio.json";
 
 interface Props {
   titulo: string;
@@ -47,6 +48,7 @@ const hayOfertas = productos.some((producto) => oferta(producto).descuento);
   </head>
 
   <body>
+    {inicio.anuncio && <div class="anuncio"><a href={whatsapp} target="_blank" rel="noopener">{inicio.anuncio}</a></div>}
     <header class="cabecera">
       <div class="envoltura cabecera-inner">
         <a href="/" class="logo" aria-label="P1000, inicio">

@@ -51,5 +51,6 @@ export function enlaceWhatsApp(numero, mensaje) {
 
 export function mensajeProducto(producto) {
   const color = producto.color ? `, color ${producto.color.toLowerCase()}` : "";
-  return `Hola P1000, me interesa "${producto.titulo}"${color}. ¿Me confirmas precio, tallas y disponibilidad?`;
+  const ref = producto.codigo_proveedor ? ` (Ref: ${producto.codigo_proveedor})` : "";
+  return `Hola P1000, me interesa "${producto.titulo}"${ref}${color}. ¿Me confirmas precio y disponibilidad?`;
 }

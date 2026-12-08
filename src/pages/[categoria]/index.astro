@@ -1,10 +1,11 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import ProductCard from "../components/ProductCard.astro";
-import categorias from "../datos/categorias.json";
-import productos from "../datos/productos.json";
-import sitio from "../datos/sitio.json";
-import { enlaceWhatsApp } from "../lib/formato.js";
+import Layout from "../../layouts/Layout.astro";
+import ProductCard from "../../components/ProductCard.astro";
+import categorias from "../../datos/categorias.json";
+import productos from "../../datos/productos.json";
+import sitio from "../../datos/sitio.json";
+import { enCatalogo, subcategoriasDe } from "../../lib/categorias.js";
+import { enlaceWhatsApp } from "../../lib/formato.js";
 
 export function getStaticPaths() {
   return categorias.map((categoria) => ({
@@ -14,7 +15,12 @@ export function getStaticPaths() {
 }
 
 const { categoria } = Astro.props;
-const lista = productos.filter((p) => p.categoria === categoria.slug);
+const lista = productos.filter((p) => enCatalogo(p, categoria.slug));
+const conProductos = (categoria.subcategorias || []).filter((s) => lista.some((p) => subcategoriasDe(p).includes(s.slug)));
+const grupos = [...new Set(conProductos.map((s) => s.grupo || "Tipo"))].map((grupo) => ({
+  grupo,
+  opciones: conProductos.filter((s) => (s.grupo || "Tipo") === grupo),
+}));
 const whatsapp = enlaceWhatsApp(
   sitio.whatsapp,
   `Hola P1000, quiero información del catálogo de ${categoria.nombre}.`
@@ -48,6 +54,13 @@ const titulo = `${categoria.nombre} · P1000`;
               aria-label={`Buscar productos en ${categoria.nombre}`}
             />
           </label>
+          {grupos.map((g) => (
+            <div class="chips-sub" role="group" aria-label={`Filtrar por ${g.grupo.toLowerCase()}`} data-grupo={g.grupo}>
+              <span class="chips-titulo">{g.grupo}</span>
+              <button type="button" class="chip activa" data-sub="" aria-pressed="true">Todo</button>
+              {g.opciones.map((s) => <button type="button" class="chip" data-sub={s.slug} aria-pressed="false">{s.nombre}</button>)}
+            </div>
+          ))}
           <span class="contador" id="contador">{lista.length} referencias</span>
         </div>
       )}
@@ -91,6 +104,26 @@ const titulo = `${categoria.nombre} · P1000`;
     var vacio = document.getElementById("sinResultados");
     if (!input || !grid) return;
 
+    var elegidos = {};
+    Array.prototype.slice.call(document.querySelectorAll(".chips-sub")).forEach(function (grupo) {
+      var chips = Array.prototype.slice.call(grupo.querySelectorAll(".chip"));
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          elegidos[grupo.dataset.grupo] = chip.dataset.sub;
+          chips.forEach(function (c) {
+            c.classList.toggle("activa", c === chip);
+            c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+          });
+          filtrar();
+        });
+      });
+    });
+    function cumpleFiltros(tarjeta) {
+      var subs = " " + (tarjeta.dataset.sub || "") + " ";
+      return Object.keys(elegidos).every(function (g) {
+        return !elegidos[g] || subs.indexOf(" " + elegidos[g] + " ") !== -1;
+      });
+    }
     var tarjetas = Array.prototype.slice.call(grid.querySelectorAll("[data-producto]"));
 
     function normalizar(texto) {
@@ -104,7 +137,7 @@ const titulo = `${categoria.nombre} · P1000`;
       var consulta = normalizar(input.value.trim());
       var visibles = 0;
       tarjetas.forEach(function (tarjeta) {
-        var coincide = !consulta || normalizar(tarjeta.dataset.buscar).indexOf(consulta) !== -1;
+        var coincide = (!consulta || normalizar(tarjeta.dataset.buscar).indexOf(consulta) !== -1) && cumpleFiltros(tarjeta);
         tarjeta.hidden = !coincide;
         if (coincide) visibles++;
       });
