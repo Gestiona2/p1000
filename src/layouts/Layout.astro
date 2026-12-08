@@ -202,5 +202,45 @@ const hayOfertas = productos.some((producto) => oferta(producto).descuento);
         });
       })();
     </script>
+    <script is:inline>
+      /* Carriles deslizables: flechas y barra de avance para que se note
+         que hay más productos a la derecha. Solo aparecen si hay desborde. */
+      (function () {
+        var carriles = document.querySelectorAll(".grilla-5, .banda-flash-items, .rail-catalogos");
+        carriles.forEach(function (carril) {
+          var ayuda = document.createElement("div");
+          ayuda.className = "carril-ayuda";
+          ayuda.innerHTML =
+            '<button type="button" class="carril-flecha" data-dir="-1" aria-label="Ver anteriores">‹</button>' +
+            '<span class="carril-barra"><span></span></span>' +
+            '<button type="button" class="carril-flecha" data-dir="1" aria-label="Ver más">›</button>';
+          carril.insertAdjacentElement("afterend", ayuda);
+          var relleno = ayuda.querySelector(".carril-barra span");
+          var flechas = ayuda.querySelectorAll(".carril-flecha");
+          function pintar() {
+            var max = carril.scrollWidth - carril.clientWidth;
+            ayuda.hidden = max <= 4;
+            if (max <= 4) return;
+            var visible = carril.clientWidth / carril.scrollWidth;
+            relleno.style.width = Math.max(visible * 100, 12) + "%";
+            relleno.style.transform = "translateX(" + (carril.scrollLeft / max) * (100 / visible - 100) + "%)";
+            flechas[0].disabled = carril.scrollLeft <= 4;
+            flechas[1].disabled = carril.scrollLeft >= max - 4;
+          }
+          flechas.forEach(function (b) {
+            b.addEventListener("click", function () {
+              var antes = carril.scrollLeft;
+              var destino = antes + Number(b.dataset.dir) * carril.clientWidth * 0.8;
+              carril.scrollTo({ left: destino, behavior: "smooth" });
+              // Si el navegador no anima (ahorro de energía), salta directo.
+              setTimeout(function () { if (carril.scrollLeft === antes) carril.scrollLeft = destino; }, 450);
+            });
+          });
+          carril.addEventListener("scroll", pintar, { passive: true });
+          window.addEventListener("resize", pintar);
+          pintar();
+        });
+      })();
+    </script>
   </body>
 </html>

@@ -1652,3 +1652,28 @@ body { background: #fff; }
   .chips-titulo { flex: none; min-width: 0; font-size: .74rem; margin-right: 2px; }
   .contador { font-size: .78rem; }
 }
+
+/* Ayuda de carriles (solo visible cuando hay desborde, en la práctica en celular) */
+.carril-ayuda { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.carril-barra { flex: 1; height: 4px; border-radius: 4px; background: var(--borde); overflow: hidden; }
+.carril-barra span { display: block; height: 100%; border-radius: 4px; background: var(--azul); transition: transform .15s linear; }
+.carril-flecha { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--azul); background: #fff; color: var(--azul); font: 700 1.3rem/1 var(--fuente-titulos); cursor: pointer; display: grid; place-content: center; padding-bottom: 3px; }
+.carril-flecha:disabled { opacity: .3; cursor: default; }
+.banda-flash .carril-ayuda { padding: 0 16px; }
+.banda-flash .carril-barra { background: rgba(255,255,255,.25); }
+.banda-flash .carril-barra span { background: var(--amarillo); }
+.banda-flash .carril-flecha { background: transparent; border-color: var(--amarillo); color: var(--amarillo); }
+@media (max-width: 560px) {
+  /* Se asoma la siguiente tarjeta: 2,3 por pantalla */
+  .grilla-5 > *, .banda-flash-items > * { width: calc((100vw - 32px - 20px) / 2.3); max-width: none; }
+  .rail-item { width: calc((100vw - 32px - 30px) / 3.3); }
+  /* Acciones de la tarjeta siempre en una línea */
+  .acciones-producto { flex-wrap: nowrap; }
+  .acciones-producto .btn:not(.btn-icono) { flex: 1 1 auto; min-width: 0; padding: 8px 6px; }
+  .acciones-producto .btn-icono { width: 32px; height: 32px; flex: none; }
+  .acciones-producto .btn-icono svg { width: 16px; height: 16px; }
+}
+@media (max-width: 560px) {
+  .rail-catalogos, .franja-garantias, .grilla-5, .banda-flash-items { scroll-padding-inline: 16px; }
+  .rail-item { width: calc((100vw - 32px - 20px) / 2.5); }
+}
