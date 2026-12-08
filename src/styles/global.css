@@ -1720,3 +1720,18 @@ body { background: #fff; }
     color: var(--turquesa-texto); font: 700 .84rem/1.3 var(--fuente-titulos); cursor: pointer;
   }
 }
+/* Celular: botones de la tarjeta uno debajo del otro, con texto */
+.btn-texto { display: none; }
+.precio strong, .precio s { white-space: nowrap; }
+@media (max-width: 560px) {
+  .acciones-producto { flex-direction: column; flex-wrap: nowrap; gap: 6px; }
+  .acciones-producto .btn,
+  .acciones-producto .btn-icono,
+  .acciones-producto .btn:not(.btn-icono) { width: 100%; height: auto; min-height: 36px; flex: none; padding: 8px 10px; font-size: .8rem; gap: 6px; }
+  .btn-texto { display: inline; }
+  .precio-oferta { display: flex; flex-wrap: wrap; column-gap: 6px; }
+}
+@media (max-width: 560px) {
+  .acciones-producto .btn svg { flex: none; width: 16px; height: 16px; }
+  .acciones-producto .btn { white-space: nowrap; }
+}
