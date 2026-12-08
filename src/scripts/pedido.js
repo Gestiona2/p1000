@@ -220,7 +220,7 @@ export function armarMensaje(pedido, datos) {
   if (datos.entrega) {
     partes.push(`Entrega: ${ENTREGAS[datos.entrega] || datos.entrega}`);
   }
-  if (datos.direccion) partes.push(`Dirección: ${datos.direccion}`);
+  if (datos.direccion) partes.push(`Dirección de envío: ${datos.direccion}`);
   if (datos.nota) partes.push(`Nota: ${datos.nota}`);
   partes.push("");
   partes.push(

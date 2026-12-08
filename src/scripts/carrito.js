@@ -4,7 +4,7 @@
  * Cada par se agrega con su talla y su color. Si se piden varios pares de la
  * misma referencia, se agregan uno por uno y el mensaje los enumera.
  */
-import { crearPedido, armarMensaje, ENTREGAS } from "./pedido.js";
+import { crearPedido, armarMensaje } from "./pedido.js";
 import { enlaceWhatsApp, precioCOP } from "../lib/formato.js";
 
 const CLAVE = "p1000-pedido-v2";
@@ -165,18 +165,8 @@ export function montarCarrito() {
         <label>Ciudad
           <input name="ciudad" required autocomplete="address-level2" placeholder="Bogotá" value="${escapar(previos.ciudad || "")}">
         </label>
-        <label>¿Cómo quieres recibirlo?
-          <select name="entrega">
-            ${Object.entries(ENTREGAS)
-              .map(
-                ([valor, texto]) =>
-                  `<option value="${valor}"${(previos.entrega || "coordinar") === valor ? " selected" : ""}>${texto}</option>`
-              )
-              .join("")}
-          </select>
-        </label>
-        <label>Dirección <span class="opcional">(si es a domicilio)</span>
-          <input name="direccion" autocomplete="street-address" placeholder="Cra 10 #20-30" value="${escapar(previos.direccion || "")}">
+        <label>Dirección de envío
+          <input name="direccion" required autocomplete="street-address" placeholder="Cra 10 #20-30, barrio, apto" value="${escapar(previos.direccion || "")}">
         </label>
         <label>Nota <span class="opcional">(opcional)</span>
           <textarea name="nota" rows="2" placeholder="Horario, referencia del lugar, etc.">${escapar(previos.nota || "")}</textarea>
@@ -232,7 +222,7 @@ export function montarCarrito() {
       return;
     }
 
-    const faltantes = ["nombre", "telefono", "ciudad"].filter(
+    const faltantes = ["nombre", "telefono", "ciudad", "direccion"].filter(
       (campo) => !String(datos[campo] || "").trim()
     );
     if (faltantes.length > 0) {
@@ -241,7 +231,7 @@ export function montarCarrito() {
       campo.classList.add("campo-falta");
       avisar(
         "Falta " +
-          { nombre: "tu nombre", telefono: "tu teléfono", ciudad: "la ciudad" }[faltantes[0]]
+          { nombre: "tu nombre", telefono: "tu teléfono", ciudad: "la ciudad", direccion: "la dirección de envío" }[faltantes[0]]
       );
       return;
     }
