@@ -1572,3 +1572,83 @@ body { background: #fff; }
 .banda-flash .tarjeta-producto h3 { font-size: 1.05rem; }
 .banda-flash .precio strong { font-size: 1.25rem; }
 .vitrina-badge { position: absolute; top: 10px; left: 10px; z-index: 1; padding: 5px 10px; border-radius: 999px; background: var(--amarillo); color: var(--azul); font: 800 .78rem/1 var(--fuente-titulos); }
+
+/* ============================================================
+   Celular (2026-12-08): carriles horizontales en vez de bloques
+   apilados, filtros en una sola línea deslizable y textos más cortos.
+   ============================================================ */
+.campo-busqueda { min-width: 0; max-width: 100%; }
+.campo-busqueda input { min-width: 0; }
+@media (max-width: 560px) {
+  .envoltura { padding: 0 16px; }
+
+  /* Carril genérico */
+  .rail-catalogos, .franja-garantias, .grilla-5, .banda-flash-items {
+    display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin: 0 -16px; padding: 2px 16px 6px; scrollbar-width: none;
+  }
+  .rail-catalogos::-webkit-scrollbar, .franja-garantias::-webkit-scrollbar,
+  .grilla-5::-webkit-scrollbar, .banda-flash-items::-webkit-scrollbar,
+  .chips-sub::-webkit-scrollbar { display: none; }
+  .rail-catalogos > *, .franja-garantias > *, .grilla-5 > *, .banda-flash-items > * { scroll-snap-align: start; flex: none; }
+  .grilla-5 > *, .grilla-5 > :nth-child(n) { display: flex; }
+
+  /* Catálogos: fichas pequeñas */
+  .rail-item { width: 128px; min-height: 0; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 12px; }
+  .rail-texto strong { font-size: .95rem; }
+  .rail-texto small { font-size: .72rem; }
+  .rail-item img { width: 44px; height: 44px; border-radius: 10px; order: -1; }
+  .rail-item .rail-svg { display: none; }
+
+  /* Garantías: una línea cada una */
+  .franja-garantias { margin-top: 8px; }
+  .franja-garantias li { width: 170px; padding: 10px 12px; }
+  .franja-garantias strong { font-size: .82rem; }
+  .franja-garantias span { font-size: .74rem; }
+
+  /* Productos en carril */
+  .grilla-5 > *, .banda-flash-items > * { width: 46vw; max-width: 200px; }
+  .bloque { padding-top: 26px; }
+  .bloque-cabeza { margin-bottom: 10px; }
+  .bloque-cabeza h2 { font-size: 1.25rem; }
+  .bloque-cabeza a { font-size: .85rem; }
+  .tarjeta-producto h3 { font-size: .88rem; }
+  .marca-producto { font-size: .62rem; }
+  .color-producto { font-size: .74rem; }
+  .precio { font-size: .9rem; }
+  .precio-ahorro { font-size: .72rem; }
+
+  /* Flash compacta: título y cuenta en un bloque, productos en carril */
+  .banda-flash { padding: 16px 0 14px; border-radius: 18px; gap: 12px; }
+  .banda-flash-cabeza { padding: 0 16px; gap: 8px; }
+  .banda-flash-cabeza h2 { font-size: 1.5rem; }
+  .banda-flash-cabeza p { display: none; }
+  .banda-flash-cabeza .btn { display: none; }
+  .cuenta { display: flex; align-items: center; gap: 10px; }
+  .cuenta span { margin: 0; font-size: .74rem; }
+  .cuenta-cifras { gap: 0 4px; }
+  .cuenta-cifras b { min-width: 34px; padding: 6px 4px; font-size: 1rem; border-radius: 8px; }
+  .cuenta-cifras small { font-size: .6rem; }
+  .banda-flash-items { margin: 0; padding: 2px 16px 4px; }
+  .banda-flash .tarjeta-producto .foto { aspect-ratio: 1; }
+  .banda-flash .tarjeta-producto h3 { font-size: .9rem; }
+
+  /* Portada */
+  .inicio-portada h1 { font-size: 2rem; margin-bottom: 10px; }
+  .inicio-vitrina { height: 220px; }
+
+  /* Cierre */
+  .cierre h2 { font-size: 1.25rem; }
+  .cierre-pasos li { font-size: .8rem; }
+  .btn-grande { width: 100%; }
+
+  /* Catálogo: filtros en una línea deslizable por grupo */
+  .catalogo-cabecera h1 { font-size: 1.8rem; }
+  .catalogo-cabecera p { font-size: .9rem; }
+  .barra-busqueda { margin-top: 16px; gap: 8px; }
+  .campo-busqueda { flex: 1 1 100%; height: 44px; }
+  .chips-sub { flex-wrap: nowrap; overflow-x: auto; gap: 6px; margin: 0 -16px; padding: 0 16px; scrollbar-width: none; }
+  .chips-sub .chip { flex: none; padding: 5px 12px; font-size: .8rem; }
+  .chips-titulo { flex: none; min-width: 0; font-size: .74rem; margin-right: 2px; }
+  .contador { font-size: .78rem; }
+}
