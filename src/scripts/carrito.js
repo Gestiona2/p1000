@@ -50,6 +50,8 @@ export function montarCarrito() {
   const colorPar = document.getElementById("parColor");
 
   let productoModal = null;
+
+  let modalPideTalla = true;
   // En celular el pedido se ve en dos pestañas: productos y datos.
   let pestana = "productos";
   let focoModal = null;
@@ -288,15 +290,19 @@ export function montarCarrito() {
 
     const colores = opcionesColor(producto);
     const tallas = opcionesTalla(producto);
+    const esPar = (producto.categoria || "calzado") === "calzado";
+    modalPideTalla = esPar || tallas.length > 0;
+    tallaPar.closest("label").hidden = !modalPideTalla;
+    colorPar.closest("label").firstChild.textContent = esPar ? "Color de este par" : "Color de esta unidad";
     tituloPar.textContent = producto.titulo || "Agregar al pedido";
     const indicaciones = [];
-    if (!tallas.length) indicaciones.push("La talla se confirma por WhatsApp.");
+    if (modalPideTalla && !tallas.length) indicaciones.push("La talla se confirma por WhatsApp.");
     if (colores.length > 1) indicaciones.push("Elige uno de los colores disponibles.");
     refPar.textContent = indicaciones.join(" ") || "Elige la talla para este par.";
     tallaPar.innerHTML = tallas.length
       ? tallas.map((talla) => `<option value="${escapar(talla)}">${escapar(talla)}</option>`).join("")
       : '<option value="Por confirmar">Por confirmar</option>';
-    tallaPar.value = tallas[0] || "Por confirmar";
+    tallaPar.value = modalPideTalla ? tallas[0] || "Por confirmar" : "";
     colorPar.innerHTML = colores.length
       ? colores.map((color) => `<option value="${escapar(color)}">${escapar(color)}</option>`).join("")
       : '<option value="">Por confirmar</option>';
@@ -305,7 +311,7 @@ export function montarCarrito() {
     modalFondo.hidden = false;
     modal.hidden = false;
     document.body.style.overflow = "hidden";
-    requestAnimationFrame(() => tallaPar.focus());
+    requestAnimationFrame(() => (modalPideTalla ? tallaPar : colorPar).focus());
   }
 
   function cerrarModal() {
@@ -321,9 +327,9 @@ export function montarCarrito() {
     evento.preventDefault();
     if (!productoModal) return;
 
-    const talla = tallaPar.value.trim();
+    const talla = modalPideTalla ? tallaPar.value.trim() : "";
     const color = colorPar.value.trim();
-    if (!talla) {
+    if (modalPideTalla && !talla) {
       tallaPar.focus();
       tallaPar.classList.add("campo-falta");
       avisar("Elige la talla de este par");
@@ -337,7 +343,8 @@ export function montarCarrito() {
     }
 
     pedido.agregar(productoModal, { talla, color });
-    avisar(talla === "Por confirmar" ? "Par agregado; talla por confirmar" : `Par talla ${talla} agregado`);
+    avisar(!modalPideTalla ? `Agregado: ${productoModal.titulo}, ${color.toLowerCase()}`
+      : talla === "Por confirmar" ? "Par agregado; talla por confirmar" : `Par talla ${talla} agregado`);
     cerrarModal();
   }
 
@@ -419,9 +426,9 @@ export function montarCarrito() {
         const formulario = document.getElementById(idFormulario);
         const talla = formulario?.querySelector("[name=talla]");
         const color = formulario?.querySelector("[name=color]");
-        if (!formulario || !talla || !color) return;
+        if (!formulario || !color) return;
 
-        if (!talla.value.trim()) {
+        if (talla && !talla.value.trim()) {
           talla.focus();
           talla.classList.add("campo-falta");
           avisar("Elige la talla de este par");
@@ -434,10 +441,14 @@ export function montarCarrito() {
           return;
         }
 
-        pedido.agregar(producto, { talla: talla.value, color: color.value });
-        avisar(`Par talla ${talla.value.trim()} agregado`);
-        talla.value = talla.options[0]?.value || "";
-        talla.focus();
+        pedido.agregar(producto, { talla: talla ? talla.value : "", color: color.value });
+        if (talla) {
+          avisar(`Par talla ${talla.value.trim()} agregado`);
+          talla.value = talla.options[0]?.value || "";
+          talla.focus();
+        } else {
+          avisar(`Agregado: ${producto.titulo}, ${color.value.toLowerCase()}`);
+        }
         return;
       }
 

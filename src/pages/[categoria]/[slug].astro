@@ -42,11 +42,12 @@ const filas = [
   ["Marca", producto.marca],
   ["Para", nombresDe("Para").join(", ")],
   ["Origen", nombresDe("Origen").join(", ")],
-  ["Color", producto.color],
+  [colores.length > 1 ? "Colores" : "Color", colores.length > 1 ? colores.join(", ") : producto.color],
   [cat.pide_talla ? "Tallas" : "Presentación", tallas || (producto.contenido_ml ? `${producto.contenido_ml} ml` : null)],
   ["Material", material],
   ["Aroma", nombresDe("Aroma").join(", ")],
   ["Ideal para", nombresDe("Ocasión").join(", ")],
+  ...(Array.isArray(producto.caracteristicas) ? producto.caracteristicas : []),
   ["Disponibilidad", producto.stock ? "Disponible para consulta" : "Agotado por ahora"],
   ["Código", producto.codigo],
 ].filter(([, valor]) => valor);
@@ -128,6 +129,7 @@ const confirmar = pideTalla ? "tallas y disponibilidad" : "disponibilidad";
           {pideOpciones && (
             <>
           <div class="elegir-par" id="formParDetalle">
+            {pideTalla && (
             <label>{cat.pide_talla ? `Talla de este ${unidad}` : "Presentación"}
               <select name="talla">
                 {opcionesTalla.length > 0
@@ -135,6 +137,7 @@ const confirmar = pideTalla ? "tallas y disponibilidad" : "disponibilidad";
                   : <option value="Por confirmar">Por confirmar</option>}
               </select>
             </label>
+            )}
             <label>{`Color de est${esPar ? "e par" : "a unidad"}`}
               <select name="color">
                 {colores.length > 0
@@ -144,7 +147,7 @@ const confirmar = pideTalla ? "tallas y disponibilidad" : "disponibilidad";
             </label>
           </div>
           <p class="nota-par">
-            {opcionesTalla.length > 0
+            {opcionesTalla.length > 0 || !pideTalla
               ? `Elige las opciones de cada ${unidad}. Si vas a pedir varios, agrégalos uno por uno.`
               : "Todavía no tenemos estas opciones cargadas: el pedido queda como “por confirmar” y se acuerda por WhatsApp."}
           </p>

@@ -1,332 +1,372 @@
 [
-  {
-    "slug": "calzado",
-    "nombre": "Calzado nacional",
-    "corto": "Calzado",
-    "titulo": "Calzado nacional",
-    "descripcion": "Calzado para hombre, dama y niños: deportivo, casual, formal y más. Consulta tallas, precio y disponibilidad por WhatsApp.",
-    "imagen": "/img/categorias/calzado.webp",
-    "orden": 1,
-    "activo": true,
-    "unidad": "par",
-    "pide_talla": true,
-    "subcategorias": [
-      {
-        "slug": "hombre",
-        "nombre": "Hombre",
-        "grupo": "Para"
-      },
-      {
-        "slug": "dama",
-        "nombre": "Dama",
-        "grupo": "Para"
-      },
-      {
-        "slug": "ninos",
-        "nombre": "Niños",
-        "grupo": "Para"
-      },
-      {
-        "slug": "deportivo",
-        "nombre": "Deportivo",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "casual",
-        "nombre": "Casual",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "formal",
-        "nombre": "Formal",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "botas",
-        "nombre": "Botas",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "sandalias",
-        "nombre": "Sandalias",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "cuero",
-        "nombre": "Cuero",
-        "grupo": "Material"
-      },
-      {
-        "slug": "sintetico",
-        "nombre": "Sintético",
-        "grupo": "Material"
-      },
-      {
-        "slug": "tela",
-        "nombre": "Tela",
-        "grupo": "Material"
-      }
-    ]
-  },
-  {
-    "slug": "perfumeria",
-    "nombre": "Perfumería",
-    "corto": "Perfumería",
-    "titulo": "Perfumería",
-    "descripcion": "Perfumes árabes e internacionales para dama, caballero y unisex. Filtra por aroma y ocasión, y consulta precio por WhatsApp.",
-    "imagen": "/img/categorias/perfumeria.webp",
-    "orden": 2,
-    "activo": true,
-    "unidad": "unidad",
-    "pide_talla": false,
-    "subcategorias": [
-      {
-        "slug": "dama",
-        "nombre": "Dama",
-        "grupo": "Para"
-      },
-      {
-        "slug": "caballero",
-        "nombre": "Caballero",
-        "grupo": "Para"
-      },
-      {
-        "slug": "unisex",
-        "nombre": "Unisex",
-        "grupo": "Para"
-      },
-      {
-        "slug": "arabes",
-        "nombre": "Árabes",
-        "grupo": "Origen"
-      },
-      {
-        "slug": "internacionales",
-        "nombre": "Internacionales",
-        "grupo": "Origen"
-      },
-      {
-        "slug": "perfume",
-        "nombre": "Perfume",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "splash",
-        "nombre": "Splash y body mist",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "sets",
-        "nombre": "Sets y estuches",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "dulce",
-        "nombre": "Dulce",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "citrico",
-        "nombre": "Cítrico",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "fresco",
-        "nombre": "Fresco",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "floral",
-        "nombre": "Floral",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "frutal",
-        "nombre": "Frutal",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "amaderado",
-        "nombre": "Amaderado",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "especiado",
-        "nombre": "Especiado",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "oriental",
-        "nombre": "Oriental intenso",
-        "grupo": "Aroma"
-      },
-      {
-        "slug": "noche",
-        "nombre": "Noche y fiesta",
-        "grupo": "Ocasión"
-      },
-      {
-        "slug": "cita",
-        "nombre": "Para seducir",
-        "grupo": "Ocasión"
-      },
-      {
-        "slug": "trabajo",
-        "nombre": "Trabajo",
-        "grupo": "Ocasión"
-      },
-      {
-        "slug": "diario",
-        "nombre": "Día a día",
-        "grupo": "Ocasión"
-      },
-      {
-        "slug": "lujoso",
-        "nombre": "Huele a lujo",
-        "grupo": "Ocasión"
-      }
-    ]
-  },
-  {
-    "slug": "jugueteria",
-    "nombre": "Juguetería",
-    "corto": "Juguetería",
-    "titulo": "Juguetería",
-    "descripcion": "Juguetes y detalles para la temporada. Consulta disponibilidad.",
-    "imagen": "/img/categorias/jugueteria.webp",
-    "orden": 3,
-    "activo": false,
-    "unidad": "unidad",
-    "pide_talla": false,
-    "subcategorias": [
-      {
-        "slug": "0-2",
-        "nombre": "0 a 2 años",
-        "grupo": "Edad"
-      },
-      {
-        "slug": "3-5",
-        "nombre": "3 a 5 años",
-        "grupo": "Edad"
-      },
-      {
-        "slug": "6-9",
-        "nombre": "6 a 9 años",
-        "grupo": "Edad"
-      },
-      {
-        "slug": "10-mas",
-        "nombre": "10 años o más",
-        "grupo": "Edad"
-      },
-      {
-        "slug": "didacticos",
-        "nombre": "Didácticos",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "munecas",
-        "nombre": "Muñecas",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "carros",
-        "nombre": "Carros",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "peluches",
-        "nombre": "Peluches",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "juegos-de-mesa",
-        "nombre": "Juegos de mesa",
-        "grupo": "Tipo"
-      }
-    ]
-  },
-  {
-    "slug": "relojeria",
-    "nombre": "Relojería",
-    "corto": "Relojería",
-    "titulo": "Relojería",
-    "descripcion": "Relojes para dama y caballero. Consulta modelos y disponibilidad.",
-    "imagen": "/img/categorias/relojeria.webp",
-    "orden": 4,
-    "activo": false,
-    "unidad": "unidad",
-    "pide_talla": false,
-    "subcategorias": [
-      {
-        "slug": "dama",
-        "nombre": "Dama",
-        "grupo": "Para"
-      },
-      {
-        "slug": "caballero",
-        "nombre": "Caballero",
-        "grupo": "Para"
-      },
-      {
-        "slug": "ninos",
-        "nombre": "Niños",
-        "grupo": "Para"
-      },
-      {
-        "slug": "analogo",
-        "nombre": "Análogo",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "digital",
-        "nombre": "Digital",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "inteligente",
-        "nombre": "Inteligente",
-        "grupo": "Tipo"
-      }
-    ]
-  },
-  {
-    "slug": "tecnologia",
-    "nombre": "Tecnología",
-    "corto": "Tecnología",
-    "titulo": "Tecnología",
-    "descripcion": "Accesorios y artículos tecnológicos. Consulta modelos y disponibilidad.",
-    "imagen": "/img/categorias/tecnologia.webp",
-    "orden": 5,
-    "activo": false,
-    "unidad": "unidad",
-    "pide_talla": false,
-    "subcategorias": [
-      {
-        "slug": "audifonos",
-        "nombre": "Audífonos",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "cargadores",
-        "nombre": "Cargadores y cables",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "parlantes",
-        "nombre": "Parlantes",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "smartwatch",
-        "nombre": "Smartwatch",
-        "grupo": "Tipo"
-      },
-      {
-        "slug": "accesorios-celular",
-        "nombre": "Accesorios para celular",
-        "grupo": "Tipo"
-      }
-    ]
-  }
+ {
+  "slug": "calzado",
+  "nombre": "Calzado nacional",
+  "corto": "Calzado",
+  "titulo": "Calzado nacional",
+  "descripcion": "Calzado para hombre, dama y niños: deportivo, casual, formal y más. Consulta tallas, precio y disponibilidad por WhatsApp.",
+  "imagen": "/img/categorias/calzado.webp",
+  "orden": 1,
+  "activo": true,
+  "unidad": "par",
+  "pide_talla": true,
+  "subcategorias": [
+   {
+    "slug": "hombre",
+    "nombre": "Hombre",
+    "grupo": "Para"
+   },
+   {
+    "slug": "dama",
+    "nombre": "Dama",
+    "grupo": "Para"
+   },
+   {
+    "slug": "ninos",
+    "nombre": "Niños",
+    "grupo": "Para"
+   },
+   {
+    "slug": "deportivo",
+    "nombre": "Deportivo",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "casual",
+    "nombre": "Casual",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "formal",
+    "nombre": "Formal",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "botas",
+    "nombre": "Botas",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "sandalias",
+    "nombre": "Sandalias",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "cuero",
+    "nombre": "Cuero",
+    "grupo": "Material"
+   },
+   {
+    "slug": "sintetico",
+    "nombre": "Sintético",
+    "grupo": "Material"
+   },
+   {
+    "slug": "tela",
+    "nombre": "Tela",
+    "grupo": "Material"
+   }
+  ]
+ },
+ {
+  "slug": "perfumeria",
+  "nombre": "Perfumería",
+  "corto": "Perfumería",
+  "titulo": "Perfumería",
+  "descripcion": "Perfumes árabes e internacionales para dama, caballero y unisex. Filtra por aroma y ocasión, y consulta precio por WhatsApp.",
+  "imagen": "/img/categorias/perfumeria.webp",
+  "orden": 2,
+  "activo": true,
+  "unidad": "unidad",
+  "pide_talla": false,
+  "subcategorias": [
+   {
+    "slug": "dama",
+    "nombre": "Dama",
+    "grupo": "Para"
+   },
+   {
+    "slug": "caballero",
+    "nombre": "Caballero",
+    "grupo": "Para"
+   },
+   {
+    "slug": "unisex",
+    "nombre": "Unisex",
+    "grupo": "Para"
+   },
+   {
+    "slug": "arabes",
+    "nombre": "Árabes",
+    "grupo": "Origen"
+   },
+   {
+    "slug": "internacionales",
+    "nombre": "Internacionales",
+    "grupo": "Origen"
+   },
+   {
+    "slug": "perfume",
+    "nombre": "Perfume",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "splash",
+    "nombre": "Splash y body mist",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "sets",
+    "nombre": "Sets y estuches",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "dulce",
+    "nombre": "Dulce",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "citrico",
+    "nombre": "Cítrico",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "fresco",
+    "nombre": "Fresco",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "floral",
+    "nombre": "Floral",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "frutal",
+    "nombre": "Frutal",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "amaderado",
+    "nombre": "Amaderado",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "especiado",
+    "nombre": "Especiado",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "oriental",
+    "nombre": "Oriental intenso",
+    "grupo": "Aroma"
+   },
+   {
+    "slug": "noche",
+    "nombre": "Noche y fiesta",
+    "grupo": "Ocasión"
+   },
+   {
+    "slug": "cita",
+    "nombre": "Para seducir",
+    "grupo": "Ocasión"
+   },
+   {
+    "slug": "trabajo",
+    "nombre": "Trabajo",
+    "grupo": "Ocasión"
+   },
+   {
+    "slug": "diario",
+    "nombre": "Día a día",
+    "grupo": "Ocasión"
+   },
+   {
+    "slug": "lujoso",
+    "nombre": "Huele a lujo",
+    "grupo": "Ocasión"
+   }
+  ]
+ },
+ {
+  "slug": "jugueteria",
+  "nombre": "Juguetería",
+  "corto": "Juguetería",
+  "titulo": "Juguetería",
+  "descripcion": "Juguetes y detalles para la temporada. Consulta disponibilidad.",
+  "imagen": "/img/categorias/jugueteria.webp",
+  "orden": 3,
+  "activo": false,
+  "unidad": "unidad",
+  "pide_talla": false,
+  "subcategorias": [
+   {
+    "slug": "0-2",
+    "nombre": "0 a 2 años",
+    "grupo": "Edad"
+   },
+   {
+    "slug": "3-5",
+    "nombre": "3 a 5 años",
+    "grupo": "Edad"
+   },
+   {
+    "slug": "6-9",
+    "nombre": "6 a 9 años",
+    "grupo": "Edad"
+   },
+   {
+    "slug": "10-mas",
+    "nombre": "10 años o más",
+    "grupo": "Edad"
+   },
+   {
+    "slug": "didacticos",
+    "nombre": "Didácticos",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "munecas",
+    "nombre": "Muñecas",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "carros",
+    "nombre": "Carros",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "peluches",
+    "nombre": "Peluches",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "juegos-de-mesa",
+    "nombre": "Juegos de mesa",
+    "grupo": "Tipo"
+   }
+  ]
+ },
+ {
+  "slug": "relojeria",
+  "nombre": "Relojería",
+  "corto": "Relojería",
+  "titulo": "Relojería",
+  "descripcion": "Relojes para dama y caballero. Consulta modelos y disponibilidad.",
+  "imagen": "/img/categorias/relojeria.webp",
+  "orden": 4,
+  "activo": false,
+  "unidad": "unidad",
+  "pide_talla": false,
+  "subcategorias": [
+   {
+    "slug": "dama",
+    "nombre": "Dama",
+    "grupo": "Para"
+   },
+   {
+    "slug": "caballero",
+    "nombre": "Caballero",
+    "grupo": "Para"
+   },
+   {
+    "slug": "ninos",
+    "nombre": "Niños",
+    "grupo": "Para"
+   },
+   {
+    "slug": "analogo",
+    "nombre": "Análogo",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "digital",
+    "nombre": "Digital",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "inteligente",
+    "nombre": "Inteligente",
+    "grupo": "Tipo"
+   }
+  ]
+ },
+ {
+  "slug": "tecnologia",
+  "nombre": "Tecnología",
+  "corto": "Tecnología",
+  "titulo": "Tecnología",
+  "descripcion": "Accesorios y artículos tecnológicos. Consulta modelos y disponibilidad.",
+  "imagen": "/img/categorias/tecnologia.webp",
+  "orden": 5,
+  "activo": true,
+  "unidad": "unidad",
+  "pide_talla": false,
+  "subcategorias": [
+   {
+    "slug": "audifonos",
+    "nombre": "Audífonos",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "cargadores",
+    "nombre": "Cargadores y cables",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "parlantes",
+    "nombre": "Parlantes",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "smartwatch",
+    "nombre": "Smartwatch",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "accesorios-celular",
+    "nombre": "Accesorios para celular",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "microfonos",
+    "nombre": "Micrófonos",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "camaras",
+    "nombre": "Cámaras y seguridad",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "pantallas-y-juegos",
+    "nombre": "Pantallas y juegos",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "cuidado-personal",
+    "nombre": "Cuidado personal",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "hogar-y-cocina",
+    "nombre": "Hogar y cocina",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "luces-y-ventiladores",
+    "nombre": "Luces y ventiladores",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "soportes-y-tripodes",
+    "nombre": "Soportes y trípodes",
+    "grupo": "Tipo"
+   },
+   {
+    "slug": "carro",
+    "nombre": "Carro",
+    "grupo": "Tipo"
+   }
+  ]
+ }
 ]
