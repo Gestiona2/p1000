@@ -27113,17 +27113,18 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/lampara-medusa-decorativa.webp"
+   "/img/productos/tecnologia/lampara-medusa-decorativa.webp",
+   "/img/productos/tecnologia/lampara-medusa-decorativa-2.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Lámpara medusa decorativa. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "Lámpara decorativa con diseño de medusa, cuerpo blanco y tentáculos colgantes que aportan un estilo moderno y original. Diseño inspirado en una medusa marina. Estructura con tentáculos decorativos. Base transparente para exhibición.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 105,
    "precio_mayorista": 38000,
    "pvp_sugerido": 75900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "AE0602"
@@ -28181,15 +28182,44 @@
   "imagenes": [
    "/img/productos/tecnologia/camara-monitor-para-bebes.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Cámara monitor para bebés. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "RESOLUCIÓN DE CÁMARA",
+    "PANTALLA: 2.8 pulgadas (320 x 240 pixeles)"
+   ],
+   [
+    "TECNOLOGÍA DE TRANSMISIÓN",
+    "— Inalámbrica 2.4G"
+   ],
+   [
+    "AUDIO BIDIRECCIONAL",
+    "Intercomunicador de voz E"
+   ],
+   [
+    "DETECCIÓN D DE SONIDO",
+    "VISIÓN NOCTURNA:"
+   ],
+   [
+    "DETECCIÓN DE TEMPERATURA",
+    "Integrada"
+   ],
+   [
+    "FUNCIONES ADICIONALES",
+    "CEET"
+   ],
+   [
+    "ALIMENTACIÓN",
+    "BATERÍA:"
+   ]
+  ],
+  "descripcion": "Menos de 50 metros (interior).",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 67,
    "precio_mayorista": 95500,
    "pvp_sugerido": 165000,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MY-7252"
@@ -28591,7 +28621,48 @@
   "imagenes": [
    "/img/productos/tecnologia/tripode-con-palo-selfie.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "ALTURA MÁXIMA",
+    "1.80 metros"
+   ],
+   [
+    "MATERIAL PRINCIPAL",
+    "ABS"
+   ],
+   [
+    "ROTACIÓN",
+    "360"
+   ],
+   [
+    "TECNOLOGÍA",
+    "Seguimiento inteligente con lA"
+   ],
+   [
+    "CONTROL",
+    "Gestos inteligertes y control remoto multifunción d"
+   ],
+   [
+    "CAPACIDAD DE BATERÍA",
+    "1800 mAh"
+   ],
+   [
+    "CORRIENTE DE CARGA",
+    "Aproximadamente 0.7A"
+   ],
+   [
+    "DISTANCIA DE FUNCIONAMIENTO",
+    "1 a 4 metros E"
+   ],
+   [
+    "COMPATIBILIDAD DEL SOPORTE",
+    "E Celulares de 65 a 95 mm de ancho"
+   ],
+   [
+    "ORIENTACIÓN",
+    ": HMorizantal v vertical"
+   ]
+  ],
   "descripcion": "Trípode con palo selfie. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -28599,7 +28670,7 @@
    "precio_mayorista": 95000,
    "pvp_sugerido": 129900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MY-7859"
@@ -28673,7 +28744,40 @@
   "imagenes": [
    "/img/productos/tecnologia/plancha-remington-aguacate-marca-conocida.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Placas",
+    "Flotantes de cerámica avanzada"
+   ],
+   [
+    "Tecnología",
+    "Con microacondicionadore de aguacate y macadamia"
+   ],
+   [
+    "Temperatura",
+    "Ajustable de 150 *C a 230 *C"
+   ],
+   [
+    "Pantalla",
+    "Control digital de temperatura"
+   ],
+   [
+    "Calentamiento",
+    "Rápido"
+   ],
+   [
+    "Beneficios",
+    "Reduce el frizz, mejora el brillo y la suavidad"
+   ],
+   [
+    "Uso",
+    "Ideal per diferentes tipos de cabello"
+   ],
+   [
+    "Garantía",
+    "2 años (según empaque)"
+   ]
+  ],
   "descripcion": "Plancha Remington aguacate (marca conocida). Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -28681,7 +28785,7 @@
    "precio_mayorista": 147000,
    "pvp_sugerido": 229900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "S9960"
@@ -28837,15 +28941,20 @@
   "imagenes": [
    "/img/productos/tecnologia/audifono-gamer-kg-300-7-1.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Audífono gamer KG-300 7.1. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Impedancia",
+    "32 Q. Compatible con PC, celulares, Nintend UA Switch, Xbox y PS5"
+   ]
+  ],
+  "descripcion": "MOD luminación RGB. 7)» Altavoces de 50 mm. M8 Batería recargable de 1000 mAh. AGD Autonomía de 40 a 60 horas. Alcance inalámbrico de 10 metros. y Frecuencia de respuesta: 20 Hz - 20 kH.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 25,
    "precio_mayorista": 150000,
    "pvp_sugerido": 199900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "KG-300"
@@ -28919,15 +29028,44 @@
   "imagenes": [
    "/img/productos/tecnologia/parlante-niatec-portable.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Parlante Niatec portable. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Potencia",
+    "30W RMS"
+   ],
+   [
+    "Tweeter",
+    "1 de 2 pulgadas"
+   ],
+   [
+    "Batería",
+    "Recargable de 4.800 mAh"
+   ],
+   [
+    "Función",
+    "Karaoke"
+   ],
+   [
+    "Entradas",
+    "2 para micrófonos"
+   ],
+   [
+    "Controles",
+    "3 perillas de ajuste"
+   ],
+   [
+    "Peso",
+    "1,83 kg"
+   ]
+  ],
+  "descripcion": "Ro de batería: Litio (Li-ion).",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 42,
    "precio_mayorista": 140000,
    "pvp_sugerido": 210900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "NIATEC"
@@ -29042,7 +29180,44 @@
   "imagenes": [
    "/img/productos/tecnologia/secador-remington-macadamia.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Rejilla",
+    "Con recubrimiento de cerámica y macadamia"
+   ],
+   [
+    "Tecnología",
+    "lóni reduci el frizz y la estática"
+   ],
+   [
+    "Ajustes",
+    "6 de temperatura y velocidad"
+   ],
+   [
+    "Función",
+    "Ráfaga de aire frío"
+   ],
+   [
+    "Modo",
+    "ECO para ahorro de energía"
+   ],
+   [
+    "Filtro",
+    "De aire removible"
+   ],
+   [
+    "Incluye",
+    "Boquilla concentradora y difusor"
+   ],
+   [
+    "Voltaje",
+    "125 V / 60 Hz"
+   ],
+   [
+    "Garantía",
+    "2 años (según empaque)"
+   ]
+  ],
   "descripcion": "Secador Remington macadamia. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -29050,7 +29225,7 @@
    "precio_mayorista": 135000,
    "pvp_sugerido": 199900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "D3017"
@@ -29740,14 +29915,14 @@
    "/img/productos/tecnologia/set-destornillador-electrico.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Set destornillador eléctrico. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "Capacidad de. Aproximadamente 2 horas. Siro hacia adelante. Negro con detalles rojos. —.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 55,
    "precio_mayorista": 22000,
    "pvp_sugerido": 44900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "CY-0210"
@@ -30108,7 +30283,40 @@
   "imagenes": [
    "/img/productos/tecnologia/audifonos-u60-tws.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Bluetooth",
+    "V5.3"
+   ],
+   [
+    "Alcance",
+    "Hasta 10 metros"
+   ],
+   [
+    "Sistema de control",
+    "Táctil inteligente"
+   ],
+   [
+    "Batería de audífonos",
+    "30 mAh"
+   ],
+   [
+    "Batería del estuche",
+    "300 mAh"
+   ],
+   [
+    "Autonomía",
+    "Más de 4 horas"
+   ],
+   [
+    "Tiempo de carga del estuche",
+    "Aproximadamente 1 hora"
+   ],
+   [
+    "Indicador de carga",
+    "apo rápida:"
+   ]
+  ],
   "descripcion": "Audífonos U60 TWS. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -30116,7 +30324,7 @@
    "precio_mayorista": 18000,
    "pvp_sugerido": 39900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada a mano del catálogo del proveedor",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "U60"
@@ -30436,15 +30644,28 @@
   "imagenes": [
    "/img/productos/tecnologia/mini-pistola-masajeadora.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Mini pistola masajeadora. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Tipos de cabezales",
+    "Esférico, tipo horquilla, É plano y puntiagudo"
+   ],
+   [
+    "Dimensiones del empaque",
+    "¿ 219 x 164 x 64 mm"
+   ],
+   [
+    "Uso recomendado",
+    "Masajes musculares, relajación y bienestar"
+   ]
+  ],
+  "descripcion": "Batería f recargable. Niveles. De velocidad: Peso neto: 410 gramos.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 47,
    "precio_mayorista": 30000,
    "pvp_sugerido": 54900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MD-MG203"
@@ -30969,15 +31190,48 @@
   "imagenes": [
    "/img/productos/tecnologia/quitamotas-recargable.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Quitamotas recargable. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Función principal",
+    "Eliminación de motas y pelusas de prendas textiles"
+   ],
+   [
+    "Potencia nominal",
+    "E 8 W"
+   ],
+   [
+    "Batería recargable",
+    "500 mAh"
+   ],
+   [
+    "Niveles de velocidad",
+    "3 ajustables"
+   ],
+   [
+    "Pantalla",
+    ")"
+   ],
+   [
+    "Digital LCD",
+    "Peso neto:"
+   ],
+   [
+    "Sistema de control",
+    "Botón de encendido"
+   ],
+   [
+    "Accesorios incluidos",
+    "Cepillo de limpieza, cable de carga y manual de usuario o"
+   ]
+  ],
+  "descripcion": "Ncionamiento.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 48,
    "precio_mayorista": 22000,
    "pvp_sugerido": 44900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MD-FY-225"
@@ -31008,7 +31262,8 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/patillera-profesional.webp"
+   "/img/productos/tecnologia/patillera-profesional.webp",
+   "/img/productos/tecnologia/patillera-profesional-2.webp"
   ],
   "caracteristicas": [],
   "descripcion": "Patillera profesional. Consulta colores, modelos y disponibilidad por WhatsApp.",
@@ -31018,7 +31273,7 @@
    "precio_mayorista": 22000,
    "pvp_sugerido": 44900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MY-7567"
@@ -31256,15 +31511,36 @@
   "imagenes": [
    "/img/productos/tecnologia/audifonos-de-peluche-unicornio-regalo.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Audífonos de peluche unicornio (regalo). Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Conectividad",
+    "Bluetooth 5.3"
+   ],
+   [
+    "Sonido",
+    "audio inalámbrico de alta fidelidad"
+   ],
+   [
+    "Batería",
+    "recargable de larga duración, según fabricante"
+   ],
+   [
+    "Memoria",
+    "compatible con tarjeta TF (microSD)"
+   ],
+   [
+    "Diseño",
+    "diadema acolchada con orejas de conejo y acabado multicolor"
+   ]
+  ],
+  "descripcion": "Audífonos Bluetooth tipo diadema con diseño de conejo, textura suave de peluche y colores pastel. H Uso: ideales para escuchar.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 62,
    "precio_mayorista": 55000,
    "pvp_sugerido": 85900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "WBK869"
@@ -31379,7 +31655,44 @@
   "imagenes": [
    "/img/productos/tecnologia/plancha-remington-mystilist.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Placas",
+    "Flotantes extralargas y delgadas con recubrimiento de cerámica"
+   ],
+   [
+    "Temperatura",
+    "200 *C"
+   ],
+   [
+    "Calentamiento",
+    "Rápido en 30 segundos"
+   ],
+   [
+    "Distribución",
+    "Uniforme del calor"
+   ],
+   [
+    "Indicador",
+    "LED de encendido y listo para usar"
+   ],
+   [
+    "Apagado",
+    "Automático"
+   ],
+   [
+    "Cierre",
+    "De seguridad"
+   ],
+   [
+    "Diseño",
+    "Curvo y cable giratorio"
+   ],
+   [
+    "Garantía",
+    "2 años (según empaque)"
+   ]
+  ],
   "descripcion": "Plancha Remington Mystilist. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -31387,7 +31700,7 @@
    "precio_mayorista": 115000,
    "pvp_sugerido": 149900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "A1150"
@@ -31420,7 +31733,40 @@
   "imagenes": [
    "/img/productos/tecnologia/secador-remington-mystilist.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Potencia",
+    "Nominal de 1.875 W"
+   ],
+   [
+    "Ajustes",
+    "2 de temperatura y velocidad. á Función: Ráfaga de aire frío"
+   ],
+   [
+    "Rejilla",
+    "Con recubrimiento de cerámica"
+   ],
+   [
+    "Distribución",
+    "Uniforme y constante del calor"
+   ],
+   [
+    "Incluye",
+    "Boquilla concentradora de aire"
+   ],
+   [
+    "Diseño",
+    "Compacto y práctico"
+   ],
+   [
+    "Aro",
+    "Para colgar"
+   ],
+   [
+    "Garantía",
+    "2 años (según empaque"
+   ]
+  ],
   "descripcion": "Secador Remington Mystilist. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -31428,7 +31774,7 @@
    "precio_mayorista": 115000,
    "pvp_sugerido": 149900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "D1150"
@@ -31748,15 +32094,52 @@
   "imagenes": [
    "/img/productos/tecnologia/plancha-remington-keratina.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Plancha Remington keratina. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Placas",
+    "Flotantes con . recubrimiento de cerámica"
+   ],
+   [
+    "Tecnología",
+    "Con microacondicionadores de keratina y aceite de argán"
+   ],
+   [
+    "Indicador",
+    "LED de temperatura"
+   ],
+   [
+    "Calentamiento",
+    "Rápido"
+   ],
+   [
+    "Apagado",
+    "Automático"
+   ],
+   [
+    "Cierre",
+    "De seguridad"
+   ],
+   [
+    "Cable",
+    "Extralargo de 3 metros"
+   ],
+   [
+    "Beneficio",
+    "Reduce el frizz, brinda mayor brillo y suavidad"
+   ],
+   [
+    "Garantía",
+    "2 años (según empaque)"
+   ]
+  ],
+  "descripcion": "De 160 *C a 230\"C.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 4,
    "precio_mayorista": 165000,
    "pvp_sugerido": 239900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "S8599"
@@ -31994,15 +32377,44 @@
   "imagenes": [
    "/img/productos/tecnologia/audifonos-de-peluche-regalo.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Audífonos de peluche (regalo). Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Conectividad",
+    "Bluetooth 5.3"
+   ],
+   [
+    "Sonido",
+    "Hi-Fi de alta"
+   ],
+   [
+    "Audio",
+    "tecnología HD Voice"
+   ],
+   [
+    "Batería",
+    "recargable de gran capacidad, según fabricante"
+   ],
+   [
+    "Memoria",
+    "compatible con tarjeta TF (microSD)"
+   ],
+   [
+    "Diseño",
+    "diadema acolchada con orejas de oso y acabado dE en peluche. A,"
+   ],
+   [
+    "Uso",
+    "ideales para escuchar E y música y disfrutar de contenido multimedia. P"
+   ]
+  ],
+  "descripcion": "Estto tierno y moderno.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 61,
    "precio_mayorista": 49000,
    "pvp_sugerido": 75900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "WBK862"
@@ -32035,15 +32447,44 @@
   "imagenes": [
    "/img/productos/tecnologia/plancha-remington-ancha.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Plancha Remington ancha. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Placas",
+    "Anchas flotantes de 110 mm de largo"
+   ],
+   [
+    "Recubrimiento",
+    "De cerámica y turmalina"
+   ],
+   [
+    "Calentamiento",
+    "Rápido"
+   ],
+   [
+    "Tecnología",
+    "De calor infrarrojo"
+   ],
+   [
+    "Beneficio",
+    "Ma brillo, suavidad y reducción del frizz"
+   ],
+   [
+    "Uso",
+    "Ideal para cabello abundante, grueso o largo"
+   ],
+   [
+    "Garantía",
+    "2 años (según empaque)"
+   ]
+  ],
+  "descripcion": "De 150 *C a 230 *C. 31h Pantalla: Y control digital de temperatura.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 5,
    "precio_mayorista": 180000,
    "pvp_sugerido": 249900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "S8520TDS"
@@ -32199,15 +32640,32 @@
   "imagenes": [
    "/img/productos/tecnologia/mini-parlante-egg-neo-luces.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Mini parlante EGG NEO luces. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Batería",
+    "111) 500 mAh recargable"
+   ],
+   [
+    "Autonomía",
+    "2 a 4 horas"
+   ],
+   [
+    "Protección",
+    "0 IPX5, resistente a salpicaduras de agua. y to rado para"
+   ],
+   [
+    "Tecnología",
+    "CD TWS para conectar dos parlantes compatibles"
+   ]
+  ],
+  "descripcion": "27 Ialámbrica. Bajos reforzados (Extra Bass). Ranura para tarjeta MicroSD. O Protección OVP contra sobretensión.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 39,
    "precio_mayorista": 32000,
    "pvp_sugerido": 54900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "EGG-NEO"
@@ -32361,9 +32819,47 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/linterna-laser-recargable.webp"
+   "/img/productos/tecnologia/linterna-laser-recargable.webp",
+   "/img/productos/tecnologia/linterna-laser-recargable-2.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "TECNOLOGÍA DE ILUMINACIÓN",
+    "Láser"
+   ],
+   [
+    "BRILLO",
+    "Súper alto"
+   ],
+   [
+    "ALCANCE",
+    "Hasta 1200 metros"
+   ],
+   [
+    "ENFOQUE",
+    "Zoom telescópico ajustable"
+   ],
+   [
+    "ILUMINACIÓN ADICIONAL",
+    "Luces laterales rojas y amarillas"
+   ],
+   [
+    "BATERÍA",
+    "Recargable de gran capacidad"
+   ],
+   [
+    "PUERTOS",
+    "Tipo C (carga) y USB (salida)"
+   ],
+   [
+    "FUNCIÓN ADICIONAL",
+    "Banco de energía"
+   ],
+   [
+    "MATERIAL",
+    "ACCESORIO: > Correa de sujeción eE"
+   ]
+  ],
   "descripcion": "Linterna láser recargable. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -32371,7 +32867,7 @@
    "precio_mayorista": 42000,
    "pvp_sugerido": 59900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada a mano del catálogo del proveedor",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MY-7644"
@@ -32404,15 +32900,36 @@
   "imagenes": [
    "/img/productos/tecnologia/mini-licuadora-portatil-mohl.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Mini licuadora portátil Mohl. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Velocidad del motor",
+    "20.000 RPM"
+   ],
+   [
+    "Pantalla",
+    "Digital LCD"
+   ],
+   [
+    "Autonomía estimada",
+    "15 a 20 vasos de jugo por carga"
+   ],
+   [
+    "Tiempo de car",
+    "Aproximadame 4 horas"
+   ],
+   [
+    "Cuchillas",
+    "Integradas"
+   ]
+  ],
+  "descripcion": "Capacidad. De batería: 1500 mAh. B Colores disponibles: Blanco y negro. Potencia.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 53,
    "precio_mayorista": 45000,
    "pvp_sugerido": 69900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "AJ03"
@@ -32525,17 +33042,35 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/licuadora-multifuncional.webp"
+   "/img/productos/tecnologia/licuadora-multifuncional.webp",
+   "/img/productos/tecnologia/licuadora-multifuncional-2.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Licuadora multifuncional. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Potencia",
+    "1200W"
+   ],
+   [
+    "Velocidad de rotación",
+    "20.000 RPM"
+   ],
+   [
+    "Voltaje",
+    "110-240V"
+   ],
+   [
+    "Frecuencia",
+    "Material del vaso:"
+   ]
+  ],
+  "descripcion": "1.5 litros (1500 ml).",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 84,
    "precio_mayorista": 63000,
    "pvp_sugerido": 89900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MY-7518"
@@ -32650,15 +33185,36 @@
   "imagenes": [
    "/img/productos/tecnologia/hidrolavadora-inalambrica.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Hidrolavadora inalámbrica. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Tipo de batería",
+    "lones de litio Li-ion)"
+   ],
+   [
+    "Boquilla",
+    "Multifunción ajustable"
+   ],
+   [
+    "Color",
+    "Negro con detalles azules"
+   ],
+   [
+    "Sistema de aspiración",
+    "Entrada de agua mediante manguera y filtro"
+   ],
+   [
+    "Uso recomendado",
+    "Sp Limpieza de vehículos, motocicletas, bicicletas, patios y superficies exteriores"
+   ]
+  ],
+  "descripcion": "Cantidad de baterías. Mostradas: 1 unidad. Recargable / Inalámbrica. Modos de.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 45,
    "precio_mayorista": 80000,
    "pvp_sugerido": 104900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "8103"
@@ -32978,15 +33534,40 @@
   "imagenes": [
    "/img/productos/tecnologia/hidrolavadora-inalambrica-44.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Hidrolavadora inalámbrica. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Tipo de batería",
+    "lones de litio Li-ion)"
+   ],
+   [
+    "J pulverización",
+    "6 tipos de chorro"
+   ],
+   [
+    "Color",
+    "Negro con detalles rojos"
+   ],
+   [
+    "Conexión de agua",
+    "Mediante manguera de succión"
+   ],
+   [
+    "Uso recomendado",
+    "Limpieza de vehículos, motocicletas, bicicletas, patios y superficies exteriores J"
+   ],
+   [
+    "Accesorios mostrados",
+    "Manguera de succión, filtro de agua, ecipiente para detergente, boquillas, adaptadores, cargador, batería y € maletín de transporte"
+   ]
+  ],
+  "descripcion": "Recargable / Inalámbrica. Multifunción ajustable. AN, Modos de.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 44,
    "precio_mayorista": 86000,
    "pvp_sugerido": 109900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "8107"
@@ -33757,7 +34338,44 @@
   "imagenes": [
    "/img/productos/tecnologia/mini-picatodo-recargable.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Potencia nominal",
+    "E 40 W o. 1200 mAh (A"
+   ],
+   [
+    "Batería recargable",
+    "Capacidad del recipiente: NA 350 ml"
+   ],
+   [
+    "Materiales de fabricación",
+    "Polipropileno (PP), > vidrio y acero inoxidable"
+   ],
+   [
+    "Material de las cuchillas",
+    "o Acero inoxidable"
+   ],
+   [
+    "Color",
+    "Blanco con detalles decorativos en tono rosado"
+   ],
+   [
+    "Peso neto",
+    "530 gramos"
+   ],
+   [
+    "Dimensiones del producto",
+    "103 x 103 x 142 mm"
+   ],
+   [
+    "Accesorios incluidos",
+    "Cuchillas"
+   ],
+   [
+    "Uso recomendado",
+    "Picado y trituración de alimentos como ajo, cebolla, zanahoria y otros ingredientes. Ideal para el hogar, cocina y uso diario"
+   ]
+  ],
   "descripcion": "Mini picatodo recargable. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -33765,7 +34383,7 @@
    "precio_mayorista": 38000,
    "pvp_sugerido": 54900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MD-D25"
@@ -33960,9 +34578,47 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/aspiradora-2-en-1.webp"
+   "/img/productos/tecnologia/aspiradora-2-en-1.webp",
+   "/img/productos/tecnologia/aspiradora-2-en-1-2.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Potencia de succión",
+    "Aproximadamente 2000 Pa"
+   ],
+   [
+    "Tipo de motor",
+    "Sin escobillas"
+   ],
+   [
+    "Capacidad de batería",
+    "1500 mAh"
+   ],
+   [
+    "Tiempo de funcionamiento",
+    "30 a 60 minutos continuos"
+   ],
+   [
+    "Tiempo de carga",
+    "Aproximadamente 4 horas"
+   ],
+   [
+    "Parámetros de carga",
+    "5V / 2A"
+   ],
+   [
+    "Voltaje de funcionamiento",
+    "7.4V"
+   ],
+   [
+    "Sistema de limpieza",
+    "= Succión de polvo, migas y suciedad ligera 3"
+   ],
+   [
+    "Superficies de uso",
+    "Alfombras, pisos, tapicería y espacios reducidos"
+   ]
+  ],
   "descripcion": "Aspiradora 2 en 1. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -33970,7 +34626,7 @@
    "precio_mayorista": 80000,
    "pvp_sugerido": 99900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "MY-7152"
@@ -34290,7 +34946,36 @@
   "imagenes": [
    "/img/productos/tecnologia/plancha-remington-argan.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Placas",
+    "Flotantes de cerámica avanzada"
+   ],
+   [
+    "Tecnología",
+    "Con microacondicionadore de aceite de argán marroqui. de 150 “C a 230"
+   ],
+   [
+    "Pantalla",
+    "Y control digital de temperatura"
+   ],
+   [
+    "Calentamiento",
+    "Rápido"
+   ],
+   [
+    "Resultados",
+    "Hasta 94 % más liso, a % más brillante y 82 % menos rizz, según estudios del empaque"
+   ],
+   [
+    "Uso",
+    "Ideal pora diferentes tipos de cabello"
+   ],
+   [
+    "Garantía",
+    "2 años (según empaque)"
+   ]
+  ],
   "descripcion": "Plancha Remington argán. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -34298,7 +34983,7 @@
    "precio_mayorista": 147000,
    "pvp_sugerido": 169900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": false,
    "ref_modelo": "S8500A"
@@ -34821,9 +35506,47 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/mini-afeitadora-portatil.webp"
+   "/img/productos/tecnologia/mini-afeitadora-portatil.webp",
+   "/img/productos/tecnologia/mini-afeitadora-portatil-2.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "SISTEMA DE AFEITADO",
+    "Eléctrica con cabezales rotativos"
+   ],
+   [
+    "CANTIDAD DE CABEZALES",
+    "2 cabezales"
+   ],
+   [
+    "TECNOLOGÍA DE AFEITADO",
+    "Sistema flotante 3D"
+   ],
+   [
+    "TIPO DE CUCHILLAS",
+    "Cabezales de doble red"
+   ],
+   [
+    "POTENCIA NOMINAL",
+    "VOLTAJE NOMINAL:"
+   ],
+   [
+    "ALIMENTACIÓN",
+    "Batería recargable integrada"
+   ],
+   [
+    "PUERTO DE CARGA",
+    "USB Tipo C"
+   ],
+   [
+    "SISTEMA DE SEGURIDAD",
+    "Protección inteligente antiaplastamiento 6.1"
+   ],
+   [
+    "LIMPIEZA",
+    "Cabezales lavables"
+   ]
+  ],
   "descripcion": "Mini afeitadora portátil. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -34831,7 +35554,7 @@
    "precio_mayorista": 18000,
    "pvp_sugerido": 34900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre; faltan características",
    "descartado_por_domicilio": true,
    "ref_modelo": "MY-8025"
@@ -35397,7 +36120,28 @@
   "imagenes": [
    "/img/productos/tecnologia/protector-de-voltaje-con-8-salidas-mpc-341.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Tipo",
+    "Protector de voltaje automático"
+   ],
+   [
+    "Conexiones",
+    "8 tomacorrientes"
+   ],
+   [
+    "Función",
+    "Protección contra variaciones de voltaje"
+   ],
+   [
+    "Diseño",
+    "Compacto, con interruptor de encendido y apagado"
+   ],
+   [
+    "Especial para computadore",
+    "y equipos electrónicos"
+   ]
+  ],
   "descripcion": "Protector de voltaje con 8 salidas MPC-341. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -35405,7 +36149,7 @@
    "precio_mayorista": 73000,
    "pvp_sugerido": 119900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "MPC-341"
@@ -35438,15 +36182,28 @@
   "imagenes": [
    "/img/productos/tecnologia/protector-de-voltaje-con-4-salidas-mpc-502.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Protector de voltaje con 4 salidas MPC-502. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Tipo",
+    "Prblecior de voltaje"
+   ],
+   [
+    "Corriente máxima",
+    "Potencia máxima:"
+   ],
+   [
+    "Protección",
+    "Diseñado ra proteger equipos electrónicos"
+   ]
+  ],
+  "descripcion": "Co) Conexiones: A tomacorrientes. 120V AC. 39 Compacto, con interruptor y fusible.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 27,
    "precio_mayorista": 53000,
    "pvp_sugerido": 84900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "MPC-502"
@@ -35477,17 +36234,31 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-lj-107.webp"
+   "/img/productos/tecnologia/cargador-lj-107.webp",
+   "/img/productos/tecnologia/cargador-lj-107-2.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Cargador LJ-107. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Entrada",
+    "100-240V AC"
+   ],
+   [
+    "Salida",
+    "19V DC — 3.95A"
+   ],
+   [
+    "IDEAL PARA",
+    "Portátiles Toshiba y equipos compatibles que requieran 19V"
+   ]
+  ],
+  "descripcion": "Adaptador de corriente AC/DC. Conector cilíndrico tipo DC polaridad positiva al centro). Ideal para portátiles. Compatibles y confiable Reemplazo seguro.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 90,
    "precio_mayorista": 29000,
    "pvp_sugerido": 64900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "LJ-107"
@@ -35518,9 +36289,43 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-lj-111.webp"
+   "/img/productos/tecnologia/cargador-lj-111.webp",
+   "/img/productos/tecnologia/cargador-lj-111-2.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "PRODUCTO",
+    "Cargador para laptop Acer"
+   ],
+   [
+    "TIPO",
+    "Cargador de corriente (Adaptador AC)"
+   ],
+   [
+    "VOLTAJE DE ENTRADA",
+    "100 - 240 V - 1.5 A (50/60 Hz)"
+   ],
+   [
+    "VOLTAJE DE SALIDA",
+    "19V == 3,42 A"
+   ],
+   [
+    "TAMAÑO DEL CONECTOR",
+    "5.5 mm x 1.7 mm"
+   ],
+   [
+    "LONGITUD DEL CABLE",
+    "Aprox. 1.98 m"
+   ],
+   [
+    "COMPATIBILIDAD",
+    "Portátiles Acer y modelos compatibles con 19 V - 3.42 A (65 W)"
+   ],
+   [
+    "POTENCIA",
+    "65 W"
+   ]
+  ],
   "descripcion": "Cargador LJ-111. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -35528,7 +36333,7 @@
    "precio_mayorista": 29000,
    "pvp_sugerido": 54900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "LJ-111"
@@ -35559,17 +36364,28 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-p-71.webp"
+   "/img/productos/tecnologia/cargador-p-71.webp",
+   "/img/productos/tecnologia/cargador-p-71-2.webp",
+   "/img/productos/tecnologia/cargador-p-71-3.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Cargador P-71. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "USB A",
+    "5V/3A 9V/2A 10V/2.25A 12V/1.5A MAX"
+   ],
+   [
+    "USB-C1/C2",
+    "5V/3A 9V/3A 12V/3A 15V/3A 20V/5A MAX"
+   ]
+  ],
+  "descripcion": "Carga súper rápida de 100W máxima potencia y eficiencia. Enchufe retráctil diseño portátil y práctico. 1 Puerto tipo USB carga disposítivos con puerto USB. 3 Puertos tipo C carga múltiple y simultánea.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 346,
    "precio_mayorista": 115000,
    "pvp_sugerido": 159900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "P-71"
@@ -35600,17 +36416,28 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-p-73.webp"
+   "/img/productos/tecnologia/cargador-p-73.webp",
+   "/img/productos/tecnologia/cargador-p-73-2.webp",
+   "/img/productos/tecnologia/cargador-p-73-3.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Cargador P-73. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Output C1",
+    "5V/3A 9V/2.22A 12V/2.08A (MAX)"
+   ],
+   [
+    "Output C2",
+    "5V/2.4A"
+   ]
+  ],
+  "descripcion": "SOLO CABEZAL Carga eficiente. Potencia de 35W. Puerto Tipo C x 2. Input AC110-240V.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 354,
    "precio_mayorista": 22000,
    "pvp_sugerido": 39900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "P-73"
@@ -35641,17 +36468,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-p-67.webp"
+   "/img/productos/tecnologia/cargador-p-67.webp",
+   "/img/productos/tecnologia/cargador-p-67-2.webp",
+   "/img/productos/tecnologia/cargador-p-67-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador P-67. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "Entrada AC 110-240C. Salida DC 5V/3A 9V/2.2A 12V/1.5A. Puerto USB. Potencia 33W.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 362,
    "precio_mayorista": 20000,
    "pvp_sugerido": 44900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "P-67"
@@ -35682,17 +36511,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-p-66.webp"
+   "/img/productos/tecnologia/cargador-p-66.webp",
+   "/img/productos/tecnologia/cargador-p-66-2.webp",
+   "/img/productos/tecnologia/cargador-p-66-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador P-66. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "2 Cabeza de carga marca PZX. 2 Carga rápida. O Potencia: 33W 0 La cabeza de carga tiene entrada TYPEC. 2 Incluye cable TypeC-TypeC.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 363,
    "precio_mayorista": 19000,
    "pvp_sugerido": 39900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "P-66"
@@ -35723,9 +36554,48 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-p69.webp"
+   "/img/productos/tecnologia/cargador-p69.webp",
+   "/img/productos/tecnologia/cargador-p69-2.webp",
+   "/img/productos/tecnologia/cargador-p69-3.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "O Potencia máxima",
+    "65W"
+   ],
+   [
+    "O Tecnología",
+    "GaN (nitruro de galio)"
+   ],
+   [
+    "O Puertos",
+    "2 USB Tipo C + 1 USB Tipo A"
+   ],
+   [
+    "O Carga rápida",
+    "Compatible con PD, PPS y ("
+   ],
+   [
+    "O Cable incluido",
+    "Tipo C a Tipo C"
+   ],
+   [
+    "O Enchufe",
+    "Americano de 2 pines planos"
+   ],
+   [
+    "O Color",
+    "Blanco"
+   ],
+   [
+    "O Compatibilidad",
+    "Celulares, tablets y portátiles compatibles con carga USB-C"
+   ],
+   [
+    "O Función",
+    "Permite conectar hasta 3 dispositivos simultáneamente, A distribuyendo la potencia disponible"
+   ]
+  ],
   "descripcion": "Cargador P69. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -35733,7 +36603,7 @@
    "precio_mayorista": 45000,
    "pvp_sugerido": 89900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "P69"
@@ -35764,17 +36634,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-p-70.webp"
+   "/img/productos/tecnologia/cargador-p-70.webp",
+   "/img/productos/tecnologia/cargador-p-70-2.webp",
+   "/img/productos/tecnologia/cargador-p-70-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador P-70. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "Pzx) Cargador Pzx Es Carga Rápida oow) Potencia de 100w. E) Puerto USB. E) Puerto Tipo C. E, Cabeza con doble entrada Usb y Typec 00 ) Cable de Usb a Typec.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 367,
    "precio_mayorista": 23000,
    "pvp_sugerido": 39900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "P-70"
@@ -35805,9 +36677,48 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-p77.webp"
+   "/img/productos/tecnologia/cargador-p77.webp",
+   "/img/productos/tecnologia/cargador-p77-2.webp",
+   "/img/productos/tecnologia/cargador-p77-3.webp"
   ],
-  "caracteristicas": [],
+  "caracteristicas": [
+   [
+    "Potencia máxima indicada",
+    "120W"
+   ],
+   [
+    "Tecnología",
+    "GaN (nitruro de galio)"
+   ],
+   [
+    "Puertos de salida",
+    "1 USB Tipo C + 1 USB Tipo"
+   ],
+   [
+    "Carga rápida",
+    "Compatible con PD, PPS y QC"
+   ],
+   [
+    "Enchufe",
+    "Americano de 2 pines planos"
+   ],
+   [
+    "Color",
+    "Blanco"
+   ],
+   [
+    "Compatibilidad",
+    "Celulares, tablets y portátiles compatibles con carga USB"
+   ],
+   [
+    "POTENCIA",
+    "120W dl"
+   ],
+   [
+    "Presentación",
+    "Cabezal cargador, sin cable. (YAA"
+   ]
+  ],
   "descripcion": "Cargador P77. Consulta colores, modelos y disponibilidad por WhatsApp.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
@@ -35815,7 +36726,7 @@
    "precio_mayorista": 30000,
    "pvp_sugerido": 69900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "P77"
@@ -35846,17 +36757,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-a03.webp"
+   "/img/productos/tecnologia/cargador-a03.webp",
+   "/img/productos/tecnologia/cargador-a03-2.webp",
+   "/img/productos/tecnologia/cargador-a03-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador A03. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "Reproductor MP3 para automóvil con conectividad Bluetooth 5.3. Carga súper rápida hasta 66 W para dispositivos móviles. Transmisión FM para reproducir música y llamadas en el estéreo del auto. Pantalla digital LED para visualizar frecuencia y estado B) Botones para ejecutar funciones.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 386,
    "precio_mayorista": 40000,
    "pvp_sugerido": 59900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "A03"
@@ -35887,17 +36800,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-c971.webp"
+   "/img/productos/tecnologia/cargador-c971.webp",
+   "/img/productos/tecnologia/cargador-c971-2.webp",
+   "/img/productos/tecnologia/cargador-c971-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador C971. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "4) Potencia de 60W Solo cabezal. Puerto USB. Doble puerto C. O) Carga rápida de 22.5W.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 388,
    "precio_mayorista": 18000,
    "pvp_sugerido": 39900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "C971"
@@ -35928,17 +36843,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-c968.webp"
+   "/img/productos/tecnologia/cargador-c968.webp",
+   "/img/productos/tecnologia/cargador-c968-2.webp",
+   "/img/productos/tecnologia/cargador-c968-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador C968. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "Cargador para carro. Gm) Con cable typec. Tiene 2 entradas typec y una usb. Potencia de 100w.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 390,
    "precio_mayorista": 35000,
    "pvp_sugerido": 59000,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "C968"
@@ -35969,17 +36886,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-c969.webp"
+   "/img/productos/tecnologia/cargador-c969.webp",
+   "/img/productos/tecnologia/cargador-c969-2.webp",
+   "/img/productos/tecnologia/cargador-c969-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador C969. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "Potencia de 120W. Cabeza + cable tipo C. 2 Puerto USB. 2 Puerto Tipo C.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 391,
    "precio_mayorista": 30000,
    "pvp_sugerido": 59900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "C969"
@@ -36010,17 +36929,19 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/cargador-c967.webp"
+   "/img/productos/tecnologia/cargador-c967.webp",
+   "/img/productos/tecnologia/cargador-c967-2.webp",
+   "/img/productos/tecnologia/cargador-c967-3.webp"
   ],
   "caracteristicas": [],
-  "descripcion": "Cargador C967. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "descripcion": "4) Potencia de 65W. Solo cabezal. Puerto USB. S) Puerto Tipo C.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 393,
    "precio_mayorista": 30000,
    "pvp_sugerido": 59900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (3 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "C967"
@@ -36627,15 +37548,40 @@
   "imagenes": [
    "/img/productos/tecnologia/barra-de-sonido-elite-80.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Barra de sonido ELITE-80. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Potencia anunciada",
+    "Diseño: G Barra de sonido desmontable"
+   ],
+   [
+    "Ecualización",
+    "ve 3 modos de sonido"
+   ],
+   [
+    "Conexiones",
+    "e) Entrada auxiliar, óptica digital y HDMI ARC"
+   ],
+   [
+    "Control",
+    "Control remoto"
+   ],
+   [
+    "Instalación",
+    "Incluye dos bases para colocar los parlantes verticalmente"
+   ],
+   [
+    "Color",
+    "Negro"
+   ]
+  ],
+  "descripcion": "O) Sonido: O); Bajos reforzados.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 38,
    "precio_mayorista": 280000,
    "pvp_sugerido": 349900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "ELITE-80"
@@ -37160,15 +38106,36 @@
   "imagenes": [
    "/img/productos/tecnologia/control-inalambrico-para-ps4.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Control inalámbrico para PS4. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Conexión",
+    "Inalámbrica"
+   ],
+   [
+    "Controles",
+    "Doble joystick analógico y botones de acción"
+   ],
+   [
+    "Panel",
+    "Táctil central"
+   ],
+   [
+    "Y Color",
+    "Negro"
+   ],
+   [
+    "Uso",
+    "Ideal para disfrutar videojuegos con mayor comanidad v lihartrmd"
+   ]
+  ],
+  "descripcion": "Ba) PS4, CELULAR Y PC. Cómodo y de fácil manejo.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 20,
    "precio_mayorista": 43000,
    "pvp_sugerido": 74900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "PS4"
@@ -38763,17 +39730,39 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/soporte-multifuncional-giratorio-my-7714.webp"
+   "/img/productos/tecnologia/soporte-multifuncional-giratorio-my-7714.webp",
+   "/img/productos/tecnologia/soporte-multifuncional-giratorio-my-7714-2.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Soporte multifuncional giratorio MY-7714. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Rotación",
+    "base giratoria de 360\""
+   ],
+   [
+    "Diseño",
+    "plegable y ajustable en altura e inclinación"
+   ],
+   [
+    "Estructura",
+    "resistente, con superficie de ventilación"
+   ],
+   [
+    "Compatibilidad",
+    "computadores portátiles y tablets"
+   ],
+   [
+    "Uso",
+    "ideal para oficina, estudio, videollamadas y trabajo diario"
+   ]
+  ],
+  "descripcion": "Soporte de escritorio Baihuo City con diseño plegable, y ajustable y base giratoria para mayor comodidad.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 81,
    "precio_mayorista": 42000,
    "pvp_sugerido": 62900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (2 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "MY-7714"
@@ -40001,15 +40990,36 @@
   "imagenes": [
    "/img/productos/tecnologia/power-bank-i-1030.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Power bank I-1030. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "MID Capacidad",
+    "UL 10.000 mAh"
+   ],
+   [
+    "Carga rápida",
+    "Hasta 22.5W"
+   ],
+   [
+    "Carga inalámbrica",
+    "m m Tecnología: Y Carga magnética compatible con dispositivos MagSafe"
+   ],
+   [
+    "Conexiones",
+    "a Puertos USB y Type-C"
+   ],
+   [
+    "Diseño",
+    "Portátil, compacto y"
+   ]
+  ],
+  "descripcion": "USB, Type-C y Lightning. Iria Pantalla: 10,.£0,.4 Indicador digital de batería.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 58,
    "precio_mayorista": 88000,
    "pvp_sugerido": 129900,
    "precio": "P.V.P. sugerido por el proveedor",
-   "imagen": "recortada del catálogo (automática)",
+   "imagen": "recortes a mano del catálogo (1 foto/s)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
    "ref_modelo": "I-1030"
