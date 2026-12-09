@@ -18,11 +18,12 @@ for p in map(int, sys.argv[4:]):
     if not cajas: fallo.append((p, "OCR no halló el precio")); continue
     # caja de color que rodea cada precio (el precio blanco sobre rojo/azul se ve como mancha): se amplía
     cands = []
-    for x0 in (.30, .36, .44, .52, .60):
-        for x1 in (1.0, .85, .72, .60):
-            for y0, y1 in ((.03, .88), (.03, .62), (.30, .88), (.12, .78)):
+    LOOSE = os.environ.get('LOOSE')
+    for x0 in ((.0, .08, .16, .24, .30, .36, .44, .52, .60) if LOOSE else (.30, .36, .44, .52, .60)):
+        for x1 in ((1.0, .92, .85, .78, .72, .66, .60, .52, .44) if LOOSE else (1.0, .85, .72, .60)):
+            for y0, y1 in (((.03, .88), (.03, .62), (.30, .88), (.12, .78), (.03, .45), (.45, .88), (.2, .6)) if LOOSE else ((.03, .88), (.03, .62), (.30, .88), (.12, .78))):
                 r = (int(W * x0), int(H * y0), int(W * x1), int(H * y1))
-                if r[2] - r[0] < W * .22 or r[3] - r[1] < H * .35: continue
+                if r[2] - r[0] < W * (.16 if LOOSE else .22) or r[3] - r[1] < H * (.25 if LOOSE else .35): continue
                 if any(not (r[2] < b[0] or r[0] > b[2] or r[3] < b[1] or r[1] > b[3]) for b in cajas): continue
                 cortadas = sum(1 for w in pal if len(w["t"]) >= 2 and w["c"] > 50 and not (w["x"] + w["w"] < r[0] or w["x"] > r[2] or w["y"] + w["h"] < r[1] or w["y"] > r[3])
                                and (w["x"] < r[0] or w["x"] + w["w"] > r[2] or w["y"] < r[1] or w["y"] + w["h"] > r[3]))

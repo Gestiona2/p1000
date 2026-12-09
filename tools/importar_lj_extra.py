@@ -2,7 +2,7 @@
 Uso: importar_lj_extra.py filas.json carpeta_fotos pagina_agotada,..."""
 import json, re, shutil, sys, unicodedata
 filas = json.load(open(sys.argv[1], encoding="utf-8")); FOT = sys.argv[2]
-ok = set(json.load(open(f"{FOT}/../fotos2.json"))["ok"]) - {int(x) for x in sys.argv[3].split(",")}
+ok = set(json.load(open(sys.argv[4] if len(sys.argv) > 4 else f"{FOT}/../fotos2.json"))["ok"]) - {int(x) for x in sys.argv[3].split(",")}
 T = {20:"Control inalámbrico para PS4",26:"Protector de voltaje con 8 salidas",27:"Protector de voltaje con 4 salidas",81:"Soporte multifuncional giratorio",
  723:"Radio portátil con MP3",737:"Radio portátil con USB",892:"Parlante para computador",893:"Parlante para computador",894:"Parlante para computador",895:"Parlante para computador",
  896:"Barra de sonido Bluetooth",897:"Parlante gamer",925:"Soporte de TV con brazo",926:"Soporte de TV con brazo",927:"Soporte de TV con brazo",930:"Soporte de TV con brazo",932:"Soporte fijo de TV",
@@ -30,6 +30,7 @@ mayor = max(int(p["codigo"].split("-")[1]) for p in P if p["codigo"].startswith(
 for r in filas:
     p = r["p"]
     if p not in ok: salto.append(p); continue
+    if any(q.get('origen', {}).get('pagina_pdf') == p for q in P): continue
     t = T.get(p) or " ".join(x for x in (r["tipo"], r["marca"], r["ref"]) if x)
     if p not in T and r["ref"] and r["ref"] not in t: t += " " + r["ref"]
     if p in T and r["ref"] and r["ref"] not in t and p not in (907,908,909,910,911,912,913,916,917,918,919): t += " " + r["ref"]
