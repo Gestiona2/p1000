@@ -26953,18 +26953,55 @@
   "promo_flash_vence": null,
   "promo_flash_donde": null,
   "imagenes": [
-   "/img/productos/tecnologia/luz-led-para-celular-m140.webp"
+   "/img/productos/tecnologia/luz-led-para-celular-m140.webp",
+   "/img/productos/tecnologia/luz-led-para-celular-m140-2.webp",
+   "/img/productos/tecnologia/luz-led-para-celular-m140-3.webp",
+   "/img/productos/tecnologia/luz-led-para-celular-m140-4.webp",
+   "/img/productos/tecnologia/luz-led-para-celular-m140-5.webp"
   ],
-  "caracteristicas": [],
-  "descripcion": "Luz LED para celular M140. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "caracteristicas": [
+   [
+    "Tipo",
+    "Luz LED recargable para celular"
+   ],
+   [
+    "Leds",
+    "90"
+   ],
+   [
+    "Temperatura de color",
+    "2700K – 6500K"
+   ],
+   [
+    "Carga",
+    "Tipo C"
+   ],
+   [
+    "Batería",
+    "2.000 mAh"
+   ],
+   [
+    "Potencia",
+    "6.5 W"
+   ],
+   [
+    "Medidas",
+    "12 × 7 × 1.8 cm"
+   ],
+   [
+    "Importante",
+    "No incluye soporte para teléfono"
+   ]
+  ],
+  "descripcion": "Luz LED recargable para celular con 90 leds y temperatura de color ajustable entre 2700K y 6500K. Se carga por Tipo C y tiene batería de 2.000 mAh.",
   "origen": {
    "fuente": "catalogo-lj-mayorista-2026-12-07",
    "pagina_pdf": 1048,
    "precio_mayorista": 40000,
    "pvp_sugerido": 89900,
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
-   "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
-   "descripcion": "provisional: solo nombre; faltan características",
+   "imagen": "recortada a mano del catálogo (5 fotos)",
+   "descripcion": "caracteristicas leídas del catálogo (OCR + revisión)",
    "descartado_por_domicilio": false,
    "ref_modelo": "M140"
   },
