@@ -50,6 +50,7 @@ const filas = [
   ...(Array.isArray(producto.caracteristicas) ? producto.caracteristicas : []),
   ["Disponibilidad", producto.stock ? "Disponible para consulta" : "Agotado por ahora"],
   ["Código", producto.codigo],
+  ["Ref.", producto.codigo_proveedor],
 ].filter(([, valor]) => valor);
 const confirmar = pideTalla ? "tallas y disponibilidad" : "disponibilidad";
 ---
