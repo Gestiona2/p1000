@@ -45,9 +45,10 @@ COLUMNAS_PRODUCTO = [
     ("categorias", "También en (otros catálogos, separados por coma)", AMARILLO, 24, True),
     ("subcategorias", "Subcategorías (separadas por coma; ver hoja Subcategorías)", AMARILLO, 32, True),
     ("marca", "Marca", AMARILLO, 16, True),
-    ("color", "Color", AMARILLO, 26, True),
-    ("material", "Material", AMARILLO, 22, True),
-    ("tallas", "Tallas (separadas por coma; vacío = confirmar)", AMARILLO, 32, True),
+    ("color", "Color (vacío = no se muestra)", AMARILLO, 26, True),
+    ("material", "Material (vacío = no se muestra)", AMARILLO, 22, True),
+    ("tallas", "Tallas (separadas por coma; en calzado vacío = confirmar; en lo demás vacío = no se muestra)", AMARILLO, 32, True),
+    ("contenido_ml", "Presentación en ml (perfumes; vacío = no se muestra)", AMARILLO, 14, True),
     ("precio", "Precio ($)", AMARILLO, 13, True),
     ("precio_antes", "Precio anterior ($, vacío si no hay oferta)", AMARILLO, 20, True),
     ("descuento", "% descuento (se calcula solo)", CALCULO, 14, False),
@@ -304,6 +305,7 @@ def generar():
             "color": p.get("color"),
             "material": p.get("material"),
             "tallas": ", ".join(p.get("tallas") or []),
+            "contenido_ml": p.get("contenido_ml"),
             "precio": p.get("precio"),
             "precio_antes": p.get("precio_antes"),
             "descuento": (
@@ -403,7 +405,8 @@ def generar():
         "4. En las columnas SI/NO elige de la lista. No escribas 'Sí, claro' ni 'x'.",
         "5. Las tallas van separadas por coma (36, 37, 38) o como rango (36-40).",
         "   Si no las sabes todavía, deja la celda vacía: la web pedirá la talla al cliente",
-        "   y tú la confirmas por WhatsApp.",
+        "   y tú la confirmas por WhatsApp. En perfumes, relojes, etc. no hace falta: si",
+        "   color, material, tallas o presentación están vacíos, la web no los muestra.",
         "6. No agregues ni borres filas. Para un producto nuevo o retirado, avísame y lo hago yo.",
         "7. No cambies los códigos de la columna A: son la llave del producto.",
         "8. La promoción relámpago solo sale si '¿Promoción relámpago?' está en SI, hay precio",
@@ -472,7 +475,7 @@ def construir_productos(filas, base, slugs_categoria, categorias=()):
             errores.append(f"{slug}: no existe en el catálogo. No agregues filas.")
             continue
         p = dict(por_slug[slug])
-        for campo in ("titulo", "codigo_proveedor", "marca", "color", "material", "descripcion", "promo_flash_donde"):
+        for campo in ("titulo", "codigo_proveedor", "marca", "color", "material", "descripcion", "promo_flash_donde", "contenido_ml"):
             valor = f[campo]
             p[campo] = None if valor is None or (isinstance(valor, str) and not valor.strip()) else str(valor).strip()
         categoria = f["categoria"]

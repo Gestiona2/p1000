@@ -4,7 +4,7 @@
  * Cada par se agrega con su talla y su color. Si se piden varios pares de la
  * misma referencia, se agregan uno por uno y el mensaje los enumera.
  */
-import { crearPedido, armarMensaje } from "./pedido.js";
+import { crearPedido, armarMensaje, necesitaOpciones, detallePar } from "./pedido.js";
 import { enlaceWhatsApp, precioCOP } from "../lib/formato.js";
 
 const CLAVE = "p1000-pedido-v2";
@@ -126,17 +126,18 @@ export function montarCarrito() {
                   <li>
                     <span>
                       <b>${linea.categoria === "calzado" ? "Par" : "Unidad"} ${indice + 1}</b>
-                      · Talla ${escapar(par.talla || "por confirmar")}
-                      · ${escapar(par.color || "color por confirmar")}
+                      ${linea.categoria === "calzado"
+                        ? `· Talla ${escapar(par.talla || "por confirmar")} · ${escapar(par.color || "color por confirmar")}`
+                        : detallePar(linea, par) ? `· ${escapar(detallePar(linea, par))}` : ""}
                     </span>
                     <button type="button" data-quitar-par="${linea.slug}" data-id="${par.id}"
-                            aria-label="Quitar el par ${indice + 1} de ${escapar(linea.titulo)}">×</button>
+                            aria-label="Quitar ${linea.categoria === "calzado" ? "el par" : "la unidad"} ${indice + 1} de ${escapar(linea.titulo)}">×</button>
                   </li>`
                   )
                   .join("")}
               </ul>
               <button type="button" class="carrito-otro-par" data-otro-par="${linea.slug}">
-                + Agregar otro par
+                + Agregar ${linea.categoria === "calzado" ? "otro par" : "otra unidad"}
               </button>
               ${linea.precio
                 ? `<span class="carrito-linea-unitario">${precioCOP(linea.precio)} c/u${linea.pares.length > 1 ? ` · ${precioCOP(linea.precio * linea.pares.length)}` : ""}</span>`
@@ -275,6 +276,11 @@ export function montarCarrito() {
   }
 
   function abrirModal(producto) {
+    if (!necesitaOpciones(producto)) {
+      pedido.agregar(producto, {});
+      avisar(`Agregado al pedido: ${producto.titulo}`);
+      return;
+    }
     if (!modal || !modalFondo || !formPar) return;
     productoModal = producto;
     focoModal = document.activeElement;
@@ -445,6 +451,9 @@ export function montarCarrito() {
       if (!linea) return;
       abrirModal({
         slug: linea.slug,
+        categoria: linea.categoria,
+        ref: linea.ref,
+        precio: linea.precio,
         titulo: linea.titulo,
         color: linea.colorReferencia,
         colores: linea.colores?.length ? linea.colores : [linea.colorReferencia].filter(Boolean),

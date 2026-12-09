@@ -18,9 +18,9 @@ const cat = categorias.find((c) => c.slug === producto.categoria) ?? { slug: pro
 const sub = cat.subcategorias?.find((s) => subcategoriasDe(producto).includes(s.slug));
 const esPar = cat.unidad === "par";
 const unidad = esPar ? "par" : "unidad";
-const relacionados = productos.filter(
-  (p) => p.categoria === producto.categoria && p.marca && p.marca === producto.marca && p.slug !== producto.slug
-);
+const relacionados = productos
+  .filter((p) => p.categoria === producto.categoria && p.marca && p.marca === producto.marca && p.slug !== producto.slug)
+  .slice(0, 12);
 const whatsapp = enlaceWhatsApp(sitio.whatsapp, mensajeProducto(producto));
 const imagenes = producto.imagenes?.length ? producto.imagenes : ["/img/placeholder.svg"];
 const titulo = `${producto.titulo} · P1000`;
@@ -30,6 +30,26 @@ const material = producto.material || null;
 const promo = oferta(producto);
 const colores = [...new Set([...(producto.colores || []), producto.color].filter(Boolean))];
 const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
+// Solo se pide elegir si hay algo que elegir (calzado siempre lleva talla).
+const pideTalla = cat.pide_talla || opcionesTalla.length > 0;
+const pideColor = esPar || colores.length > 1;
+const pideOpciones = pideTalla || pideColor;
+const subs = subcategoriasDe(producto);
+const nombresDe = (grupo) =>
+  (cat.subcategorias || []).filter((s) => s.grupo === grupo && subs.includes(s.slug)).map((s) => s.nombre);
+// Filas de la ficha: solo las que tienen dato.
+const filas = [
+  ["Marca", producto.marca],
+  ["Para", nombresDe("Para").join(", ")],
+  ["Origen", nombresDe("Origen").join(", ")],
+  ["Color", producto.color],
+  [cat.pide_talla ? "Tallas" : "Presentación", tallas || (producto.contenido_ml ? `${producto.contenido_ml} ml` : null)],
+  ["Material", material],
+  ["Aroma", nombresDe("Aroma").join(", ")],
+  ["Ideal para", nombresDe("Ocasión").join(", ")],
+  ["Disponibilidad", producto.stock ? "Disponible para consulta" : "Agotado por ahora"],
+].filter(([, valor]) => valor);
+const confirmar = pideTalla ? "tallas y disponibilidad" : "disponibilidad";
 ---
 
 <Layout titulo={titulo} descripcion={descripcion} activa={cat.slug}>
@@ -85,9 +105,9 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
           </div>
           <span>
             {promo.descuento
-              ? `Ahorras ${precioCOP(promo.ahorro)}. Confirma tallas y disponibilidad por WhatsApp.`
+              ? `Ahorras ${precioCOP(promo.ahorro)}. Confirma ${confirmar} por WhatsApp.`
               : producto.precio
-                ? "Confirma tallas y disponibilidad por WhatsApp."
+                ? `Confirma ${confirmar} por WhatsApp.`
                 : "Te cotizamos el precio y la disponibilidad por WhatsApp."}
           </span>
         </div>
@@ -95,19 +115,17 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
         <p class="info-descripcion">{producto.descripcion}</p>
 
         <dl class="ficha">
-          <dt>Marca</dt>
-          <dd>{producto.marca ?? "Por confirmar"}</dd>
-          <dt>Color</dt>
-          <dd>{producto.color ?? "Por confirmar"}</dd>
-          <dt>{cat.pide_talla ? "Tallas" : "Presentación"}</dt>
-          <dd class={tallas ? "" : "pendiente"}>{tallas ?? "Por confirmar"}</dd>
-          <dt>Material</dt>
-          <dd class={material ? "" : "pendiente"}>{material ?? "Por confirmar"}</dd>
-          <dt>Disponibilidad</dt>
-          <dd>{producto.stock ? "Disponible para consulta" : "Agotado por ahora"}</dd>
+          {filas.map(([nombre, valor]) => (
+            <>
+              <dt>{nombre}</dt>
+              <dd>{valor}</dd>
+            </>
+          ))}
         </dl>
 
         <div class="acciones-detalle">
+          {pideOpciones && (
+            <>
           <div class="elegir-par" id="formParDetalle">
             <label>{cat.pide_talla ? `Talla de este ${unidad}` : "Presentación"}
               <select name="talla">
@@ -129,6 +147,8 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
               ? `Elige las opciones de cada ${unidad}. Si vas a pedir varios, agrégalos uno por uno.`
               : "Todavía no tenemos estas opciones cargadas: el pedido queda como “por confirmar” y se acuerda por WhatsApp."}
           </p>
+            </>
+          )}
 
           <button
             type="button"
@@ -143,7 +163,7 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
             data-colores={JSON.stringify(colores)}
             data-tallas={JSON.stringify(opcionesTalla)}
             data-imagen={imagenes[0].replace(/^\/+/, "")}
-            data-form-par="formParDetalle"
+            data-form-par={pideOpciones ? "formParDetalle" : undefined}
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
               <path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 7H6" />
@@ -160,8 +180,9 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
           </a>
           <a href={`/${cat.slug}`} class="btn btn-borde">Seguir mirando el catálogo</a>
           <p class="nota-detalle">
-            Las fotos muestran el estilo y el color de la referencia. Confirma características,
-            tallas y precio antes de comprar.
+            {pideTalla
+              ? "Las fotos muestran el estilo y el color de la referencia. Confirma características, tallas y precio antes de comprar."
+              : "Las fotos son de referencia. Confirma presentación, disponibilidad y precio antes de comprar."}
           </p>
         </div>
       </div>
@@ -171,8 +192,8 @@ const opcionesTalla = Array.isArray(producto.tallas) ? producto.tallas : [];
   {relacionados.length > 0 && (
     <section class="variantes">
       <div class="envoltura">
-        <h2>Otros colores de la línea {producto.marca}</h2>
-        <p>Misma línea, distinto acabado. Toca una referencia para verla completa.</p>
+        <h2>{esPar ? `Otros colores de la línea ${producto.marca}` : `Más de ${producto.marca}`}</h2>
+        <p>{esPar ? "Misma línea, distinto acabado. Toca una referencia para verla completa." : "Otras referencias de la misma casa. Toca una para verla completa."}</p>
         <div class="variantes-grid">
           {relacionados.map((p) => (
             <a href={`/${p.categoria}/${p.slug}`} class="variante" aria-label={`Ver ${p.titulo}`}>

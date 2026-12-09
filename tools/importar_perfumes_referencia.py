@@ -157,13 +157,15 @@ def describir(ref, nombre, genero, contenido):
     perfil = [n.lower() for c, _, n in AROMAS if ref.get(c) == "Sí"]
     if perfil:
         partes.append(f"Perfil {unir(perfil[:4])}.")
-    if ref.get("notas_perfil"):
-        partes.append(f"Notas: {ref['notas_perfil'].strip().rstrip('.')}.")
+    notas = re.sub(r"\s*\(.*?\)", "", ref.get("notas_perfil") or "").strip().rstrip(".")
+    if notas:
+        partes.append(f"Notas: {notas}.")
     ocas = [n.lower() for c, _, n in OCASIONES if ref.get(c) == "Sí" and c != "huele_a_millonario"]
     if ocas:
         partes.append(f"Ideal para {unir(ocas)}.")
-    if ref.get("proyeccion"):
-        partes.append(f"Proyección {ref['proyeccion'].lower()}.")
+    proyeccion = re.sub(r"\s*\(.*?\)", "", ref.get("proyeccion") or "").strip()
+    if proyeccion:
+        partes.append(f"Proyección {proyeccion.lower()}.")
     if contenido:
         partes.append(f"Presentación de {contenido} ml.")
     partes.append("Consulta precio y disponibilidad por WhatsApp.")

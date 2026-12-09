@@ -25,6 +25,26 @@ const nuevoId = () =>
 
 const limpiar = (texto) => String(texto || "").trim();
 
+/**
+ * ¿Hay que elegir talla o color para este producto? Solo si tiene tallas
+ * cargadas, más de un color, o es calzado (siempre lleva talla).
+ * Perfumes, relojes, etc. sin variantes se agregan directo.
+ */
+export function necesitaOpciones(producto) {
+  const tallas = Array.isArray(producto?.tallas) ? producto.tallas.filter(Boolean) : [];
+  const colores = Array.isArray(producto?.colores) ? producto.colores.filter(Boolean) : [];
+  return (producto?.categoria || "calzado") === "calzado" || tallas.length > 0 || colores.length > 1;
+}
+
+/** Texto de un par/unidad con solo los datos que existen. */
+export function detallePar(linea, par) {
+  const esPar = linea.categoria === "calzado";
+  const partes = [];
+  if (par.talla) partes.push(`${esPar ? "talla" : "opción"} ${par.talla}`);
+  if (par.color && (esPar || (linea.colores || []).length > 1)) partes.push(`color ${par.color}`);
+  return partes.join(" · ");
+}
+
 const copiarPar = (par) => ({
   id: par.id || nuevoId(),
   talla: limpiar(par.talla),
@@ -120,7 +140,9 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
       const pendientes = [];
       for (const linea of lineas) {
         linea.pares.forEach((par, indice) => {
-          if (!par.talla || !par.color) {
+          const pideTalla = linea.categoria === "calzado" || (linea.tallas || []).length > 0;
+          const pideColor = linea.categoria === "calzado" || (linea.colores || []).length > 1;
+          if ((pideTalla && !par.talla) || (pideColor && !par.color)) {
             pendientes.push({
               slug: linea.slug,
   categoria: linea.categoria || "calzado",
@@ -128,8 +150,8 @@ export function crearPedido({ alCambiar = () => {} } = {}) {
   precio: precioValido(linea.precio),
               titulo: linea.titulo,
               numero: indice + 1,
-              faltaTalla: !par.talla,
-              faltaColor: !par.color,
+              faltaTalla: pideTalla && !par.talla,
+              faltaColor: pideColor && !par.color,
             });
           }
         });
@@ -198,11 +220,16 @@ export function armarMensaje(pedido, datos) {
         ? `   Precio web: ${precioCOP(linea.precio)} c/u`
         : "   Precio: por cotizar"
     );
-    linea.pares.forEach((par, indice) => {
-      partes.push(
-        `   ${linea.categoria === "calzado" ? "Par" : "Unidad"} ${indice + 1}: ${linea.categoria === "calzado" ? "talla" : "opción"} ${par.talla} · color ${par.color}`
-      );
-    });
+    const detalles = linea.pares.map((par) => detallePar(linea, par));
+    if (detalles.every((d) => !d)) {
+      partes.push(`   Cantidad: ${linea.pares.length}`);
+    } else {
+      detalles.forEach((detalle, indice) => {
+        partes.push(
+          `   ${linea.categoria === "calzado" ? "Par" : "Unidad"} ${indice + 1}${detalle ? `: ${detalle}` : ""}`
+        );
+      });
+    }
   }
 
   const { estimado, porCotizar } = pedido.totales();
