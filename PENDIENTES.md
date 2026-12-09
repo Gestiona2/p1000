@@ -72,3 +72,11 @@
 - Descripciones redactadas por nosotros desde la clasificación (perfil, notas, ocasión); no se copió el texto de la referencia.
 - Excluidos: los que la referencia nombra «1.1» o «Tipo Original», bolsas, perfumeros recargables, combos de reventa y repetidos «Caja Eco».
 - Filtros nuevos: Para · Origen (Árabes / Internacionales) · Tipo · Aroma · Ocasión.
+
+## Código P1000 por producto (2026-12-08)
+
+- Cada producto tiene `codigo` propio: perfumes `ARB-0001…`, calzado `CAL-…`; juguetería `JUG`,
+  relojería `REL`, tecnología `TEC` (ver `tools/codigos.py`). Se asigna una vez y no cambia.
+- Sale en la ficha (fila «Código») y en el WhatsApp: «(Cód. ARB-0001 · Ref. <proveedor>)».
+- El Excel trae «Código P1000» y «De dónde salió la información» (grises, solo lectura).
+- Al reimportar perfumes, los códigos se conservan por slug.

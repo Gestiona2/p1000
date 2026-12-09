@@ -19,6 +19,9 @@ from pathlib import Path
 
 from PIL import Image
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from codigos import asignar_codigos  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parent.parent
 PRODUCTOS = RAIZ / "src/datos/productos.json"
 CARPETA_IMG = RAIZ / "public/img/productos/perfumeria"
@@ -187,6 +190,8 @@ def main():
     CARPETA_IMG.mkdir(parents=True, exist_ok=True)
 
     productos = json.loads(PRODUCTOS.read_text(encoding="utf-8"))
+    # Los códigos P1000 de una importación anterior se conservan por slug.
+    anteriores = {p["slug"]: p["codigo"] for p in productos if p.get("codigo")}
     productos = [p for p in productos if (p.get("origen") or {}).get("fuente") != FUENTE]
     usados = {p["slug"] for p in productos}
     vistos, nuevos, excluidos = set(), [], []
@@ -257,6 +262,7 @@ def main():
             },
         })
 
+    asignar_codigos(productos + nuevos, anteriores)
     PRODUCTOS.write_text(json.dumps(productos + nuevos, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Importados: {len(nuevos)} · Excluidos: {len(excluidos)}")
     for e in excluidos:

@@ -49,8 +49,15 @@ export function enlaceWhatsApp(numero, mensaje) {
   return `https://wa.me/${numeroWhatsApp(numero)}?text=${encodeURIComponent(mensaje)}`;
 }
 
+// Lo que identifica el producto en el pedido: código P1000 y, si hay, el del proveedor.
+export function referenciaPedido(producto) {
+  return [producto.codigo ? `Cód. ${producto.codigo}` : "", producto.codigo_proveedor ? `Ref. ${producto.codigo_proveedor}` : ""]
+    .filter(Boolean)
+    .join(" · ");
+}
+
 export function mensajeProducto(producto) {
   const color = producto.color ? `, color ${producto.color.toLowerCase()}` : "";
-  const ref = producto.codigo_proveedor ? ` (Ref: ${producto.codigo_proveedor})` : "";
+  const ref = referenciaPedido(producto) ? ` (${referenciaPedido(producto)})` : "";
   return `Hola P1000, me interesa "${producto.titulo}"${ref}${color}. ¿Me confirmas precio y disponibilidad?`;
 }

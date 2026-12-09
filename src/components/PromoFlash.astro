@@ -7,7 +7,7 @@
  * desaparece sola al llegar la hora, incluso si el sitio no se reconstruye.
  */
 import productos from "../datos/productos.json";
-import { oferta, promoVigente, precioCOP, precioTexto } from "../lib/formato.js";
+import { oferta, promoVigente, precioCOP, precioTexto, referenciaPedido } from "../lib/formato.js";
 
 // La integración de la subcarpeta agrega la base; aquí solo va la ruta desde la raíz.
 const enlace = (ruta) => `/${ruta}`.replace(/\/{2,}/g, "/");
@@ -99,7 +99,7 @@ const items = productos
                     class="btn btn-azul"
                     data-agregar={producto.slug}
                     data-categoria={producto.categoria}
-                    data-ref={producto.codigo_proveedor || ""}
+                    data-ref={referenciaPedido(producto)}
                     data-precio={producto.precio ?? ""}
                     data-titulo={producto.titulo}
                     data-color={producto.color || ""}

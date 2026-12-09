@@ -8,3 +8,4 @@ dist/
 
 # Fotos originales del cliente: pesan demasiado y ya están procesadas en public/img.
 insumos/
+__pycache__/

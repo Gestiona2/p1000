@@ -4,7 +4,7 @@ import productos from "../../datos/productos.json";
 import categorias from "../../datos/categorias.json";
 import { subcategoriasDe } from "../../lib/categorias.js";
 import sitio from "../../datos/sitio.json";
-import { precioTexto, precioCOP, oferta, enlaceWhatsApp, mensajeProducto } from "../../lib/formato.js";
+import { precioTexto, precioCOP, oferta, enlaceWhatsApp, mensajeProducto, referenciaPedido } from "../../lib/formato.js";
 
 export function getStaticPaths() {
   return productos.map((producto) => ({
@@ -48,6 +48,7 @@ const filas = [
   ["Aroma", nombresDe("Aroma").join(", ")],
   ["Ideal para", nombresDe("Ocasión").join(", ")],
   ["Disponibilidad", producto.stock ? "Disponible para consulta" : "Agotado por ahora"],
+  ["Código", producto.codigo],
 ].filter(([, valor]) => valor);
 const confirmar = pideTalla ? "tallas y disponibilidad" : "disponibilidad";
 ---
@@ -156,7 +157,7 @@ const confirmar = pideTalla ? "tallas y disponibilidad" : "disponibilidad";
             id="agregarDetalle"
             data-agregar={producto.slug}
             data-categoria={producto.categoria}
-            data-ref={producto.codigo_proveedor || ""}
+            data-ref={referenciaPedido(producto)}
             data-precio={producto.precio ?? ""}
             data-titulo={producto.titulo}
             data-color={producto.color || ""}

@@ -24,6 +24,9 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from codigos import asignar_codigos, repetidos  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parent.parent
 RUTA_PRODUCTOS = RAIZ / "src" / "datos" / "productos.json"
 RUTA_CATEGORIAS = RAIZ / "src" / "datos" / "categorias.json"
@@ -38,7 +41,8 @@ CALCULO = PatternFill("solid", fgColor="D9EAD3")
 EXITO = PatternFill("solid", fgColor="01ADB1")
 
 COLUMNAS_PRODUCTO = [
-    ("slug", "Código (no tocar)", GRIS, 26, False),
+    ("slug", "Identificador web (no tocar)", GRIS, 26, False),
+    ("codigo", "Código P1000 (no tocar; se crea solo)", GRIS, 14, False),
     ("titulo", "Nombre", AMARILLO, 32, True),
     ("codigo_proveedor", "Código del proveedor (interno; sale en el WhatsApp como Ref)", AMARILLO, 20, True),
     ("categoria", "Catálogo principal", AMARILLO, 18, True),
@@ -58,6 +62,7 @@ COLUMNAS_PRODUCTO = [
     ("promo_flash_vence", "Vence (AAAA-MM-DD HH:MM, hora Bogotá; vacío = no vence sola)", AMARILLO, 30, True),
     ("promo_flash_donde", "¿Dónde aplica la promoción? (texto libre)", AMARILLO, 34, True),
     ("descripcion", "Descripción", AMARILLO, 60, True),
+    ("fuente", "De dónde salió la información (no tocar)", GRIS, 40, False),
 ]
 
 COLUMNAS_SUBCATEGORIA = [
@@ -283,8 +288,16 @@ def preparar_hoja(hoja, columnas, filas, color, titulo):
     hoja.row_dimensions[1].height = 48
 
 
+def fuente_de(p):
+    origen = p.get("origen") or {}
+    partes = [origen.get("fuente"), origen.get("url_referencia")]
+    return " · ".join(x for x in partes if x) or "cargado a mano"
+
+
 def generar():
     productos = cargar_json(RUTA_PRODUCTOS)
+    if asignar_codigos(productos):
+        guardar_json(RUTA_PRODUCTOS, productos)
     categorias = cargar_json(RUTA_CATEGORIAS)
 
     libro = Workbook()
@@ -296,6 +309,7 @@ def generar():
     for fila, p in enumerate(productos, start=2):
         valores = {
             "slug": p.get("slug"),
+            "codigo": p.get("codigo"),
             "titulo": p.get("titulo"),
             "codigo_proveedor": p.get("codigo_proveedor"),
             "categoria": p.get("categoria"),
@@ -318,6 +332,7 @@ def generar():
             "promo_flash_vence": vence_a_planilla(p.get("promo_flash_vence")),
             "promo_flash_donde": p.get("promo_flash_donde"),
             "descripcion": p.get("descripcion"),
+            "fuente": fuente_de(p),
         }
         for col, (campo, _e, fondo, _a, _ed) in enumerate(COLUMNAS_PRODUCTO, start=1):
             celda = hoja.cell(row=fila, column=col, value=valores[campo])
@@ -408,7 +423,9 @@ def generar():
         "   y tú la confirmas por WhatsApp. En perfumes, relojes, etc. no hace falta: si",
         "   color, material, tallas o presentación están vacíos, la web no los muestra.",
         "6. No agregues ni borres filas. Para un producto nuevo o retirado, avísame y lo hago yo.",
-        "7. No cambies los códigos de la columna A: son la llave del producto.",
+        "7. No cambies las columnas grises A y B. 'Código P1000' (ARB-0001, CAL-0001...) es el",
+        "   código propio de cada producto: no cambia nunca, sale en la página y en el pedido",
+        "   de WhatsApp. Los productos nuevos reciben el siguiente número automáticamente.",
         "8. La promoción relámpago solo sale si '¿Promoción relámpago?' está en SI, hay precio",
         "   y no está vencida. 'Vence' es opcional: si la dejas vacía, dura hasta que la apagues.",
         "9. '¿Dónde aplica la promoción?' es texto libre: 'Solo en la página web',",
@@ -420,6 +437,8 @@ def generar():
         "12. Las fotos no se editan aquí: van en la carpeta del sitio y las administro yo.",
         "13. 'Código del proveedor' es interno: el cliente no lo ve en la página, pero llega en el",
         "    pedido de WhatsApp como 'Ref' para que sepas a qué proveedor preguntarle el precio.",
+        "    La última columna gris dice de dónde salió la información de cada producto (por",
+        "    ejemplo, la página de referencia de los perfumes). Es solo para consultar.",
         "14. Un producto puede estar en varios catálogos: el principal define su página y en",
         "    'También en' escribes los otros, separados por coma (ej.: tecnologia, jugueteria).",
         "15. 'Subcategorías' admite varias separadas por coma (ej.: Hombre, Deportivo, Cuero).",
@@ -526,6 +545,9 @@ def construir_productos(filas, base, slugs_categoria, categorias=()):
             errores.append(f"{slug}: falta su fila en la planilla. No borres filas.")
     orden = [p["slug"] for p in base]
     productos.sort(key=lambda p: orden.index(p["slug"]))
+    asignar_codigos(productos)
+    for codigo in repetidos(productos):
+        errores.append(f"El código P1000 {codigo} está repetido; avísale al desarrollador.")
     return productos, errores
 
 

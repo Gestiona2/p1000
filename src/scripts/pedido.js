@@ -214,7 +214,7 @@ export function armarMensaje(pedido, datos) {
   const partes = ["*Nuevo pedido — P1000*", ""];
 
   for (const linea of lineas) {
-    partes.push(`• ${linea.titulo}${linea.ref ? ` (Ref: ${linea.ref})` : ""}`);
+    partes.push(`• ${linea.titulo}${linea.ref ? ` (${linea.ref})` : ""}`);
     partes.push(
       linea.precio
         ? `   Precio web: ${precioCOP(linea.precio)} c/u`

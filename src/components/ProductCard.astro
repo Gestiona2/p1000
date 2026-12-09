@@ -1,5 +1,5 @@
 ---
-import { precioTexto, precioCOP, oferta, enlaceWhatsApp, mensajeProducto } from "../lib/formato.js";
+import { precioTexto, precioCOP, oferta, enlaceWhatsApp, mensajeProducto, referenciaPedido } from "../lib/formato.js";
 import { subcategoriasDe } from "../lib/categorias.js";
 import sitio from "../datos/sitio.json";
 
@@ -9,6 +9,7 @@ interface Props {
     categoria: string;
     categorias?: string[];
     subcategorias?: string[];
+    codigo?: string | null;
     codigo_proveedor?: string | null;
     titulo: string;
     precio: number | null;
@@ -64,7 +65,7 @@ const buscar = [producto.titulo, producto.marca, producto.color, producto.descri
         class="btn btn-borde btn-icono"
         data-agregar={producto.slug}
         data-categoria={producto.categoria}
-        data-ref={producto.codigo_proveedor || ""}
+        data-ref={referenciaPedido(producto)}
         data-precio={producto.precio ?? ""}
         data-titulo={producto.titulo}
         data-color={producto.color || ""}
