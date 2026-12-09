@@ -22,6 +22,8 @@ MARCAS = {  # alias (minúsculas) -> nombre correcto
 ARABES_EXTRA = {"Dumont Paris", "Ilmin Parfums", "Ahli", "Emper"}
 # Correcciones puntuales (slug -> (marca, titulo))
 PUNTUAL = {
+    "y-yves-saint-laurent": ("Yves Saint Laurent", "Yves Saint Laurent Y"),
+    "afnan-9-am-unisex": ("Afnan", "Afnan 9AM"),
     "tommy-hilfiger-tommy": ("Tommy Hilfiger", "Tommy Hilfiger Tommy"),
     "hilfiger-tommy-girl": ("Tommy Hilfiger", "Tommy Hilfiger Tommy Girl"),
     "acqua-di-gio-parfum": ("Giorgio Armani", "Giorgio Armani Acqua di Giò Parfum"),

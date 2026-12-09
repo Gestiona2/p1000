@@ -38,7 +38,7 @@ const buscar = [producto.titulo, producto.marca, producto.color, producto.descri
   .toLowerCase();
 ---
 
-<article class="tarjeta-producto" data-producto data-sub={subcategoriasDe(producto).join(" ")} data-buscar={buscar}>
+<article class="tarjeta-producto" data-producto data-orden-precio={producto.precio ?? ""} data-orden-nombre={producto.titulo} data-sub={subcategoriasDe(producto).join(" ")} data-buscar={buscar}>
   <a href={url} class="foto" aria-label={`Ver detalles de ${producto.titulo}`}>
     <img src={imagen} alt={`${producto.titulo}${producto.color ? `, ${producto.color}` : ""}`} loading="lazy" width="600" height="600" />
     {!producto.stock && <span class="badge-agotado">Agotado</span>}

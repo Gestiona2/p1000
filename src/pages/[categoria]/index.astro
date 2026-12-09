@@ -61,6 +61,16 @@ const titulo = `${categoria.nombre} · P1000`;
               aria-label={`Buscar productos en ${categoria.nombre}`}
             />
           </label>
+          <label class="campo-orden">
+            <span>Ordenar</span>
+            <select id="ordenar" aria-label="Ordenar productos">
+              <option value="">Recomendado</option>
+              <option value="precio-asc">Precio: menor a mayor</option>
+              <option value="precio-desc">Precio: mayor a menor</option>
+              <option value="nombre-asc">Nombre: A–Z</option>
+              <option value="nombre-desc">Nombre: Z–A</option>
+            </select>
+          </label>
           {grupos.length > 0 && (
             <button type="button" class="filtros-abrir" id="filtrosAbrir" aria-controls="filtrosHoja" aria-expanded="false">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"></path></svg>
@@ -282,6 +292,30 @@ const titulo = `${categoria.nombre} · P1000`;
       grid.hidden = visibles === 0;
     }
 
+    var ordenar = document.getElementById("ordenar");
+    var original = tarjetas.slice();
+    function ordenarTarjetas() {
+      var modo = ordenar ? ordenar.value : "";
+      var lista = original.slice();
+      if (modo) {
+        var asc = /asc$/.test(modo);
+        var porPrecio = /^precio/.test(modo);
+        lista.sort(function (a, b) {
+          if (porPrecio) {
+            var pa = parseFloat(a.dataset.ordenPrecio), pb = parseFloat(b.dataset.ordenPrecio);
+            var sa = isNaN(pa), sb = isNaN(pb);
+            if (sa || sb) return sa === sb ? 0 : (sa ? 1 : -1);   // sin precio siempre al final
+            return asc ? pa - pb : pb - pa;
+          }
+          var c = normalizar(a.dataset.ordenNombre).localeCompare(normalizar(b.dataset.ordenNombre), "es", { numeric: true });
+          return asc ? c : -c;
+        });
+      }
+      lista.forEach(function (t) { grid.appendChild(t); });
+      tarjetas = lista;
+      filtrar();
+    }
+    if (ordenar) ordenar.addEventListener("change", ordenarTarjetas);
     input.addEventListener("input", filtrar);
     verMas.addEventListener("click", function () {
       limite += TANDA;
