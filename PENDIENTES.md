@@ -66,7 +66,7 @@
 
 ## Perfumería cargada desde referencia (2026-12-08)
 - 574 perfumes importados con `tools/importar_perfumes_referencia.py` desde el catálogo de **referencia** de distritoperfume.co (NO es el proveedor de P1000; el dueño confirma que lo que se vende es original).
-- Sin precio (todos «Consultar precio»): los precios de la referencia no son los nuestros. Ir llenando `precio` a medida que se validen.
+- Precios **PROVISIONALES** = precio de la referencia + $25.000, redondeado a …900 (decisión del dueño, 2026-12-08). Ajustar con el costo real del proveedor (constante MARGEN en el importador).
 - `codigo_proveedor` vacío en todos: pendiente.
 - Fotos **provisionales** tomadas de la referencia: reemplazar por fotos propias o del proveedor real.
 - Descripciones redactadas por nosotros desde la clasificación (perfil, notas, ocasión); no se copió el texto de la referencia.

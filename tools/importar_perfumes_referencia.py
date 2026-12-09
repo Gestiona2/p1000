@@ -1,7 +1,7 @@
 """Importa perfumes desde un catálogo de REFERENCIA (no es el proveedor de P1000).
 
 De la referencia se toma: nombre, foto (provisional), contenido en ml, género y
-el perfil olfativo ya clasificado. NO se toma el precio (no es nuestro) ni el
+el perfil olfativo ya clasificado. el precio se toma como base PROVISIONAL (+25.000, ver MARGEN) ni el
 texto de la descripción (se redacta uno propio a partir de los datos).
 
 Uso:
@@ -23,6 +23,20 @@ RAIZ = Path(__file__).resolve().parent.parent
 PRODUCTOS = RAIZ / "src/datos/productos.json"
 CARPETA_IMG = RAIZ / "public/img/productos/perfumeria"
 FUENTE = "referencia-distritoperfume"
+# Precio PROVISIONAL acordado con el dueño (2026-12-08): precio de la referencia + 25.000,
+# redondeado hacia arriba a un valor terminado en 900. Se ajusta luego con el costo real.
+MARGEN = 25000
+
+
+def precio_provisional(ref):
+    try:
+        base = float(ref.get("precio_cop_num") or ref.get("precio_cop") or 0)
+    except (TypeError, ValueError):
+        return None
+    if base <= 0:
+        return None
+    valor = int(base) + MARGEN
+    return (valor + 99) // 1000 * 1000 + 900 if valor % 1000 > 900 else valor // 1000 * 1000 + 900
 
 ARABES = [
     "Lattafa", "Armaf", "Afnan", "Al Haramain", "Rasasi", "Maison Alhambra", "Ard Al Zaafaran",
@@ -212,7 +226,7 @@ def main():
             "slug": slug,
             "titulo": nombre,
             "codigo_proveedor": None,
-            "precio": None,
+            "precio": precio_provisional(ref),
             "precio_antes": None,
             "descuento": None,
             "categoria": "perfumeria",
@@ -235,7 +249,7 @@ def main():
                 "fuente": FUENTE,
                 "url_referencia": ref.get("url_producto"),
                 "titulo": "referencia",
-                "precio": "pendiente",
+                "precio": "provisional: referencia + 25.000",
                 "imagen": "provisional (foto de la referencia)",
                 "descripcion": "redactada desde la clasificación",
             },
