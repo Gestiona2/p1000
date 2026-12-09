@@ -26737,7 +26737,7 @@
  {
   "slug": "parlante-tg-227",
   "titulo": "Parlante Bluetooth T&G TG-227",
-  "codigo_proveedor": "TG-227",
+  "codigo_proveedor": "LJ-700",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -26801,14 +26801,15 @@
    "pvp_sugerido": 69900,
    "precio": "provisional: mayorista + ~25.000, bajo el P.V.P.",
    "imagen": "recortada del catálogo del proveedor",
-   "descripcion": "redactada desde las características"
+   "descripcion": "redactada desde las características",
+   "ref_modelo": "TG-227"
   },
   "codigo": "TEC-0001"
  },
  {
   "slug": "lampara-solar-wd-8002s",
   "titulo": "Lámpara solar WD-8002S",
-  "codigo_proveedor": "WD-8002S",
+  "codigo_proveedor": "LJ-819",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -26841,14 +26842,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "WD-8002S"
   },
   "codigo": "TEC-0002"
  },
  {
   "slug": "luz-led-decorativa-my-239",
   "titulo": "Luz LED decorativa MY-239",
-  "codigo_proveedor": "MY-239",
+  "codigo_proveedor": "LJ-821",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -26881,14 +26883,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-239"
   },
   "codigo": "TEC-0003"
  },
  {
   "slug": "tripode-l15",
   "titulo": "Trípode L15",
-  "codigo_proveedor": "L15",
+  "codigo_proveedor": "LJ-971",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -26921,14 +26924,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "L15"
   },
   "codigo": "TEC-0004"
  },
  {
   "slug": "luz-led-para-celular-m140",
   "titulo": "Luz LED para celular M140",
-  "codigo_proveedor": "M140",
+  "codigo_proveedor": "LJ-1048",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -26961,14 +26965,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "M140"
   },
   "codigo": "TEC-0005"
  },
  {
   "slug": "aro-de-luz-rgb-mj-26",
   "titulo": "Aro de luz RGB MJ-26",
-  "codigo_proveedor": "MJ-26",
+  "codigo_proveedor": "LJ-1052",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -27001,14 +27006,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MJ-26"
   },
   "codigo": "TEC-0006"
  },
  {
   "slug": "power-bank-con-lampara-v12-camping",
   "titulo": "Power bank con lámpara V12 (camping)",
-  "codigo_proveedor": "V12",
+  "codigo_proveedor": "LJ-477",
   "precio": 189900,
   "precio_antes": null,
   "descuento": null,
@@ -27041,14 +27047,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "V12"
   },
   "codigo": "TEC-0007"
  },
  {
   "slug": "lampara-medusa-decorativa",
   "titulo": "Lámpara medusa decorativa",
-  "codigo_proveedor": "AE0602",
+  "codigo_proveedor": "LJ-105",
   "precio": 75900,
   "precio_antes": null,
   "descuento": null,
@@ -27081,14 +27088,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "AE0602"
   },
   "codigo": "TEC-0008"
  },
  {
   "slug": "tripode-my-7503-con-control",
   "titulo": "Trípode MY-7503 con control",
-  "codigo_proveedor": "MY-7503",
+  "codigo_proveedor": "LJ-970",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -27121,14 +27129,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7503"
   },
   "codigo": "TEC-0009"
  },
  {
   "slug": "parlante-t-g-tg658",
   "titulo": "Parlante T&G TG658",
-  "codigo_proveedor": "TG658",
+  "codigo_proveedor": "LJ-702",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -27161,14 +27170,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG658"
   },
   "codigo": "TEC-0010"
  },
  {
   "slug": "audifonos-sgs-s57",
   "titulo": "Audífonos SGS S57",
-  "codigo_proveedor": "S57",
+  "codigo_proveedor": "LJ-763",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -27201,14 +27211,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S57"
   },
   "codigo": "TEC-0011"
  },
  {
   "slug": "control-gamer-inalambrico-para-celular-ae0612",
   "titulo": "Control gamer inalámbrico para celular AE0612",
-  "codigo_proveedor": "AE0612",
+  "codigo_proveedor": "LJ-1059",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -27241,14 +27252,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "AE0612"
   },
   "codigo": "TEC-0012"
  },
  {
   "slug": "power-bank-con-lampara-v13-camping",
   "titulo": "Power bank con lámpara V13 (camping)",
-  "codigo_proveedor": "V13",
+  "codigo_proveedor": "LJ-478",
   "precio": 219900,
   "precio_antes": null,
   "descuento": null,
@@ -27281,14 +27293,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "V13"
   },
   "codigo": "TEC-0013"
  },
  {
   "slug": "luz-led-con-reloj-despertador-a200",
   "titulo": "Luz LED con reloj despertador A200",
-  "codigo_proveedor": "A200",
+  "codigo_proveedor": "LJ-1116",
   "precio": 159900,
   "precio_antes": null,
   "descuento": null,
@@ -27321,14 +27334,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "A200"
   },
   "codigo": "TEC-0014"
  },
  {
   "slug": "lampara-solar-y-parlante-dv-v12",
   "titulo": "Lámpara solar y parlante DV-V12",
-  "codigo_proveedor": "DV-V12",
+  "codigo_proveedor": "LJ-820",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -27361,14 +27375,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "DV-V12"
   },
   "codigo": "TEC-0015"
  },
  {
   "slug": "audifonos-sgs-s77",
   "titulo": "Audífonos SGS S77",
-  "codigo_proveedor": "S77",
+  "codigo_proveedor": "LJ-742",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -27401,14 +27416,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S77"
   },
   "codigo": "TEC-0016"
  },
  {
   "slug": "diadema-gamer-hg03",
   "titulo": "Diadema gamer HG03",
-  "codigo_proveedor": "HG03",
+  "codigo_proveedor": "LJ-616",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -27441,14 +27457,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "HG03"
   },
   "codigo": "TEC-0017"
  },
  {
   "slug": "parlante-t-g-tg688",
   "titulo": "Parlante T&G TG688",
-  "codigo_proveedor": "TG688",
+  "codigo_proveedor": "LJ-711",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -27481,14 +27498,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG688"
   },
   "codigo": "TEC-0018"
  },
  {
   "slug": "aro-de-luz-profesional-my-7183",
   "titulo": "Aro de luz profesional MY-7183",
-  "codigo_proveedor": "MY-7183",
+  "codigo_proveedor": "LJ-1053",
   "precio": 144900,
   "precio_antes": null,
   "descuento": null,
@@ -27521,14 +27539,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7183"
   },
   "codigo": "TEC-0019"
  },
  {
   "slug": "linterna-recargable-bl-519",
   "titulo": "Linterna recargable BL-519",
-  "codigo_proveedor": "BL-519",
+  "codigo_proveedor": "LJ-811",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -27561,14 +27580,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "BL-519"
   },
   "codigo": "TEC-0020"
  },
  {
   "slug": "secador-baihuo",
   "titulo": "Secador Baihuo",
-  "codigo_proveedor": "MY-7701",
+  "codigo_proveedor": "LJ-668",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -27601,14 +27621,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7701"
   },
   "codigo": "TEC-0021"
  },
  {
   "slug": "tripode-con-seguimiento-c121-8mt",
   "titulo": "Trípode con seguimiento C121.8MT",
-  "codigo_proveedor": "C121.8MT",
+  "codigo_proveedor": "LJ-966",
   "precio": 149900,
   "precio_antes": null,
   "descuento": null,
@@ -27641,14 +27662,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "C121.8MT"
   },
   "codigo": "TEC-0022"
  },
  {
   "slug": "audifonos-sgs-s59",
   "titulo": "Audífonos SGS S59",
-  "codigo_proveedor": "S59",
+  "codigo_proveedor": "LJ-757",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -27681,14 +27703,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S59"
   },
   "codigo": "TEC-0023"
  },
  {
   "slug": "audifonos-sgs-gs-1-anc",
   "titulo": "Audífonos SGS GS-1 ANC",
-  "codigo_proveedor": "GS-1",
+  "codigo_proveedor": "LJ-744",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -27721,14 +27744,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "GS-1"
   },
   "codigo": "TEC-0024"
  },
  {
   "slug": "reloj-smartwatch-hw-mini2",
   "titulo": "Reloj smartwatch HW-MINI2",
-  "codigo_proveedor": "HW-MINI2",
+  "codigo_proveedor": "LJ-840",
   "precio": 199000,
   "precio_antes": null,
   "descuento": null,
@@ -27761,14 +27785,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "HW-MINI2"
   },
   "codigo": "TEC-0025"
  },
  {
   "slug": "wahl-color-trim-barba",
   "titulo": "Wahl Color Trim barba",
-  "codigo_proveedor": "09891-108",
+  "codigo_proveedor": "LJ-636",
   "precio": 169900,
   "precio_antes": null,
   "descuento": null,
@@ -27801,14 +27826,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "PENDIENTE: recortar foto limpia de la página del catálogo",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "09891-108"
   },
   "codigo": "TEC-0026"
  },
  {
   "slug": "parlante-t-g-tg-447",
   "titulo": "Parlante T&G TG-447",
-  "codigo_proveedor": "TG-447",
+  "codigo_proveedor": "LJ-706",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -27841,14 +27867,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG-447"
   },
   "codigo": "TEC-0027"
  },
  {
   "slug": "parlante-t-g-tg445-mini",
   "titulo": "Parlante T&G TG445 mini",
-  "codigo_proveedor": "TG445",
+  "codigo_proveedor": "LJ-708",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -27881,14 +27908,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG445"
   },
   "codigo": "TEC-0028"
  },
  {
   "slug": "sandwichera-winning-star",
   "titulo": "Sandwichera Winning Star",
-  "codigo_proveedor": "ST-2122",
+  "codigo_proveedor": "LJ-1017",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -27921,14 +27949,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-2122"
   },
   "codigo": "TEC-0029"
  },
  {
   "slug": "linterna-nano-tec-nt-l3188",
   "titulo": "Linterna Nano-Tec NT-L3188",
-  "codigo_proveedor": "NT-L3188",
+  "codigo_proveedor": "LJ-809",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -27961,14 +27990,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-L3188"
   },
   "codigo": "TEC-0030"
  },
  {
   "slug": "audifonos-l71-tws",
   "titulo": "Audífonos L71 TWS",
-  "codigo_proveedor": "L71",
+  "codigo_proveedor": "LJ-469",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -28001,14 +28031,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "L71"
   },
   "codigo": "TEC-0031"
  },
  {
   "slug": "ventilador-portatil-dd8214",
   "titulo": "Ventilador portátil DD8214",
-  "codigo_proveedor": "DD8214",
+  "codigo_proveedor": "LJ-828",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -28041,14 +28072,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "DD8214"
   },
   "codigo": "TEC-0033"
  },
  {
   "slug": "tripode-neepho-np-3180",
   "titulo": "Trípode NeePho NP-3180",
-  "codigo_proveedor": "NP-3180",
+  "codigo_proveedor": "LJ-964",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -28081,14 +28113,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NP-3180"
   },
   "codigo": "TEC-0034"
  },
  {
   "slug": "camara-monitor-para-bebes",
   "titulo": "Cámara monitor para bebés",
-  "codigo_proveedor": "MY-7252",
+  "codigo_proveedor": "LJ-67",
   "precio": 165000,
   "precio_antes": null,
   "descuento": null,
@@ -28121,14 +28154,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7252"
   },
   "codigo": "TEC-0035"
  },
  {
   "slug": "compresor-de-aire-portatil-my-7383",
   "titulo": "Compresor de aire portátil MY-7383",
-  "codigo_proveedor": "MY-7383",
+  "codigo_proveedor": "LJ-881",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -28161,14 +28195,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7383"
   },
   "codigo": "TEC-0036"
  },
  {
   "slug": "microfono-inalambrico-x228",
   "titulo": "Micrófono inalámbrico X228",
-  "codigo_proveedor": "X228",
+  "codigo_proveedor": "LJ-1067",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -28201,14 +28236,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "X228"
   },
   "codigo": "TEC-0037"
  },
  {
   "slug": "parlante-camioneta-nano-tec-nt-p2463",
   "titulo": "Parlante camioneta Nano-Tec NT-P2463",
-  "codigo_proveedor": "NT-P2463",
+  "codigo_proveedor": "LJ-719",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -28241,14 +28277,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-P2463"
   },
   "codigo": "TEC-0038"
  },
  {
   "slug": "sopladora-de-aire-inalambrica-md-0226",
   "titulo": "Sopladora de aire inalámbrica MD-0226",
-  "codigo_proveedor": "MD-0226",
+  "codigo_proveedor": "LJ-1153",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -28281,14 +28318,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MD-0226"
   },
   "codigo": "TEC-0039"
  },
  {
   "slug": "microfono-condensador-bm800-kit",
   "titulo": "Micrófono condensador BM800 kit",
-  "codigo_proveedor": "BM800",
+  "codigo_proveedor": "LJ-1073",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -28321,14 +28359,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "BM800"
   },
   "codigo": "TEC-0040"
  },
  {
   "slug": "microfono-usb-rgb-su8h",
   "titulo": "Micrófono USB RGB SU8H",
-  "codigo_proveedor": "SU8H",
+  "codigo_proveedor": "LJ-1074",
   "precio": 139900,
   "precio_antes": null,
   "descuento": null,
@@ -28361,14 +28400,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "SU8H"
   },
   "codigo": "TEC-0041"
  },
  {
   "slug": "wahl-homecut-basic",
   "titulo": "Wahl Homecut Basic",
-  "codigo_proveedor": "09314-3708",
+  "codigo_proveedor": "LJ-639",
   "precio": 139900,
   "precio_antes": null,
   "descuento": null,
@@ -28401,14 +28441,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "09314-3708"
   },
   "codigo": "TEC-0042"
  },
  {
   "slug": "microfono-solapa-inalambrico-ram-wq8",
   "titulo": "Micrófono solapa inalámbrico RAM-WQ8",
-  "codigo_proveedor": "RAM-WQ8",
+  "codigo_proveedor": "LJ-799",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -28441,14 +28482,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "RAM-WQ8"
   },
   "codigo": "TEC-0043"
  },
  {
   "slug": "gafas-de-sol-con-bluetooth-s22",
   "titulo": "Gafas de sol con bluetooth S22",
-  "codigo_proveedor": "S22",
+  "codigo_proveedor": "LJ-1010",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -28481,14 +28523,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S22"
   },
   "codigo": "TEC-0044"
  },
  {
   "slug": "tripode-con-palo-selfie",
   "titulo": "Trípode con palo selfie",
-  "codigo_proveedor": "MY-7859",
+  "codigo_proveedor": "LJ-65",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -28521,14 +28564,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7859"
   },
   "codigo": "TEC-0045"
  },
  {
   "slug": "microfono-doble-inalambrico-rgb-ttd-m25",
   "titulo": "Micrófono doble inalámbrico RGB TTD-M25",
-  "codigo_proveedor": "TTD-M25",
+  "codigo_proveedor": "LJ-1066",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -28561,14 +28605,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TTD-M25"
   },
   "codigo": "TEC-0046"
  },
  {
   "slug": "plancha-remington-aguacate-marca-conocida",
   "titulo": "Plancha Remington aguacate (marca conocida)",
-  "codigo_proveedor": "S9960",
+  "codigo_proveedor": "LJ-3",
   "precio": 229900,
   "precio_antes": null,
   "descuento": null,
@@ -28601,14 +28646,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S9960"
   },
   "codigo": "TEC-0047"
  },
  {
   "slug": "camara-de-seguridad-tc292",
   "titulo": "Cámara de seguridad TC292",
-  "codigo_proveedor": "TC292",
+  "codigo_proveedor": "LJ-1002",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -28641,14 +28687,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TC292"
   },
   "codigo": "TEC-0048"
  },
  {
   "slug": "radio-vintage-bp-rv045bt",
   "titulo": "Radio vintage BP-RV045BT",
-  "codigo_proveedor": "BP-RV045BT",
+  "codigo_proveedor": "LJ-730",
   "precio": 89000,
   "precio_antes": null,
   "descuento": null,
@@ -28681,14 +28728,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "BP-RV045BT"
   },
   "codigo": "TEC-0049"
  },
  {
   "slug": "luz-led-para-celular-wl-r1",
   "titulo": "Luz LED para celular WL-R1",
-  "codigo_proveedor": "WL-R1",
+  "codigo_proveedor": "LJ-1044",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -28721,14 +28769,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "WL-R1"
   },
   "codigo": "TEC-0050"
  },
  {
   "slug": "audifono-gamer-kg-300-7-1",
   "titulo": "Audífono gamer KG-300 7.1",
-  "codigo_proveedor": "KG-300",
+  "codigo_proveedor": "LJ-25",
   "precio": 199900,
   "precio_antes": null,
   "descuento": null,
@@ -28761,14 +28810,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "KG-300"
   },
   "codigo": "TEC-0051"
  },
  {
   "slug": "licuadora-2-en-1-winning-star",
   "titulo": "Licuadora 2 en 1 Winning Star",
-  "codigo_proveedor": "ST-2086",
+  "codigo_proveedor": "LJ-1022",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -28801,14 +28851,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-2086"
   },
   "codigo": "TEC-0052"
  },
  {
   "slug": "parlante-niatec-portable",
   "titulo": "Parlante Niatec portable",
-  "codigo_proveedor": "NIATEC",
+  "codigo_proveedor": "LJ-42",
   "precio": 210900,
   "precio_antes": null,
   "descuento": null,
@@ -28841,14 +28892,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NIATEC"
   },
   "codigo": "TEC-0053"
  },
  {
   "slug": "parlante-t-g-tg-392",
   "titulo": "Parlante T&G TG-392",
-  "codigo_proveedor": "TG-392",
+  "codigo_proveedor": "LJ-703",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -28881,14 +28933,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG-392"
   },
   "codigo": "TEC-0054"
  },
  {
   "slug": "localizador-gps-my-7826",
   "titulo": "Localizador GPS MY-7826",
-  "codigo_proveedor": "MY-7826",
+  "codigo_proveedor": "LJ-1083",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -28921,14 +28974,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7826"
   },
   "codigo": "TEC-0055"
  },
  {
   "slug": "secador-remington-macadamia",
   "titulo": "Secador Remington macadamia",
-  "codigo_proveedor": "D3017",
+  "codigo_proveedor": "LJ-10",
   "precio": 199900,
   "precio_antes": null,
   "descuento": null,
@@ -28961,14 +29015,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "D3017"
   },
   "codigo": "TEC-0056"
  },
  {
   "slug": "cepillo-secador-remington-as7051",
   "titulo": "Cepillo secador Remington AS7051",
-  "codigo_proveedor": "AS7051",
+  "codigo_proveedor": "LJ-658",
   "precio": 169900,
   "precio_antes": null,
   "descuento": null,
@@ -29001,14 +29056,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "AS7051"
   },
   "codigo": "TEC-0057"
  },
  {
   "slug": "soporte-magnetico-con-aro-de-fotos-bbc-8",
   "titulo": "Soporte magnético con aro de fotos BBC-8",
-  "codigo_proveedor": "BBC-8",
+  "codigo_proveedor": "LJ-984",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -29041,14 +29097,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "BBC-8"
   },
   "codigo": "TEC-0058"
  },
  {
   "slug": "tripode-neepho-np-3170",
   "titulo": "Trípode NeePho NP-3170",
-  "codigo_proveedor": "NP-3170",
+  "codigo_proveedor": "LJ-963",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -29081,14 +29138,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NP-3170"
   },
   "codigo": "TEC-0059"
  },
  {
   "slug": "gafas-de-sol-con-camara-gl1",
   "titulo": "Gafas de sol con cámara GL1",
-  "codigo_proveedor": "GL1",
+  "codigo_proveedor": "LJ-1008",
   "precio": 159900,
   "precio_antes": null,
   "descuento": null,
@@ -29121,14 +29179,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "GL1"
   },
   "codigo": "TEC-0060"
  },
  {
   "slug": "parlante-t-g-tg695",
   "titulo": "Parlante T&G TG695",
-  "codigo_proveedor": "TG695",
+  "codigo_proveedor": "LJ-694",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -29161,14 +29220,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG695"
   },
   "codigo": "TEC-0061"
  },
  {
   "slug": "radio-solar-con-bombillos-nt-r1259",
   "titulo": "Radio solar con bombillos NT-R1259",
-  "codigo_proveedor": "NT-R1259",
+  "codigo_proveedor": "LJ-1094",
   "precio": 179900,
   "precio_antes": null,
   "descuento": null,
@@ -29201,14 +29261,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-R1259"
   },
   "codigo": "TEC-0062"
  },
  {
   "slug": "walkie-talkie-con-video-para-ninos-dj-05",
   "titulo": "Walkie talkie con video para niños DJ-05",
-  "codigo_proveedor": "DJ-05",
+  "codigo_proveedor": "LJ-1156",
   "precio": 140900,
   "precio_antes": null,
   "descuento": null,
@@ -29241,14 +29302,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "DJ-05"
   },
   "codigo": "TEC-0063"
  },
  {
   "slug": "microfonos-dobles-x230",
   "titulo": "Micrófonos dobles X230",
-  "codigo_proveedor": "X230",
+  "codigo_proveedor": "LJ-1068",
   "precio": 134900,
   "precio_antes": null,
   "descuento": null,
@@ -29281,14 +29343,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "X230"
   },
   "codigo": "TEC-0064"
  },
  {
   "slug": "recortadora-wahl-groomsman",
   "titulo": "Recortadora Wahl Groomsman",
-  "codigo_proveedor": "09892-008",
+  "codigo_proveedor": "LJ-631",
   "precio": 179000,
   "precio_antes": null,
   "descuento": null,
@@ -29321,14 +29384,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "09892-008"
   },
   "codigo": "TEC-0065"
  },
  {
   "slug": "parlante-t-g-tg674",
   "titulo": "Parlante T&G TG674",
-  "codigo_proveedor": "TG674",
+  "codigo_proveedor": "LJ-692",
   "precio": 149900,
   "precio_antes": null,
   "descuento": null,
@@ -29361,14 +29425,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG674"
   },
   "codigo": "TEC-0066"
  },
  {
   "slug": "audifonos-sgs-s63t",
   "titulo": "Audífonos SGS S63T",
-  "codigo_proveedor": "S63T",
+  "codigo_proveedor": "LJ-764",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -29401,14 +29466,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S63T"
   },
   "codigo": "TEC-0067"
  },
  {
   "slug": "diadema-gamer-hg02",
   "titulo": "Diadema gamer HG02",
-  "codigo_proveedor": "HG02",
+  "codigo_proveedor": "LJ-615",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -29441,14 +29507,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "HG02"
   },
   "codigo": "TEC-0068"
  },
  {
   "slug": "maquina-wahl-pet-clipper",
   "titulo": "Máquina Wahl Pet Clipper",
-  "codigo_proveedor": "9653-708",
+  "codigo_proveedor": "LJ-627",
   "precio": 159900,
   "precio_antes": null,
   "descuento": null,
@@ -29481,14 +29548,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "9653-708"
   },
   "codigo": "TEC-0069"
  },
  {
   "slug": "maquina-wahl-quickcut",
   "titulo": "Máquina Wahl Quickcut",
-  "codigo_proveedor": "09314-2408",
+  "codigo_proveedor": "LJ-634",
   "precio": 139900,
   "precio_antes": null,
   "descuento": null,
@@ -29521,14 +29589,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "09314-2408"
   },
   "codigo": "TEC-0070"
  },
  {
   "slug": "rizadora-revlon-sirena",
   "titulo": "Rizadora Revlon sirena",
-  "codigo_proveedor": "RVIR3030",
+  "codigo_proveedor": "LJ-656",
   "precio": 169900,
   "precio_antes": null,
   "descuento": null,
@@ -29561,14 +29630,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "RVIR3030"
   },
   "codigo": "TEC-0071"
  },
  {
   "slug": "microfono-doble-inalambrico-ttd-m66",
   "titulo": "Micrófono doble inalámbrico TTD-M66",
-  "codigo_proveedor": "TTD-M66",
+  "codigo_proveedor": "LJ-1065",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -29601,14 +29671,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TTD-M66"
   },
   "codigo": "TEC-0072"
  },
  {
   "slug": "set-destornillador-electrico",
   "titulo": "Set destornillador eléctrico",
-  "codigo_proveedor": "CY-0210",
+  "codigo_proveedor": "LJ-55",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -29641,14 +29712,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "CY-0210"
   },
   "codigo": "TEC-0073"
  },
  {
   "slug": "audifonos-n72",
   "titulo": "Audífonos N72",
-  "codigo_proveedor": "N72",
+  "codigo_proveedor": "LJ-762",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -29681,14 +29753,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "N72"
   },
   "codigo": "TEC-0074"
  },
  {
   "slug": "iniciador-bateria-m33",
   "titulo": "Iniciador batería M33",
-  "codigo_proveedor": "M33",
+  "codigo_proveedor": "LJ-883",
   "precio": 169900,
   "precio_antes": null,
   "descuento": null,
@@ -29721,14 +29794,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "M33"
   },
   "codigo": "TEC-0075"
  },
  {
   "slug": "secador-mozer",
   "titulo": "Secador Mozer",
-  "codigo_proveedor": "MZ-1808",
+  "codigo_proveedor": "LJ-671",
   "precio": 41900,
   "precio_antes": null,
   "descuento": null,
@@ -29761,14 +29835,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MZ-1808"
   },
   "codigo": "TEC-0076"
  },
  {
   "slug": "banda-inteligente-one",
   "titulo": "Banda inteligente ONE",
-  "codigo_proveedor": "ONE",
+  "codigo_proveedor": "LJ-834",
   "precio": 189000,
   "precio_antes": null,
   "descuento": null,
@@ -29801,14 +29876,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ONE"
   },
   "codigo": "TEC-0077"
  },
  {
   "slug": "lampara-capibara",
   "titulo": "Lámpara capibara",
-  "codigo_proveedor": "340H CAPIBARA",
+  "codigo_proveedor": "LJ-827",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -29841,14 +29917,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "340H CAPIBARA"
   },
   "codigo": "TEC-0078"
  },
  {
   "slug": "secador-remington",
   "titulo": "Secador Remington",
-  "codigo_proveedor": "D5805-110F",
+  "codigo_proveedor": "LJ-666",
   "precio": 199900,
   "precio_antes": null,
   "descuento": null,
@@ -29881,14 +29958,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "D5805-110F"
   },
   "codigo": "TEC-0079"
  },
  {
   "slug": "parlante-carro-deportivo-nano-tec-nt-p2450",
   "titulo": "Parlante carro deportivo Nano-Tec NT-P2450",
-  "codigo_proveedor": "NT-P2450",
+  "codigo_proveedor": "LJ-718",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -29921,14 +29999,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-P2450"
   },
   "codigo": "TEC-0080"
  },
  {
   "slug": "parlante-carro-deportivo-nano-tec-nt-p2468",
   "titulo": "Parlante carro deportivo Nano-Tec NT-P2468",
-  "codigo_proveedor": "NT-P2468",
+  "codigo_proveedor": "LJ-720",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -29961,14 +30040,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-P2468"
   },
   "codigo": "TEC-0081"
  },
  {
   "slug": "audifonos-u60-tws",
   "titulo": "Audífonos U60 TWS",
-  "codigo_proveedor": "U60",
+  "codigo_proveedor": "LJ-37",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -30001,14 +30081,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "U60"
   },
   "codigo": "TEC-0082"
  },
  {
   "slug": "parlante-t-g-solar-tg-368",
   "titulo": "Parlante T&G solar TG-368",
-  "codigo_proveedor": "TG-368",
+  "codigo_proveedor": "LJ-695",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -30041,14 +30122,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG-368"
   },
   "codigo": "TEC-0083"
  },
  {
   "slug": "patillera-wahl-t-pro",
   "titulo": "Patillera Wahl T-Pro",
-  "codigo_proveedor": "09307-308",
+  "codigo_proveedor": "LJ-632",
   "precio": 134900,
   "precio_antes": null,
   "descuento": null,
@@ -30081,14 +30163,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "09307-308"
   },
   "codigo": "TEC-0084"
  },
  {
   "slug": "maquina-wahl-homecut",
   "titulo": "Máquina Wahl Homecut",
-  "codigo_proveedor": "09243-6778",
+  "codigo_proveedor": "LJ-628",
   "precio": 179900,
   "precio_antes": null,
   "descuento": null,
@@ -30121,14 +30204,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "09243-6778"
   },
   "codigo": "TEC-0085"
  },
  {
   "slug": "parlante-t-g-tg-415",
   "titulo": "Parlante T&G TG-415",
-  "codigo_proveedor": "TG-415",
+  "codigo_proveedor": "LJ-707",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -30161,14 +30245,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG-415"
   },
   "codigo": "TEC-0086"
  },
  {
   "slug": "microfono-de-solapa-inalambrico-ram-w21",
   "titulo": "Micrófono de solapa inalámbrico RAM-W21",
-  "codigo_proveedor": "RAM-W21",
+  "codigo_proveedor": "LJ-798",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -30201,14 +30286,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "RAM-W21"
   },
   "codigo": "TEC-0087"
  },
  {
   "slug": "tostadora-winning-star",
   "titulo": "Tostadora Winning Star",
-  "codigo_proveedor": "ST-2101",
+  "codigo_proveedor": "LJ-1018",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -30241,14 +30327,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-2101"
   },
   "codigo": "TEC-0088"
  },
  {
   "slug": "radio-reloj-despertador-g8",
   "titulo": "Radio reloj despertador G8",
-  "codigo_proveedor": "G8",
+  "codigo_proveedor": "LJ-1154",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -30281,14 +30368,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "G8"
   },
   "codigo": "TEC-0089"
  },
  {
   "slug": "mini-pistola-masajeadora",
   "titulo": "Mini pistola masajeadora",
-  "codigo_proveedor": "MD-MG203",
+  "codigo_proveedor": "LJ-47",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -30321,14 +30409,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MD-MG203"
   },
   "codigo": "TEC-0090"
  },
  {
   "slug": "aro-de-luz-rgb-my-7352",
   "titulo": "Aro de luz RGB MY-7352",
-  "codigo_proveedor": "MY-7352",
+  "codigo_proveedor": "LJ-1054",
   "precio": 209900,
   "precio_antes": null,
   "descuento": null,
@@ -30361,14 +30450,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7352"
   },
   "codigo": "TEC-0091"
  },
  {
   "slug": "megafono-recargable-nano-tec",
   "titulo": "Megáfono recargable Nano-Tec",
-  "codigo_proveedor": "NT-P2470",
+  "codigo_proveedor": "LJ-806",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -30401,14 +30491,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-P2470"
   },
   "codigo": "TEC-0092"
  },
  {
   "slug": "estabilizador-de-imagen",
   "titulo": "Estabilizador de imagen",
-  "codigo_proveedor": "ED1002",
+  "codigo_proveedor": "LJ-969",
   "precio": 189900,
   "precio_antes": null,
   "descuento": null,
@@ -30441,14 +30532,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ED1002"
   },
   "codigo": "TEC-0093"
  },
  {
   "slug": "consola-de-videojuego-portatil-j36-ultra",
   "titulo": "Consola de videojuego portátil J36 Ultra",
-  "codigo_proveedor": "J36",
+  "codigo_proveedor": "LJ-1060",
   "precio": 189900,
   "precio_antes": null,
   "descuento": null,
@@ -30481,14 +30573,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "J36"
   },
   "codigo": "TEC-0094"
  },
  {
   "slug": "depiladora-femenina-qgy-008",
   "titulo": "Depiladora femenina QGY-008",
-  "codigo_proveedor": "QGY-008",
+  "codigo_proveedor": "LJ-653",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -30521,14 +30614,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "QGY-008"
   },
   "codigo": "TEC-0095"
  },
  {
   "slug": "parlante-t-g-tg655",
   "titulo": "Parlante T&G TG655",
-  "codigo_proveedor": "TG655",
+  "codigo_proveedor": "LJ-701",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -30561,14 +30655,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG655"
   },
   "codigo": "TEC-0096"
  },
  {
   "slug": "audifonos-diadema-wbk935",
   "titulo": "Audífonos diadema WBK935",
-  "codigo_proveedor": "WBK935",
+  "codigo_proveedor": "LJ-749",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -30601,14 +30696,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "WBK935"
   },
   "codigo": "TEC-0097"
  },
  {
   "slug": "audifonos-q62-lila",
   "titulo": "Audífonos Q62 (lila)",
-  "codigo_proveedor": "Q62",
+  "codigo_proveedor": "LJ-794",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -30641,14 +30737,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "Q62"
   },
   "codigo": "TEC-0098"
  },
  {
   "slug": "radio-vintage-bp-rv094bt",
   "titulo": "Radio vintage BP-RV094BT",
-  "codigo_proveedor": "BP-RV094BT",
+  "codigo_proveedor": "LJ-729",
   "precio": 99000,
   "precio_antes": null,
   "descuento": null,
@@ -30681,14 +30778,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "BP-RV094BT"
   },
   "codigo": "TEC-0099"
  },
  {
   "slug": "camara-deportiva-4k-my-7142",
   "titulo": "Cámara deportiva 4K MY-7142",
-  "codigo_proveedor": "MY-7142",
+  "codigo_proveedor": "LJ-996",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -30721,14 +30819,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7142"
   },
   "codigo": "TEC-0100"
  },
  {
   "slug": "radio-vintage-ktf-2026",
   "titulo": "Radio vintage KTF-2026",
-  "codigo_proveedor": "KTF-2026",
+  "codigo_proveedor": "LJ-727",
   "precio": 79000,
   "precio_antes": null,
   "descuento": null,
@@ -30761,14 +30860,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "KTF-2026"
   },
   "codigo": "TEC-0101"
  },
  {
   "slug": "parlante-t-g-tg-321",
   "titulo": "Parlante T&G TG-321",
-  "codigo_proveedor": "TG-321",
+  "codigo_proveedor": "LJ-710",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -30801,14 +30901,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG-321"
   },
   "codigo": "TEC-0102"
  },
  {
   "slug": "quitamotas-recargable",
   "titulo": "Quitamotas recargable",
-  "codigo_proveedor": "MD-FY-225",
+  "codigo_proveedor": "LJ-48",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -30841,14 +30942,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MD-FY-225"
   },
   "codigo": "TEC-0103"
  },
  {
   "slug": "patillera-profesional",
   "titulo": "Patillera profesional",
-  "codigo_proveedor": "MY-7567",
+  "codigo_proveedor": "LJ-69",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -30881,14 +30983,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7567"
   },
   "codigo": "TEC-0104"
  },
  {
   "slug": "audifonos-diadema-b32",
   "titulo": "Audífonos diadema B32",
-  "codigo_proveedor": "B32",
+  "codigo_proveedor": "LJ-751",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -30921,14 +31024,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "B32"
   },
   "codigo": "TEC-0105"
  },
  {
   "slug": "audifonos-h19",
   "titulo": "Audífonos H19",
-  "codigo_proveedor": "H19",
+  "codigo_proveedor": "LJ-765",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -30961,14 +31065,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "H19"
   },
   "codigo": "TEC-0106"
  },
  {
   "slug": "termo-acero-6122",
   "titulo": "Termo acero 6122",
-  "codigo_proveedor": "6122",
+  "codigo_proveedor": "LJ-1131",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -31001,14 +31106,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "6122"
   },
   "codigo": "TEC-0107"
  },
  {
   "slug": "radio-parlante-tipo-carro-clasico-ws-1965",
   "titulo": "Radio parlante tipo carro clásico WS-1965",
-  "codigo_proveedor": "WS-1965",
+  "codigo_proveedor": "LJ-689",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -31041,14 +31147,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "WS-1965"
   },
   "codigo": "TEC-0108"
  },
  {
   "slug": "luz-led-recargable-baston-my-7308",
   "titulo": "Luz LED recargable bastón MY-7308",
-  "codigo_proveedor": "MY-7308",
+  "codigo_proveedor": "LJ-988",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -31081,14 +31188,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7308"
   },
   "codigo": "TEC-0109"
  },
  {
   "slug": "audifonos-de-peluche-unicornio-regalo",
   "titulo": "Audífonos de peluche unicornio (regalo)",
-  "codigo_proveedor": "WBK869",
+  "codigo_proveedor": "LJ-62",
   "precio": 85900,
   "precio_antes": null,
   "descuento": null,
@@ -31121,14 +31229,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "WBK869"
   },
   "codigo": "TEC-0110"
  },
  {
   "slug": "asador-grill-sokany",
   "titulo": "Asador grill Sokany",
-  "codigo_proveedor": "SK-116",
+  "codigo_proveedor": "LJ-1024",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -31161,14 +31270,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "SK-116"
   },
   "codigo": "TEC-0111"
  },
  {
   "slug": "alarma-solar-para-hogar-my-7144",
   "titulo": "Alarma solar para hogar MY-7144",
-  "codigo_proveedor": "MY-7144",
+  "codigo_proveedor": "LJ-880",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -31201,14 +31311,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7144"
   },
   "codigo": "TEC-0112"
  },
  {
   "slug": "plancha-remington-mystilist",
   "titulo": "Plancha Remington Mystilist",
-  "codigo_proveedor": "A1150",
+  "codigo_proveedor": "LJ-7",
   "precio": 149900,
   "precio_antes": null,
   "descuento": null,
@@ -31241,14 +31352,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "A1150"
   },
   "codigo": "TEC-0113"
  },
  {
   "slug": "secador-remington-mystilist",
   "titulo": "Secador Remington Mystilist",
-  "codigo_proveedor": "D1150",
+  "codigo_proveedor": "LJ-9",
   "precio": 149900,
   "precio_antes": null,
   "descuento": null,
@@ -31281,14 +31393,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "D1150"
   },
   "codigo": "TEC-0114"
  },
  {
   "slug": "audifonos-g11",
   "titulo": "Audífonos G11",
-  "codigo_proveedor": "G11",
+  "codigo_proveedor": "LJ-766",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -31321,14 +31434,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "G11"
   },
   "codigo": "TEC-0115"
  },
  {
   "slug": "diadema-gamer-hg01",
   "titulo": "Diadema gamer HG01",
-  "codigo_proveedor": "HG01",
+  "codigo_proveedor": "LJ-614",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -31361,14 +31475,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "HG01"
   },
   "codigo": "TEC-0116"
  },
  {
   "slug": "proyector-hy320-mini",
   "titulo": "Proyector HY320 mini",
-  "codigo_proveedor": "HY320",
+  "codigo_proveedor": "LJ-935",
   "precio": 299900,
   "precio_antes": null,
   "descuento": null,
@@ -31401,14 +31516,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "HY320"
   },
   "codigo": "TEC-0117"
  },
  {
   "slug": "radio-vintage-ktf-1668",
   "titulo": "Radio vintage KTF-1668",
-  "codigo_proveedor": "KTF-1668",
+  "codigo_proveedor": "LJ-726",
   "precio": 69000,
   "precio_antes": null,
   "descuento": null,
@@ -31441,14 +31557,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "KTF-1668"
   },
   "codigo": "TEC-0118"
  },
  {
   "slug": "mini-camara-de-seguridad-my-7069",
   "titulo": "Mini cámara de seguridad MY-7069",
-  "codigo_proveedor": "MY-7069",
+  "codigo_proveedor": "LJ-998",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -31481,14 +31598,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7069"
   },
   "codigo": "TEC-0119"
  },
  {
   "slug": "telon-para-proyector-82",
   "titulo": "Telón para proyector 82\"",
-  "codigo_proveedor": "653-A",
+  "codigo_proveedor": "LJ-1090",
   "precio": 179900,
   "precio_antes": null,
   "descuento": null,
@@ -31521,14 +31639,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "653-A"
   },
   "codigo": "TEC-0120"
  },
  {
   "slug": "secador-mozer-672",
   "titulo": "Secador Mozer",
-  "codigo_proveedor": "MZ-3315",
+  "codigo_proveedor": "LJ-672",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -31561,14 +31680,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MZ-3315"
   },
   "codigo": "TEC-0121"
  },
  {
   "slug": "plancha-remington-keratina",
   "titulo": "Plancha Remington keratina",
-  "codigo_proveedor": "S8599",
+  "codigo_proveedor": "LJ-4",
   "precio": 239900,
   "precio_antes": null,
   "descuento": null,
@@ -31601,14 +31721,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S8599"
   },
   "codigo": "TEC-0122"
  },
  {
   "slug": "maquina-corte-baihuo-my-7524",
   "titulo": "Máquina corte Baihuo MY-7524",
-  "codigo_proveedor": "MY-7524",
+  "codigo_proveedor": "LJ-643",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -31641,14 +31762,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7524"
   },
   "codigo": "TEC-0123"
  },
  {
   "slug": "proyector-t3",
   "titulo": "Proyector T3",
-  "codigo_proveedor": "T3",
+  "codigo_proveedor": "LJ-936",
   "precio": 299900,
   "precio_antes": null,
   "descuento": null,
@@ -31681,14 +31803,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "T3"
   },
   "codigo": "TEC-0124"
  },
  {
   "slug": "wahl-trim-total-multigroomer",
   "titulo": "Wahl Trim Total multigroomer",
-  "codigo_proveedor": "09685-008",
+  "codigo_proveedor": "LJ-637",
   "precio": 159900,
   "precio_antes": null,
   "descuento": null,
@@ -31721,14 +31844,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "09685-008"
   },
   "codigo": "TEC-0125"
  },
  {
   "slug": "parlante-t-g-tg-424",
   "titulo": "Parlante T&G TG-424",
-  "codigo_proveedor": "TG-424",
+  "codigo_proveedor": "LJ-696",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -31761,14 +31885,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG-424"
   },
   "codigo": "TEC-0126"
  },
  {
   "slug": "sacacorchos-electrico-my-7451",
   "titulo": "Sacacorchos eléctrico MY-7451",
-  "codigo_proveedor": "MY-7451",
+  "codigo_proveedor": "LJ-1149",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -31801,14 +31926,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7451"
   },
   "codigo": "TEC-0127"
  },
  {
   "slug": "audifonos-de-peluche-regalo",
   "titulo": "Audífonos de peluche (regalo)",
-  "codigo_proveedor": "WBK862",
+  "codigo_proveedor": "LJ-61",
   "precio": 75900,
   "precio_antes": null,
   "descuento": null,
@@ -31841,14 +31967,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "WBK862"
   },
   "codigo": "TEC-0128"
  },
  {
   "slug": "plancha-remington-ancha",
   "titulo": "Plancha Remington ancha",
-  "codigo_proveedor": "S8520TDS",
+  "codigo_proveedor": "LJ-5",
   "precio": 249900,
   "precio_antes": null,
   "descuento": null,
@@ -31881,14 +32008,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S8520TDS"
   },
   "codigo": "TEC-0129"
  },
  {
   "slug": "parlante-reloj-t-g-tg-174",
   "titulo": "Parlante reloj T&G TG-174",
-  "codigo_proveedor": "TG-174",
+  "codigo_proveedor": "LJ-712",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -31921,14 +32049,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG-174"
   },
   "codigo": "TEC-0130"
  },
  {
   "slug": "parlante-t-g-tg671",
   "titulo": "Parlante T&G TG671",
-  "codigo_proveedor": "TG671",
+  "codigo_proveedor": "LJ-698",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -31961,14 +32090,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG671"
   },
   "codigo": "TEC-0131"
  },
  {
   "slug": "impresora-portatil-termica-my-7779",
   "titulo": "Impresora portátil térmica MY-7779",
-  "codigo_proveedor": "MY-7779",
+  "codigo_proveedor": "LJ-1085",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -32001,14 +32131,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7779"
   },
   "codigo": "TEC-0132"
  },
  {
   "slug": "mini-parlante-egg-neo-luces",
   "titulo": "Mini parlante EGG NEO luces",
-  "codigo_proveedor": "EGG-NEO",
+  "codigo_proveedor": "LJ-39",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -32041,14 +32172,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "EGG-NEO"
   },
   "codigo": "TEC-0133"
  },
  {
   "slug": "termo-con-infusor-6156ps",
   "titulo": "Termo con infusor 6156PS",
-  "codigo_proveedor": "6156PS",
+  "codigo_proveedor": "LJ-1133",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -32081,14 +32213,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "6156PS"
   },
   "codigo": "TEC-0134"
  },
  {
   "slug": "termo-con-mango-ul-441",
   "titulo": "Termo con mango UL-441",
-  "codigo_proveedor": "UL-441",
+  "codigo_proveedor": "LJ-1134",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -32121,14 +32254,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "UL-441"
   },
   "codigo": "TEC-0135"
  },
  {
   "slug": "maquina-wahl-easy-pro-mascotas",
   "titulo": "Máquina Wahl Easy Pro mascotas",
-  "codigo_proveedor": "3027720",
+  "codigo_proveedor": "LJ-626",
   "precio": 239000,
   "precio_antes": null,
   "descuento": null,
@@ -32161,14 +32295,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "3027720"
   },
   "codigo": "TEC-0136"
  },
  {
   "slug": "linterna-laser-recargable",
   "titulo": "Linterna láser recargable",
-  "codigo_proveedor": "MY-7644",
+  "codigo_proveedor": "LJ-75",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -32201,14 +32336,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7644"
   },
   "codigo": "TEC-0137"
  },
  {
   "slug": "mini-licuadora-portatil-mohl",
   "titulo": "Mini licuadora portátil Mohl",
-  "codigo_proveedor": "AJ03",
+  "codigo_proveedor": "LJ-53",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -32241,14 +32377,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "AJ03"
   },
   "codigo": "TEC-0138"
  },
  {
   "slug": "audifonos-diadema-b5960",
   "titulo": "Audífonos diadema B5960",
-  "codigo_proveedor": "B5960",
+  "codigo_proveedor": "LJ-748",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -32281,14 +32418,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "B5960"
   },
   "codigo": "TEC-0139"
  },
  {
   "slug": "proyector-a10",
   "titulo": "Proyector A10",
-  "codigo_proveedor": "A10",
+  "codigo_proveedor": "LJ-934",
   "precio": 459900,
   "precio_antes": null,
   "descuento": null,
@@ -32321,14 +32459,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "A10"
   },
   "codigo": "TEC-0140"
  },
  {
   "slug": "licuadora-multifuncional",
   "titulo": "Licuadora multifuncional",
-  "codigo_proveedor": "MY-7518",
+  "codigo_proveedor": "LJ-84",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -32361,14 +32500,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7518"
   },
   "codigo": "TEC-0141"
  },
  {
   "slug": "audifonos-diadema-msl-906",
   "titulo": "Audífonos diadema MSL-906",
-  "codigo_proveedor": "MSL-906",
+  "codigo_proveedor": "LJ-741",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -32401,14 +32541,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MSL-906"
   },
   "codigo": "TEC-0142"
  },
  {
   "slug": "proyector-s40-con-videojuegos",
   "titulo": "Proyector S40 con videojuegos",
-  "codigo_proveedor": "S40",
+  "codigo_proveedor": "LJ-937",
   "precio": 339900,
   "precio_antes": null,
   "descuento": null,
@@ -32441,14 +32582,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S40"
   },
   "codigo": "TEC-0143"
  },
  {
   "slug": "hidrolavadora-inalambrica",
   "titulo": "Hidrolavadora inalámbrica",
-  "codigo_proveedor": "8103",
+  "codigo_proveedor": "LJ-45",
   "precio": 104900,
   "precio_antes": null,
   "descuento": null,
@@ -32481,14 +32623,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "8103"
   },
   "codigo": "TEC-0144"
  },
  {
   "slug": "cepillo-secador-remington",
   "titulo": "Cepillo secador Remington",
-  "codigo_proveedor": "AS20A",
+  "codigo_proveedor": "LJ-657",
   "precio": 249900,
   "precio_antes": null,
   "descuento": null,
@@ -32521,14 +32664,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "AS20A"
   },
   "codigo": "TEC-0145"
  },
  {
   "slug": "mini-televisor-portatil-d5",
   "titulo": "Mini televisor portátil D5",
-  "codigo_proveedor": "D5",
+  "codigo_proveedor": "LJ-1150",
   "precio": 349900,
   "precio_antes": null,
   "descuento": null,
@@ -32561,14 +32705,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "D5"
   },
   "codigo": "TEC-0146"
  },
  {
   "slug": "camara-s70",
   "titulo": "Cámara S70",
-  "codigo_proveedor": "S70",
+  "codigo_proveedor": "LJ-1004",
   "precio": 199900,
   "precio_antes": null,
   "descuento": null,
@@ -32601,14 +32746,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S70"
   },
   "codigo": "TEC-0147"
  },
  {
   "slug": "panel-de-luz-led-my-7137",
   "titulo": "Panel de luz LED MY-7137",
-  "codigo_proveedor": "MY-7137",
+  "codigo_proveedor": "LJ-1055",
   "precio": 104900,
   "precio_antes": null,
   "descuento": null,
@@ -32641,14 +32787,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7137"
   },
   "codigo": "TEC-0148"
  },
  {
   "slug": "maquina-corte-nano-tec-nt-cp664",
   "titulo": "Máquina corte Nano-Tec NT-CP664",
-  "codigo_proveedor": "NT-CP664",
+  "codigo_proveedor": "LJ-646",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -32681,14 +32828,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-CP664"
   },
   "codigo": "TEC-0149"
  },
  {
   "slug": "audifonos-conduccion-osea-ae0140",
   "titulo": "Audífonos conducción ósea AE0140",
-  "codigo_proveedor": "AE0140",
+  "codigo_proveedor": "LJ-753",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -32721,14 +32869,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "AE0140"
   },
   "codigo": "TEC-0150"
  },
  {
   "slug": "camara-dc6-handheld",
   "titulo": "Cámara DC6 handheld",
-  "codigo_proveedor": "DC6",
+  "codigo_proveedor": "LJ-1003",
   "precio": 559900,
   "precio_antes": null,
   "descuento": null,
@@ -32761,14 +32910,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "DC6"
   },
   "codigo": "TEC-0151"
  },
  {
   "slug": "hidrolavadora-inalambrica-44",
   "titulo": "Hidrolavadora inalámbrica",
-  "codigo_proveedor": "8107",
+  "codigo_proveedor": "LJ-44",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -32801,14 +32951,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "8107"
   },
   "codigo": "TEC-0152"
  },
  {
   "slug": "maquina-corte-winning-star-st-5640",
   "titulo": "Máquina corte Winning Star ST-5640",
-  "codigo_proveedor": "ST-5640",
+  "codigo_proveedor": "LJ-642",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -32841,14 +32992,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-5640"
   },
   "codigo": "TEC-0153"
  },
  {
   "slug": "ventilador-portatil-ld8364-ninos",
   "titulo": "Ventilador portátil LD8364 (niños)",
-  "codigo_proveedor": "LD8364",
+  "codigo_proveedor": "LJ-829",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -32881,14 +33033,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "LD8364"
   },
   "codigo": "TEC-0154"
  },
  {
   "slug": "kit-iniciador-bateria-my-7669",
   "titulo": "Kit iniciador batería MY-7669",
-  "codigo_proveedor": "MY-7669",
+  "codigo_proveedor": "LJ-882",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -32921,14 +33074,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7669"
   },
   "codigo": "TEC-0155"
  },
  {
   "slug": "hervidor-igs",
   "titulo": "Hervidor igs",
-  "codigo_proveedor": "ST-2063",
+  "codigo_proveedor": "LJ-1027",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -32961,14 +33115,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-2063"
   },
   "codigo": "TEC-0156"
  },
  {
   "slug": "microfono-karaoke-v-17",
   "titulo": "Micrófono karaoke V-17",
-  "codigo_proveedor": "V-17",
+  "codigo_proveedor": "LJ-1076",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -33001,14 +33156,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "V-17"
   },
   "codigo": "TEC-0157"
  },
  {
   "slug": "secador-mozer-670",
   "titulo": "Secador Mozer",
-  "codigo_proveedor": "MZ-3313",
+  "codigo_proveedor": "LJ-670",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -33041,14 +33197,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MZ-3313"
   },
   "codigo": "TEC-0158"
  },
  {
   "slug": "radio-vintage-bp-rv180bt",
   "titulo": "Radio vintage BP-RV180BT",
-  "codigo_proveedor": "BP-RV180BT",
+  "codigo_proveedor": "LJ-728",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -33081,14 +33238,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "BP-RV180BT"
   },
   "codigo": "TEC-0159"
  },
  {
   "slug": "licuadora-portatil-igs-wq-h701",
   "titulo": "Licuadora portátil igs WQ-H701",
-  "codigo_proveedor": "WQ-H701",
+  "codigo_proveedor": "LJ-1026",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -33121,14 +33279,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "WQ-H701"
   },
   "codigo": "TEC-0160"
  },
  {
   "slug": "afeitadora-winning-star-3-cabezas",
   "titulo": "Afeitadora Winning Star 3 cabezas",
-  "codigo_proveedor": "ST-5683-QS",
+  "codigo_proveedor": "LJ-640",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -33161,14 +33320,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-5683-QS"
   },
   "codigo": "TEC-0161"
  },
  {
   "slug": "kit-karaoke-baihuo-my-7362",
   "titulo": "Kit karaoke Baihuo MY-7362",
-  "codigo_proveedor": "MY-7362",
+  "codigo_proveedor": "LJ-714",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -33201,14 +33361,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7362"
   },
   "codigo": "TEC-0162"
  },
  {
   "slug": "audifonos-pro300-con-pantalla",
   "titulo": "Audífonos PRO300 con pantalla",
-  "codigo_proveedor": "PRO300",
+  "codigo_proveedor": "LJ-771",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -33241,14 +33402,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "PRO300"
   },
   "codigo": "TEC-0163"
  },
  {
   "slug": "kit-personal-nano-tec-nt-cp679",
   "titulo": "Kit personal Nano-Tec NT-CP679",
-  "codigo_proveedor": "NT-CP679",
+  "codigo_proveedor": "LJ-647",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -33281,14 +33443,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-CP679"
   },
   "codigo": "TEC-0164"
  },
  {
   "slug": "parlante-t-g-tg609",
   "titulo": "Parlante T&G TG609",
-  "codigo_proveedor": "TG609",
+  "codigo_proveedor": "LJ-709",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -33321,14 +33484,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "PENDIENTE: recortar foto limpia de la página del catálogo",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG609"
   },
   "codigo": "TEC-0165"
  },
  {
   "slug": "trimmer-nano-tec-nt-cp680",
   "titulo": "Trimmer Nano-Tec NT-CP680",
-  "codigo_proveedor": "NT-CP680",
+  "codigo_proveedor": "LJ-648",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -33361,14 +33525,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-CP680"
   },
   "codigo": "TEC-0166"
  },
  {
   "slug": "mini-camara-portatil-my-7396",
   "titulo": "Mini cámara portátil MY-7396",
-  "codigo_proveedor": "MY-7396",
+  "codigo_proveedor": "LJ-997",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -33401,14 +33566,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7396"
   },
   "codigo": "TEC-0167"
  },
  {
   "slug": "combo-gamer-5-en-1-gk5-01",
   "titulo": "Combo gamer 5 en 1 GK5-01",
-  "codigo_proveedor": "GK5-01",
+  "codigo_proveedor": "LJ-567",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -33441,14 +33607,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "GK5-01"
   },
   "codigo": "TEC-0168"
  },
  {
   "slug": "combo-teclado-retro-mouse-zyg-806",
   "titulo": "Combo teclado retro + mouse ZYG-806",
-  "codigo_proveedor": "ZYG-806",
+  "codigo_proveedor": "LJ-588",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -33481,14 +33648,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ZYG-806"
   },
   "codigo": "TEC-0169"
  },
  {
   "slug": "anillo-inteligente-sgs",
   "titulo": "Anillo inteligente SGS",
-  "codigo_proveedor": "SSR10",
+  "codigo_proveedor": "LJ-833",
   "precio": 104000,
   "precio_antes": null,
   "descuento": null,
@@ -33521,14 +33689,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "SSR10"
   },
   "codigo": "TEC-0170"
  },
  {
   "slug": "mini-picatodo-recargable",
   "titulo": "Mini picatodo recargable",
-  "codigo_proveedor": "MD-D25",
+  "codigo_proveedor": "LJ-49",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -33561,14 +33730,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MD-D25"
   },
   "codigo": "TEC-0171"
  },
  {
   "slug": "cepillo-secador-baihuo",
   "titulo": "Cepillo secador Baihuo",
-  "codigo_proveedor": "MY-7213",
+  "codigo_proveedor": "LJ-659",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -33601,14 +33771,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7213"
   },
   "codigo": "TEC-0172"
  },
  {
   "slug": "audifonos-unicornio-un700-ninas",
   "titulo": "Audífonos unicornio UN700 (niñas)",
-  "codigo_proveedor": "UN700",
+  "codigo_proveedor": "LJ-752",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -33641,14 +33812,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "UN700"
   },
   "codigo": "TEC-0173"
  },
  {
   "slug": "maquina-corte-winning-star-st-5637",
   "titulo": "Máquina corte Winning Star ST-5637",
-  "codigo_proveedor": "ST-5637",
+  "codigo_proveedor": "LJ-641",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -33681,14 +33853,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-5637"
   },
   "codigo": "TEC-0174"
  },
  {
   "slug": "parlante-t-g-tg662",
   "titulo": "Parlante T&G TG662",
-  "codigo_proveedor": "TG662",
+  "codigo_proveedor": "LJ-705",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -33721,14 +33894,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TG662"
   },
   "codigo": "TEC-0175"
  },
  {
   "slug": "aspiradora-2-en-1",
   "titulo": "Aspiradora 2 en 1",
-  "codigo_proveedor": "MY-7152",
+  "codigo_proveedor": "LJ-73",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -33761,14 +33935,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7152"
   },
   "codigo": "TEC-0176"
  },
  {
   "slug": "afeitadora-nano-tec-nt-ae670",
   "titulo": "Afeitadora Nano-Tec NT-AE670",
-  "codigo_proveedor": "NT-AE670",
+  "codigo_proveedor": "LJ-650",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -33801,14 +33976,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "PENDIENTE: recortar foto limpia de la página del catálogo",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-AE670"
   },
   "codigo": "TEC-0177"
  },
  {
   "slug": "microfono-solapa-sgs-mws14",
   "titulo": "Micrófono solapa SGS MWS14",
-  "codigo_proveedor": "MWS14",
+  "codigo_proveedor": "LJ-805",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -33841,14 +34017,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MWS14"
   },
   "codigo": "TEC-0178"
  },
  {
   "slug": "timbre-con-camara-my-7175",
   "titulo": "Timbre con cámara MY-7175",
-  "codigo_proveedor": "MY-7175",
+  "codigo_proveedor": "LJ-1000",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -33881,14 +34058,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MY-7175"
   },
   "codigo": "TEC-0179"
  },
  {
   "slug": "altavoz-inteligente-tf26pro",
   "titulo": "Altavoz inteligente TF26PRO",
-  "codigo_proveedor": "TF26PRO",
+  "codigo_proveedor": "LJ-1136",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -33921,14 +34099,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "TF26PRO"
   },
   "codigo": "TEC-0180"
  },
  {
   "slug": "reloj-inteligente-h7",
   "titulo": "Reloj inteligente H7",
-  "codigo_proveedor": "H7",
+  "codigo_proveedor": "LJ-836",
   "precio": 64000,
   "precio_antes": null,
   "descuento": null,
@@ -33961,14 +34140,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada a mano del catálogo del proveedor",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "H7"
   },
   "codigo": "TEC-0181"
  },
  {
   "slug": "maquina-mascotas-nano-tec-nt-cp677",
   "titulo": "Máquina mascotas Nano-Tec NT-CP677",
-  "codigo_proveedor": "NT-CP677",
+  "codigo_proveedor": "LJ-649",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -34001,14 +34181,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "PENDIENTE: recortar foto limpia de la página del catálogo",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "NT-CP677"
   },
   "codigo": "TEC-0182"
  },
  {
   "slug": "plancha-gw",
   "titulo": "Plancha GW",
-  "codigo_proveedor": "GW-7602",
+  "codigo_proveedor": "LJ-661",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -34041,14 +34222,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "GW-7602"
   },
   "codigo": "TEC-0183"
  },
  {
   "slug": "plancha-remington-argan",
   "titulo": "Plancha Remington argán",
-  "codigo_proveedor": "S8500A",
+  "codigo_proveedor": "LJ-6",
   "precio": 169900,
   "precio_antes": null,
   "descuento": null,
@@ -34081,14 +34263,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "S8500A"
   },
   "codigo": "TEC-0184"
  },
  {
   "slug": "plancha-de-ropa-a-vapor",
   "titulo": "Plancha de ropa a vapor",
-  "codigo_proveedor": "ST-2026",
+  "codigo_proveedor": "LJ-1029",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -34121,14 +34304,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-2026"
   },
   "codigo": "TEC-0185"
  },
  {
   "slug": "microfono-solapa-sgs-mws8",
   "titulo": "Micrófono solapa SGS MWS8",
-  "codigo_proveedor": "MWS8",
+  "codigo_proveedor": "LJ-804",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -34161,14 +34345,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MWS8"
   },
   "codigo": "TEC-0186"
  },
  {
   "slug": "reloj-inteligente-gt3",
   "titulo": "Reloj inteligente GT3",
-  "codigo_proveedor": "GT3",
+  "codigo_proveedor": "LJ-837",
   "precio": 59000,
   "precio_antes": null,
   "descuento": null,
@@ -34201,14 +34386,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "GT3"
   },
   "codigo": "TEC-0187"
  },
  {
   "slug": "sintonizador-tv-box-con-videojuegos-m22",
   "titulo": "Sintonizador TV box con videojuegos M22",
-  "codigo_proveedor": "M22",
+  "codigo_proveedor": "LJ-1057",
   "precio": 170900,
   "precio_antes": null,
   "descuento": null,
@@ -34241,14 +34427,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "M22"
   },
   "codigo": "TEC-0188"
  },
  {
   "slug": "secador-remington-d3015",
   "titulo": "Secador Remington D3015",
-  "codigo_proveedor": "D3015",
+  "codigo_proveedor": "LJ-664",
   "precio": 134900,
   "precio_antes": null,
   "descuento": null,
@@ -34281,14 +34468,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "D3015"
   },
   "codigo": "TEC-0189"
  },
  {
   "slug": "freidora-de-aire-sokany",
   "titulo": "Freidora de aire Sokany",
-  "codigo_proveedor": "SK-10120",
+  "codigo_proveedor": "LJ-1025",
   "precio": 199900,
   "precio_antes": null,
   "descuento": null,
@@ -34321,14 +34509,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "SK-10120"
   },
   "codigo": "TEC-0190"
  },
  {
   "slug": "intercomunicador-bluetooth-para-casco-y10",
   "titulo": "Intercomunicador bluetooth para casco Y10",
-  "codigo_proveedor": "Y10",
+  "codigo_proveedor": "LJ-1081",
   "precio": 159900,
   "precio_antes": null,
   "descuento": null,
@@ -34361,14 +34550,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "Y10"
   },
   "codigo": "TEC-0191"
  },
  {
   "slug": "plancha-promozer",
   "titulo": "Plancha Promozer",
-  "codigo_proveedor": "MZ-7200",
+  "codigo_proveedor": "LJ-660",
   "precio": 85900,
   "precio_antes": null,
   "descuento": null,
@@ -34401,14 +34591,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "MZ-7200"
   },
   "codigo": "TEC-0192"
  },
  {
   "slug": "videojuego-de-mano-xgb35",
   "titulo": "Videojuego de mano XGB35",
-  "codigo_proveedor": "XGB35",
+  "codigo_proveedor": "LJ-1062",
   "precio": 125900,
   "precio_antes": null,
   "descuento": null,
@@ -34441,14 +34632,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "XGB35"
   },
   "codigo": "TEC-0193"
  },
  {
   "slug": "proyector-hy300-pro",
   "titulo": "Proyector HY300 PRO",
-  "codigo_proveedor": "HY300",
+  "codigo_proveedor": "LJ-939",
   "precio": 269900,
   "precio_antes": null,
   "descuento": null,
@@ -34481,14 +34673,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "HY300"
   },
   "codigo": "TEC-0194"
  },
  {
   "slug": "freidora-de-aire-winning-star-st-2041",
   "titulo": "Freidora de aire Winning Star ST-2041",
-  "codigo_proveedor": "ST-2041",
+  "codigo_proveedor": "LJ-1020",
   "precio": 299900,
   "precio_antes": null,
   "descuento": null,
@@ -34521,14 +34714,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "ST-2041"
   },
   "codigo": "TEC-0195"
  },
  {
   "slug": "videojuego-de-mano-r33s",
   "titulo": "Videojuego de mano R33S",
-  "codigo_proveedor": "R33S",
+  "codigo_proveedor": "LJ-1063",
   "precio": 179900,
   "precio_antes": null,
   "descuento": null,
@@ -34561,14 +34755,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": false
+   "descartado_por_domicilio": false,
+   "ref_modelo": "R33S"
   },
   "codigo": "TEC-0196"
  },
  {
   "slug": "mini-afeitadora-portatil",
   "titulo": "Mini afeitadora portátil",
-  "codigo_proveedor": "MY-8025",
+  "codigo_proveedor": "LJ-71",
   "precio": 34900,
   "precio_antes": null,
   "descuento": null,
@@ -34601,14 +34796,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "MY-8025"
   },
   "codigo": "TEC-0197"
  },
  {
   "slug": "mouse-inalambrico-diseno-mono-regalo",
   "titulo": "Mouse inalámbrico diseño mono (regalo)",
-  "codigo_proveedor": "M7",
+  "codigo_proveedor": "LJ-548",
   "precio": 42900,
   "precio_antes": null,
   "descuento": null,
@@ -34641,14 +34837,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "M7"
   },
   "codigo": "TEC-0198"
  },
  {
   "slug": "maquina-wahl-easy-cut",
   "titulo": "Máquina Wahl Easy Cut",
-  "codigo_proveedor": "09314-3208",
+  "codigo_proveedor": "LJ-633",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -34681,14 +34878,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "PENDIENTE: recortar foto limpia de la página del catálogo",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "09314-3208"
   },
   "codigo": "TEC-0199"
  },
  {
   "slug": "pinza-rizadora-promozer",
   "titulo": "Pinza rizadora Promozer",
-  "codigo_proveedor": "MZ-2237",
+  "codigo_proveedor": "LJ-662",
   "precio": 50900,
   "precio_antes": null,
   "descuento": null,
@@ -34721,14 +34919,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "MZ-2237"
   },
   "codigo": "TEC-0200"
  },
  {
   "slug": "reloj-inteligente-y13",
   "titulo": "Reloj inteligente Y13",
-  "codigo_proveedor": "Y13",
+  "codigo_proveedor": "LJ-838",
   "precio": 44000,
   "precio_antes": null,
   "descuento": null,
@@ -34761,14 +34960,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "Y13"
   },
   "codigo": "TEC-0201"
  },
  {
   "slug": "ventilador-para-carro-my-7088",
   "titulo": "Ventilador para carro MY-7088",
-  "codigo_proveedor": "MY-7088",
+  "codigo_proveedor": "LJ-877",
   "precio": 32900,
   "precio_antes": null,
   "descuento": null,
@@ -34801,14 +35001,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "MY-7088"
   },
   "codigo": "TEC-0202"
  },
  {
   "slug": "aro-de-luz-rgb-mj-36",
   "titulo": "Aro de luz RGB MJ-36",
-  "codigo_proveedor": "MJ-36",
+  "codigo_proveedor": "LJ-1051",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -34841,14 +35042,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "MJ-36"
   },
   "codigo": "TEC-0204"
  },
  {
   "slug": "consola-de-videojuego-g1",
   "titulo": "Consola de videojuego G1",
-  "codigo_proveedor": "G1",
+  "codigo_proveedor": "LJ-1058",
   "precio": 140900,
   "precio_antes": null,
   "descuento": null,
@@ -34881,14 +35083,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "PENDIENTE: recortar foto limpia de la página del catálogo",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "G1"
   },
   "codigo": "TEC-0205"
  },
  {
   "slug": "humidificador-de-aromas-efecto-madera-ae0627",
   "titulo": "Humidificador de aromas efecto madera AE0627",
-  "codigo_proveedor": "AE0627",
+  "codigo_proveedor": "LJ-1121",
   "precio": 34900,
   "precio_antes": null,
   "descuento": null,
@@ -34921,14 +35124,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "AE0627"
   },
   "codigo": "TEC-0206"
  },
  {
   "slug": "humidificador-de-aromas-ae0034",
   "titulo": "Humidificador de aromas AE0034",
-  "codigo_proveedor": "AE0034",
+  "codigo_proveedor": "LJ-1122",
   "precio": 24900,
   "precio_antes": null,
   "descuento": null,
@@ -34961,14 +35165,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "AE0034"
   },
   "codigo": "TEC-0207"
  },
  {
   "slug": "humidificador-de-aromas-ae0033",
   "titulo": "Humidificador de aromas AE0033",
-  "codigo_proveedor": "AE0033",
+  "codigo_proveedor": "LJ-1123",
   "precio": 24900,
   "precio_antes": null,
   "descuento": null,
@@ -35001,14 +35206,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "AE0033"
   },
   "codigo": "TEC-0208"
  },
  {
   "slug": "sombrilla-automatica-s3012",
   "titulo": "Sombrilla automática S3012",
-  "codigo_proveedor": "S3012",
+  "codigo_proveedor": "LJ-1126",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -35041,14 +35247,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "S3012"
   },
   "codigo": "TEC-0209"
  },
  {
   "slug": "sombrilla-automatica-igs",
   "titulo": "Sombrilla automática igs",
-  "codigo_proveedor": "S3012",
+  "codigo_proveedor": "LJ-1128",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -35081,14 +35288,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "S3012"
   },
   "codigo": "TEC-0210"
  },
  {
   "slug": "set-de-arte-ae0159",
   "titulo": "Set de arte AE0159",
-  "codigo_proveedor": "AE0159",
+  "codigo_proveedor": "LJ-1155",
   "precio": 24900,
   "precio_antes": null,
   "descuento": null,
@@ -35121,14 +35329,15 @@
    "precio": "P.V.P. sugerido (ajustado con competencia en 16 casos)",
    "imagen": "recortada del catálogo del proveedor (automática; puede incluir textos del catálogo)",
    "descripcion": "provisional: solo nombre; faltan características",
-   "descartado_por_domicilio": true
+   "descartado_por_domicilio": true,
+   "ref_modelo": "AE0159"
   },
   "codigo": "TEC-0211"
  },
  {
   "slug": "protector-de-voltaje-con-8-salidas-mpc-341",
   "titulo": "Protector de voltaje con 8 salidas MPC-341",
-  "codigo_proveedor": "MPC-341",
+  "codigo_proveedor": "LJ-26",
   "precio": 119900,
   "precio_antes": null,
   "descuento": null,
@@ -35161,14 +35370,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MPC-341"
   },
   "codigo": "TEC-0212"
  },
  {
   "slug": "protector-de-voltaje-con-4-salidas-mpc-502",
   "titulo": "Protector de voltaje con 4 salidas MPC-502",
-  "codigo_proveedor": "MPC-502",
+  "codigo_proveedor": "LJ-27",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -35201,14 +35411,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MPC-502"
   },
   "codigo": "TEC-0213"
  },
  {
   "slug": "cargador-lj-107",
   "titulo": "Cargador LJ-107",
-  "codigo_proveedor": "LJ-107",
+  "codigo_proveedor": "LJ-90",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -35241,14 +35452,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "LJ-107"
   },
   "codigo": "TEC-0214"
  },
  {
   "slug": "cargador-lj-111",
   "titulo": "Cargador LJ-111",
-  "codigo_proveedor": "LJ-111",
+  "codigo_proveedor": "LJ-95",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -35281,14 +35493,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "LJ-111"
   },
   "codigo": "TEC-0215"
  },
  {
   "slug": "cargador-p-71",
   "titulo": "Cargador P-71",
-  "codigo_proveedor": "P-71",
+  "codigo_proveedor": "LJ-346",
   "precio": 159900,
   "precio_antes": null,
   "descuento": null,
@@ -35321,14 +35534,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "P-71"
   },
   "codigo": "TEC-0216"
  },
  {
   "slug": "cargador-p-73",
   "titulo": "Cargador P-73",
-  "codigo_proveedor": "P-73",
+  "codigo_proveedor": "LJ-354",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -35361,14 +35575,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "P-73"
   },
   "codigo": "TEC-0217"
  },
  {
   "slug": "cargador-p-67",
   "titulo": "Cargador P-67",
-  "codigo_proveedor": "P-67",
+  "codigo_proveedor": "LJ-362",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -35401,14 +35616,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "P-67"
   },
   "codigo": "TEC-0218"
  },
  {
   "slug": "cargador-p-66",
   "titulo": "Cargador P-66",
-  "codigo_proveedor": "P-66",
+  "codigo_proveedor": "LJ-363",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -35441,14 +35657,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "P-66"
   },
   "codigo": "TEC-0219"
  },
  {
   "slug": "cargador-p69",
   "titulo": "Cargador P69",
-  "codigo_proveedor": "P69",
+  "codigo_proveedor": "LJ-366",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -35481,14 +35698,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "P69"
   },
   "codigo": "TEC-0220"
  },
  {
   "slug": "cargador-p-70",
   "titulo": "Cargador P-70",
-  "codigo_proveedor": "P-70",
+  "codigo_proveedor": "LJ-367",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -35521,14 +35739,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "P-70"
   },
   "codigo": "TEC-0221"
  },
  {
   "slug": "cargador-p77",
   "titulo": "Cargador P77",
-  "codigo_proveedor": "P77",
+  "codigo_proveedor": "LJ-368",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -35561,14 +35780,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "P77"
   },
   "codigo": "TEC-0222"
  },
  {
   "slug": "cargador-a03",
   "titulo": "Cargador A03",
-  "codigo_proveedor": "A03",
+  "codigo_proveedor": "LJ-386",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -35601,14 +35821,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "A03"
   },
   "codigo": "TEC-0223"
  },
  {
   "slug": "cargador-c971",
   "titulo": "Cargador C971",
-  "codigo_proveedor": "C971",
+  "codigo_proveedor": "LJ-388",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -35641,14 +35862,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C971"
   },
   "codigo": "TEC-0224"
  },
  {
   "slug": "cargador-c968",
   "titulo": "Cargador C968",
-  "codigo_proveedor": "C968",
+  "codigo_proveedor": "LJ-390",
   "precio": 59000,
   "precio_antes": null,
   "descuento": null,
@@ -35681,14 +35903,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C968"
   },
   "codigo": "TEC-0225"
  },
  {
   "slug": "cargador-c969",
   "titulo": "Cargador C969",
-  "codigo_proveedor": "C969",
+  "codigo_proveedor": "LJ-391",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -35721,14 +35944,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C969"
   },
   "codigo": "TEC-0226"
  },
  {
   "slug": "cargador-c967",
   "titulo": "Cargador C967",
-  "codigo_proveedor": "C967",
+  "codigo_proveedor": "LJ-393",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -35761,14 +35985,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C967"
   },
   "codigo": "TEC-0227"
  },
  {
   "slug": "cargador-c960s",
   "titulo": "Cargador C960S",
-  "codigo_proveedor": "C960S",
+  "codigo_proveedor": "LJ-394",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -35801,14 +36026,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C960S"
   },
   "codigo": "TEC-0228"
  },
  {
   "slug": "audifonos-l36",
   "titulo": "Audífonos L36",
-  "codigo_proveedor": "L36",
+  "codigo_proveedor": "LJ-470",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -35841,14 +36067,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "L36"
   },
   "codigo": "TEC-0229"
  },
  {
   "slug": "power-bank-v01",
   "titulo": "Power bank V01",
-  "codigo_proveedor": "V01",
+  "codigo_proveedor": "LJ-473",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -35881,14 +36108,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "V01"
   },
   "codigo": "TEC-0230"
  },
  {
   "slug": "power-bank-v02",
   "titulo": "Power bank V02",
-  "codigo_proveedor": "V02",
+  "codigo_proveedor": "LJ-474",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -35921,14 +36149,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "V02"
   },
   "codigo": "TEC-0231"
  },
  {
   "slug": "power-bank-v16",
   "titulo": "Power bank V16",
-  "codigo_proveedor": "V16",
+  "codigo_proveedor": "LJ-479",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -35961,14 +36190,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "V16"
   },
   "codigo": "TEC-0232"
  },
  {
   "slug": "power-bank-pzx-v26",
   "titulo": "Power bank Pzx V26",
-  "codigo_proveedor": "V26",
+  "codigo_proveedor": "LJ-480",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -36001,14 +36231,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "V26"
   },
   "codigo": "TEC-0233"
  },
  {
   "slug": "power-bank-ramitech-ram-sl111",
   "titulo": "Power bank Ramitech RAM-SL111",
-  "codigo_proveedor": "RAM-SL111",
+  "codigo_proveedor": "LJ-485",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -36041,14 +36272,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "RAM-SL111"
   },
   "codigo": "TEC-0234"
  },
  {
   "slug": "power-bank-niatec-30-000-mah",
   "titulo": "Power bank Niatec 30.000 mAh",
-  "codigo_proveedor": "NIATEC",
+  "codigo_proveedor": "LJ-486",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -36081,14 +36313,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "NIATEC"
   },
   "codigo": "TEC-0235"
  },
  {
   "slug": "power-bank-ramitech-ram-pd05",
   "titulo": "Power bank Ramitech RAM-PD05",
-  "codigo_proveedor": "RAM-PD05",
+  "codigo_proveedor": "LJ-487",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -36121,14 +36354,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "RAM-PD05"
   },
   "codigo": "TEC-0236"
  },
  {
   "slug": "soporte-para-carro-c970",
   "titulo": "Soporte para carro C970",
-  "codigo_proveedor": "C970",
+  "codigo_proveedor": "LJ-491",
   "precio": 69900,
   "precio_antes": null,
   "descuento": null,
@@ -36161,14 +36395,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C970"
   },
   "codigo": "TEC-0237"
  },
  {
   "slug": "cargador-my-7273",
   "titulo": "Cargador MY-7273",
-  "codigo_proveedor": "MY-7273",
+  "codigo_proveedor": "LJ-870",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -36201,14 +36436,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7273"
   },
   "codigo": "TEC-0238"
  },
  {
   "slug": "cargador",
   "titulo": "Cargador",
-  "codigo_proveedor": "C8006B MIXTO",
+  "codigo_proveedor": "LJ-1034",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -36241,14 +36477,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C8006B MIXTO"
   },
   "codigo": "TEC-0239"
  },
  {
   "slug": "cargador-c8005bn9v",
   "titulo": "Cargador C8005BN9V",
-  "codigo_proveedor": "C8005BN9V",
+  "codigo_proveedor": "LJ-1036",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -36281,14 +36518,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C8005BN9V"
   },
   "codigo": "TEC-0240"
  },
  {
   "slug": "cargador-beston-c8001bn2700x4",
   "titulo": "Cargador Beston C8001BN2700X4",
-  "codigo_proveedor": "C8001BN2700X4",
+  "codigo_proveedor": "LJ-1038",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -36321,14 +36559,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C8001BN2700X4"
   },
   "codigo": "TEC-0241"
  },
  {
   "slug": "barra-de-sonido-elite-80",
   "titulo": "Barra de sonido ELITE-80",
-  "codigo_proveedor": "ELITE-80",
+  "codigo_proveedor": "LJ-38",
   "precio": 349900,
   "precio_antes": null,
   "descuento": null,
@@ -36361,14 +36600,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "ELITE-80"
   },
   "codigo": "TEC-0242"
  },
  {
   "slug": "cabina-de-sonido-sonivox-vs-ss305",
   "titulo": "Cabina de sonido Sonivox VS-SS305",
-  "codigo_proveedor": "VS-SS305",
+  "codigo_proveedor": "LJ-684",
   "precio": 549900,
   "precio_antes": null,
   "descuento": null,
@@ -36401,14 +36641,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "VS-SS305"
   },
   "codigo": "TEC-0243"
  },
  {
   "slug": "cabina-de-sonido-ps1pro",
   "titulo": "Cabina de sonido PS1PRO",
-  "codigo_proveedor": "PS1PRO",
+  "codigo_proveedor": "LJ-690",
   "precio": 329900,
   "precio_antes": null,
   "descuento": null,
@@ -36441,14 +36682,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "PS1PRO"
   },
   "codigo": "TEC-0244"
  },
  {
   "slug": "radio-portatil-sonivox-vs-r118",
   "titulo": "Radio portátil Sonivox VS-R118",
-  "codigo_proveedor": "VS-R118",
+  "codigo_proveedor": "LJ-722",
   "precio": 55900,
   "precio_antes": null,
   "descuento": null,
@@ -36481,14 +36723,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "VS-R118"
   },
   "codigo": "TEC-0245"
  },
  {
   "slug": "radio-portatil-con-mp3-vs-r116",
   "titulo": "Radio portátil con MP3 VS-R116",
-  "codigo_proveedor": "VS-R116",
+  "codigo_proveedor": "LJ-723",
   "precio": 87900,
   "precio_antes": null,
   "descuento": null,
@@ -36521,14 +36764,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "VS-R116"
   },
   "codigo": "TEC-0246"
  },
  {
   "slug": "radio-portatil-bp-p131s",
   "titulo": "Radio portátil BP-P131S",
-  "codigo_proveedor": "BP-P131S",
+  "codigo_proveedor": "LJ-725",
   "precio": 109000,
   "precio_antes": null,
   "descuento": null,
@@ -36561,14 +36805,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "BP-P131S"
   },
   "codigo": "TEC-0247"
  },
  {
   "slug": "radio-portatil-ktf-1489s",
   "titulo": "Radio portátil KTF-1489S",
-  "codigo_proveedor": "KTF-1489S",
+  "codigo_proveedor": "LJ-735",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -36601,14 +36846,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "KTF-1489S"
   },
   "codigo": "TEC-0248"
  },
  {
   "slug": "radio-portatil-ktf-1715",
   "titulo": "Radio portátil KTF-1715",
-  "codigo_proveedor": "KTF-1715",
+  "codigo_proveedor": "LJ-736",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -36641,14 +36887,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "KTF-1715"
   },
   "codigo": "TEC-0249"
  },
  {
   "slug": "radio-portatil-con-usb-bp-r021usb",
   "titulo": "Radio portátil con USB BP-R021USB",
-  "codigo_proveedor": "BP-R021USB",
+  "codigo_proveedor": "LJ-737",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -36681,14 +36928,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "BP-R021USB"
   },
   "codigo": "TEC-0250"
  },
  {
   "slug": "radio-portatil-r-69bt",
   "titulo": "Radio portátil R-69BT",
-  "codigo_proveedor": "R-69BT",
+  "codigo_proveedor": "LJ-738",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -36721,14 +36969,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "R-69BT"
   },
   "codigo": "TEC-0251"
  },
  {
   "slug": "parlante-para-computador",
   "titulo": "Parlante para computador",
-  "codigo_proveedor": "S2",
+  "codigo_proveedor": "LJ-893",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -36761,14 +37010,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "S2"
   },
   "codigo": "TEC-0252"
  },
  {
   "slug": "parlante-para-computador-894",
   "titulo": "Parlante para computador",
-  "codigo_proveedor": "S3",
+  "codigo_proveedor": "LJ-894",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -36801,14 +37051,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "S3"
   },
   "codigo": "TEC-0253"
  },
  {
   "slug": "parlante-genius-sp-u125",
   "titulo": "Parlante Genius SP-U125",
-  "codigo_proveedor": "SP-U125",
+  "codigo_proveedor": "LJ-903",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -36841,14 +37092,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "SP-U125"
   },
   "codigo": "TEC-0254"
  },
  {
   "slug": "control-inalambrico-para-ps4",
   "titulo": "Control inalámbrico para PS4",
-  "codigo_proveedor": "PS4",
+  "codigo_proveedor": "LJ-20",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -36881,14 +37133,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "PS4"
   },
   "codigo": "TEC-0255"
  },
  {
   "slug": "mouse-jr322",
   "titulo": "Mouse JR322",
-  "codigo_proveedor": "JR322",
+  "codigo_proveedor": "LJ-514",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -36921,14 +37174,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "JR322"
   },
   "codigo": "TEC-0256"
  },
  {
   "slug": "mouse-jr321",
   "titulo": "Mouse JR321",
-  "codigo_proveedor": "JR321",
+  "codigo_proveedor": "LJ-515",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -36961,14 +37215,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "JR321"
   },
   "codigo": "TEC-0257"
  },
  {
   "slug": "mouse-xp-15",
   "titulo": "Mouse XP-15",
-  "codigo_proveedor": "XP-15",
+  "codigo_proveedor": "LJ-519",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -37001,14 +37256,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "XP-15"
   },
   "codigo": "TEC-0258"
  },
  {
   "slug": "mouse-xp-10",
   "titulo": "Mouse XP-10",
-  "codigo_proveedor": "XP-10",
+  "codigo_proveedor": "LJ-521",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -37041,14 +37297,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "XP-10"
   },
   "codigo": "TEC-0259"
  },
  {
   "slug": "mouse-nx-7125",
   "titulo": "Mouse NX-7125",
-  "codigo_proveedor": "NX-7125",
+  "codigo_proveedor": "LJ-529",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -37081,14 +37338,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "NX-7125"
   },
   "codigo": "TEC-0260"
  },
  {
   "slug": "mouse-genius",
   "titulo": "Mouse Genius",
-  "codigo_proveedor": "ERGO 8250S",
+  "codigo_proveedor": "LJ-533",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -37121,14 +37379,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "ERGO 8250S"
   },
   "codigo": "TEC-0261"
  },
  {
   "slug": "mouse-genius-nx-7000se",
   "titulo": "Mouse Genius NX-7000SE",
-  "codigo_proveedor": "NX-7000SE",
+  "codigo_proveedor": "LJ-537",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -37161,14 +37420,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "NX-7000SE"
   },
   "codigo": "TEC-0262"
  },
  {
   "slug": "mouse-genius-nx-7123",
   "titulo": "Mouse Genius NX-7123",
-  "codigo_proveedor": "NX-7123",
+  "codigo_proveedor": "LJ-540",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -37202,14 +37462,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 57900
+   "pvp_proveedor": 57900,
+   "ref_modelo": "NX-7123"
   },
   "codigo": "TEC-0263"
  },
  {
   "slug": "mouse-genius-nx-7010",
   "titulo": "Mouse Genius NX-7010",
-  "codigo_proveedor": "NX-7010",
+  "codigo_proveedor": "LJ-541",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -37243,14 +37504,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 54900
+   "pvp_proveedor": 54900,
+   "ref_modelo": "NX-7010"
   },
   "codigo": "TEC-0264"
  },
  {
   "slug": "mouse",
   "titulo": "Mouse",
-  "codigo_proveedor": "D5",
+  "codigo_proveedor": "LJ-547",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -37283,14 +37545,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "D5"
   },
   "codigo": "TEC-0265"
  },
  {
   "slug": "teclado-jk540",
   "titulo": "Teclado JK540",
-  "codigo_proveedor": "JK540",
+  "codigo_proveedor": "LJ-557",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -37323,14 +37586,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "JK540"
   },
   "codigo": "TEC-0266"
  },
  {
   "slug": "mouse-jertech-gp10",
   "titulo": "Mouse Jertech GP10",
-  "codigo_proveedor": "GP10",
+  "codigo_proveedor": "LJ-559",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -37363,14 +37627,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "GP10"
   },
   "codigo": "TEC-0267"
  },
  {
   "slug": "combo-teclado-y-mouse-jertech-km400",
   "titulo": "Combo teclado y mouse Jertech KM400",
-  "codigo_proveedor": "KM400",
+  "codigo_proveedor": "LJ-574",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -37404,14 +37669,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 89900
+   "pvp_proveedor": 89900,
+   "ref_modelo": "KM400"
   },
   "codigo": "TEC-0268"
  },
  {
   "slug": "teclado-b033",
   "titulo": "Teclado B033",
-  "codigo_proveedor": "B033",
+  "codigo_proveedor": "LJ-575",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -37444,14 +37710,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "B033"
   },
   "codigo": "TEC-0269"
  },
  {
   "slug": "teclado-rt-mwk02",
   "titulo": "Teclado RT-MWK02",
-  "codigo_proveedor": "RT-MWK02",
+  "codigo_proveedor": "LJ-576",
   "precio": 84900,
   "precio_antes": null,
   "descuento": null,
@@ -37484,14 +37751,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "RT-MWK02"
   },
   "codigo": "TEC-0270"
  },
  {
   "slug": "teclado-k339",
   "titulo": "Teclado K339",
-  "codigo_proveedor": "K339",
+  "codigo_proveedor": "LJ-577",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -37524,14 +37792,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "K339"
   },
   "codigo": "TEC-0271"
  },
  {
   "slug": "teclado-kbt231",
   "titulo": "Teclado KBT231",
-  "codigo_proveedor": "KBT231",
+  "codigo_proveedor": "LJ-578",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -37564,14 +37833,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "KBT231"
   },
   "codigo": "TEC-0272"
  },
  {
   "slug": "combo-teclado-y-mouse-km500",
   "titulo": "Combo teclado y mouse KM500",
-  "codigo_proveedor": "KM500",
+  "codigo_proveedor": "LJ-579",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -37605,14 +37875,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 89900
+   "pvp_proveedor": 89900,
+   "ref_modelo": "KM500"
   },
   "codigo": "TEC-0273"
  },
  {
   "slug": "teclado",
   "titulo": "Teclado",
-  "codigo_proveedor": "ERGO KB-700",
+  "codigo_proveedor": "LJ-590",
   "precio": 149900,
   "precio_antes": null,
   "descuento": null,
@@ -37645,14 +37916,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "ERGO KB-700"
   },
   "codigo": "TEC-0274"
  },
  {
   "slug": "teclado-kb-116",
   "titulo": "Teclado KB-116",
-  "codigo_proveedor": "KB-116",
+  "codigo_proveedor": "LJ-591",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -37685,14 +37957,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "KB-116"
   },
   "codigo": "TEC-0275"
  },
  {
   "slug": "teclado-kb-7200",
   "titulo": "Teclado KB-7200",
-  "codigo_proveedor": "KB-7200",
+  "codigo_proveedor": "LJ-592",
   "precio": 79900,
   "precio_antes": null,
   "descuento": null,
@@ -37725,14 +37998,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "KB-7200"
   },
   "codigo": "TEC-0276"
  },
  {
   "slug": "teclado-593",
   "titulo": "Teclado",
-  "codigo_proveedor": "STAR 126",
+  "codigo_proveedor": "LJ-593",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -37765,14 +38039,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "STAR 126"
   },
   "codigo": "TEC-0277"
  },
  {
   "slug": "combo-teclado-y-mouse-km-100se",
   "titulo": "Combo teclado y mouse KM-100SE",
-  "codigo_proveedor": "KM-100SE",
+  "codigo_proveedor": "LJ-599",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -37806,14 +38081,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 79900
+   "pvp_proveedor": 79900,
+   "ref_modelo": "KM-100SE"
   },
   "codigo": "TEC-0278"
  },
  {
   "slug": "combo-teclado-y-mouse-km-160",
   "titulo": "Combo teclado y mouse KM-160",
-  "codigo_proveedor": "KM-160",
+  "codigo_proveedor": "LJ-601",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -37846,14 +38122,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "KM-160"
   },
   "codigo": "TEC-0279"
  },
  {
   "slug": "combo-teclado-y-mouse-k908",
   "titulo": "Combo teclado y mouse K908",
-  "codigo_proveedor": "K908",
+  "codigo_proveedor": "LJ-606",
   "precio": 64900,
   "precio_antes": null,
   "descuento": null,
@@ -37886,14 +38163,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "K908"
   },
   "codigo": "TEC-0280"
  },
  {
   "slug": "audifonos-genius-hs-400a",
   "titulo": "Audífonos Genius HS-400A",
-  "codigo_proveedor": "HS-400A",
+  "codigo_proveedor": "LJ-619",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -37926,14 +38204,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "HS-400A"
   },
   "codigo": "TEC-0281"
  },
  {
   "slug": "audifonos",
   "titulo": "Audífonos",
-  "codigo_proveedor": "H-MIC",
+  "codigo_proveedor": "LJ-622",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -37966,14 +38245,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "H-MIC"
   },
   "codigo": "TEC-0282"
  },
  {
   "slug": "audifonos-ram-a65",
   "titulo": "Audífonos RAM-A65",
-  "codigo_proveedor": "RAM-A65",
+  "codigo_proveedor": "LJ-623",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -38006,14 +38286,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "RAM-A65"
   },
   "codigo": "TEC-0283"
  },
  {
   "slug": "mouse-gms-x6",
   "titulo": "Mouse GMS-X6",
-  "codigo_proveedor": "GMS-X6",
+  "codigo_proveedor": "LJ-888",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -38046,14 +38327,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "GMS-X6"
   },
   "codigo": "TEC-0284"
  },
  {
   "slug": "memoria-micro-sd-maxell-64-gb",
   "titulo": "Memoria micro SD Maxell 64 GB",
-  "codigo_proveedor": "MICRO 64 GB",
+  "codigo_proveedor": "LJ-908",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -38086,14 +38368,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MICRO 64 GB"
   },
   "codigo": "TEC-0285"
  },
  {
   "slug": "memoria-micro-sd-maxell-32-gb",
   "titulo": "Memoria micro SD Maxell 32 GB",
-  "codigo_proveedor": "MICRO 32 GB",
+  "codigo_proveedor": "LJ-909",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -38126,14 +38409,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MICRO 32 GB"
   },
   "codigo": "TEC-0286"
  },
  {
   "slug": "memoria-usb-maxell-128-gb",
   "titulo": "Memoria USB Maxell 128 GB",
-  "codigo_proveedor": "USB 128 GB",
+  "codigo_proveedor": "LJ-912",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -38166,14 +38450,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "USB 128 GB"
   },
   "codigo": "TEC-0287"
  },
  {
   "slug": "memoria-usb-maxell-16-gb",
   "titulo": "Memoria USB Maxell 16 GB",
-  "codigo_proveedor": "USB 16 GB",
+  "codigo_proveedor": "LJ-913",
   "precio": 43900,
   "precio_antes": null,
   "descuento": null,
@@ -38206,14 +38491,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "USB 16 GB"
   },
   "codigo": "TEC-0288"
  },
  {
   "slug": "memoria-usb-maxell-64-gb",
   "titulo": "Memoria USB Maxell 64 GB",
-  "codigo_proveedor": "64 GB",
+  "codigo_proveedor": "LJ-916",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -38246,14 +38532,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "64 GB"
   },
   "codigo": "TEC-0289"
  },
  {
   "slug": "memoria-usb-metalica-maxell-32-gb",
   "titulo": "Memoria USB metálica Maxell 32 GB",
-  "codigo_proveedor": "32GB METAL",
+  "codigo_proveedor": "LJ-917",
   "precio": 52900,
   "precio_antes": null,
   "descuento": null,
@@ -38286,14 +38573,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "32GB METAL"
   },
   "codigo": "TEC-0290"
  },
  {
   "slug": "memoria-usb-metalica-maxell-64-gb",
   "titulo": "Memoria USB metálica Maxell 64 GB",
-  "codigo_proveedor": "64GB METAL",
+  "codigo_proveedor": "LJ-918",
   "precio": 68900,
   "precio_antes": null,
   "descuento": null,
@@ -38326,14 +38614,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "64GB METAL"
   },
   "codigo": "TEC-0291"
  },
  {
   "slug": "memoria-usb-otg-maxell-64-gb",
   "titulo": "Memoria USB OTG Maxell 64 GB",
-  "codigo_proveedor": "64GB METAL",
+  "codigo_proveedor": "LJ-919",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -38367,14 +38656,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 94900
+   "pvp_proveedor": 94900,
+   "ref_modelo": "64GB METAL"
   },
   "codigo": "TEC-0292"
  },
  {
   "slug": "lapiz-optico-rs57",
   "titulo": "Lápiz óptico RS57",
-  "codigo_proveedor": "RS57",
+  "codigo_proveedor": "LJ-1104",
   "precio": 74900,
   "precio_antes": null,
   "descuento": null,
@@ -38407,14 +38697,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "RS57"
   },
   "codigo": "TEC-0293"
  },
  {
   "slug": "soporte-multifuncional-giratorio-my-7714",
   "titulo": "Soporte multifuncional giratorio MY-7714",
-  "codigo_proveedor": "MY-7714",
+  "codigo_proveedor": "LJ-81",
   "precio": 62900,
   "precio_antes": null,
   "descuento": null,
@@ -38447,14 +38738,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7714"
   },
   "codigo": "TEC-0294"
  },
  {
   "slug": "linterna-recargable-baihuo-my-7643",
   "titulo": "Linterna recargable Baihuo MY-7643",
-  "codigo_proveedor": "MY-7643",
+  "codigo_proveedor": "LJ-812",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -38487,14 +38779,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7643"
   },
   "codigo": "TEC-0295"
  },
  {
   "slug": "linterna-recargable-cb-c78",
   "titulo": "Linterna recargable CB-C78",
-  "codigo_proveedor": "CB-C78",
+  "codigo_proveedor": "LJ-813",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -38527,14 +38820,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "CB-C78"
   },
   "codigo": "TEC-0296"
  },
  {
   "slug": "linterna-recargable-cb-107-tg",
   "titulo": "Linterna recargable CB-107-TG",
-  "codigo_proveedor": "CB-107-TG",
+  "codigo_proveedor": "LJ-814",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -38567,14 +38861,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "CB-107-TG"
   },
   "codigo": "TEC-0297"
  },
  {
   "slug": "linterna-recargable-cb-g580",
   "titulo": "Linterna recargable CB-G580",
-  "codigo_proveedor": "CB-G580",
+  "codigo_proveedor": "LJ-815",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -38608,14 +38903,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 129900
+   "pvp_proveedor": 129900,
+   "ref_modelo": "CB-G580"
   },
   "codigo": "TEC-0298"
  },
  {
   "slug": "linterna-recargable-bl-902",
   "titulo": "Linterna recargable BL-902",
-  "codigo_proveedor": "BL-902",
+  "codigo_proveedor": "LJ-826",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -38648,14 +38944,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "BL-902"
   },
   "codigo": "TEC-0299"
  },
  {
   "slug": "soporte-para-carro-baihuo-my-7267",
   "titulo": "Soporte para carro Baihuo MY-7267",
-  "codigo_proveedor": "MY-7267",
+  "codigo_proveedor": "LJ-845",
   "precio": 42900,
   "precio_antes": null,
   "descuento": null,
@@ -38688,14 +38985,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7267"
   },
   "codigo": "TEC-0300"
  },
  {
   "slug": "soporte-para-carro-baihuo-my-7414",
   "titulo": "Soporte para carro Baihuo MY-7414",
-  "codigo_proveedor": "MY-7414",
+  "codigo_proveedor": "LJ-868",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -38728,14 +39026,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7414"
   },
   "codigo": "TEC-0301"
  },
  {
   "slug": "soporte-de-tv-con-brazo-tm-p1",
   "titulo": "Soporte de TV con brazo TM-P1",
-  "codigo_proveedor": "TM-P1",
+  "codigo_proveedor": "LJ-925",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -38769,14 +39068,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 79900
+   "pvp_proveedor": 79900,
+   "ref_modelo": "TM-P1"
   },
   "codigo": "TEC-0302"
  },
  {
   "slug": "soporte-de-tv-con-brazo-ae0239",
   "titulo": "Soporte de TV con brazo AE0239",
-  "codigo_proveedor": "AE0239",
+  "codigo_proveedor": "LJ-926",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -38810,14 +39110,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 69900
+   "pvp_proveedor": 69900,
+   "ref_modelo": "AE0239"
   },
   "codigo": "TEC-0303"
  },
  {
   "slug": "soporte-de-tv-con-brazo-ae0236",
   "titulo": "Soporte de TV con brazo AE0236",
-  "codigo_proveedor": "AE0236",
+  "codigo_proveedor": "LJ-927",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -38850,14 +39151,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "AE0236"
   },
   "codigo": "TEC-0304"
  },
  {
   "slug": "soporte-de-tv-con-brazo-x-400",
   "titulo": "Soporte de TV con brazo X-400",
-  "codigo_proveedor": "X-400",
+  "codigo_proveedor": "LJ-930",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -38890,14 +39192,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "X-400"
   },
   "codigo": "TEC-0305"
  },
  {
   "slug": "soporte-fijo-de-tv-ns-32-85",
   "titulo": "Soporte fijo de TV NS-32-85",
-  "codigo_proveedor": "NS-32-85",
+  "codigo_proveedor": "LJ-932",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -38930,14 +39233,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "NS-32-85"
   },
   "codigo": "TEC-0306"
  },
  {
   "slug": "soporte-para-portatil-mk-62",
   "titulo": "Soporte para portátil MK-62",
-  "codigo_proveedor": "MK-62",
+  "codigo_proveedor": "LJ-946",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -38970,14 +39274,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MK-62"
   },
   "codigo": "TEC-0307"
  },
  {
   "slug": "soporte-de-pecho-para-celular-y-camara-5-1b",
   "titulo": "Soporte de pecho para celular y cámara 5-1B",
-  "codigo_proveedor": "5-1B",
+  "codigo_proveedor": "LJ-962",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -39010,14 +39315,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "5-1B"
   },
   "codigo": "TEC-0308"
  },
  {
   "slug": "soporte-para-microfono-sx70",
   "titulo": "Soporte para micrófono SX70",
-  "codigo_proveedor": "SX70",
+  "codigo_proveedor": "LJ-981",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -39050,14 +39356,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "SX70"
   },
   "codigo": "TEC-0311"
  },
  {
   "slug": "soporte-magnetico-para-telefono-my-7940",
   "titulo": "Soporte magnético para teléfono MY-7940",
-  "codigo_proveedor": "MY-7940",
+  "codigo_proveedor": "LJ-983",
   "precio": 59900,
   "precio_antes": null,
   "descuento": null,
@@ -39090,14 +39397,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7940"
   },
   "codigo": "TEC-0312"
  },
  {
   "slug": "camara-de-seguridad-wifi-tc193-ed2d5-xc",
   "titulo": "Cámara de seguridad WiFi TC193-ED2D5-XC",
-  "codigo_proveedor": "TC193-ED2D5-XC",
+  "codigo_proveedor": "LJ-999",
   "precio": 159900,
   "precio_antes": null,
   "descuento": null,
@@ -39130,14 +39438,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "TC193-ED2D5-XC"
   },
   "codigo": "TEC-0313"
  },
  {
   "slug": "camara-de-seguridad-solar-4g-con-luz-yx-ld9s-4g",
   "titulo": "Cámara de seguridad solar 4G con luz YX-LD9S-4G",
-  "codigo_proveedor": "YX-LD9S-4G",
+  "codigo_proveedor": "LJ-1005",
   "precio": 479900,
   "precio_antes": null,
   "descuento": null,
@@ -39171,14 +39480,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 549900
+   "pvp_proveedor": 549900,
+   "ref_modelo": "YX-LD9S-4G"
   },
   "codigo": "TEC-0314"
  },
  {
   "slug": "camara-de-seguridad-solar-4g-yt02-4g",
   "titulo": "Cámara de seguridad solar 4G YT02-4G",
-  "codigo_proveedor": "YT02-4G",
+  "codigo_proveedor": "LJ-1006",
   "precio": 289900,
   "precio_antes": null,
   "descuento": null,
@@ -39212,14 +39522,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 349900
+   "pvp_proveedor": 349900,
+   "ref_modelo": "YT02-4G"
   },
   "codigo": "TEC-0315"
  },
  {
   "slug": "camara-de-seguridad-4g-yw23-4g",
   "titulo": "Cámara de seguridad 4G YW23-4G",
-  "codigo_proveedor": "YW23-4G",
+  "codigo_proveedor": "LJ-1007",
   "precio": 149900,
   "precio_antes": null,
   "descuento": null,
@@ -39253,14 +39564,15 @@
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
    "lote": 2,
-   "pvp_proveedor": 120900
+   "pvp_proveedor": 120900,
+   "ref_modelo": "YW23-4G"
   },
   "codigo": "TEC-0316"
  },
  {
   "slug": "gafas-de-sol-con-camara-s110",
   "titulo": "Gafas de sol con cámara S110",
-  "codigo_proveedor": "S110",
+  "codigo_proveedor": "LJ-1009",
   "precio": 239900,
   "precio_antes": null,
   "descuento": null,
@@ -39293,14 +39605,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "S110"
   },
   "codigo": "TEC-0317"
  },
  {
   "slug": "luz-led-para-celular-my-7474",
   "titulo": "Luz LED para celular MY-7474",
-  "codigo_proveedor": "MY-7474",
+  "codigo_proveedor": "LJ-1043",
   "precio": 39900,
   "precio_antes": null,
   "descuento": null,
@@ -39333,14 +39646,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7474"
   },
   "codigo": "TEC-0318"
  },
  {
   "slug": "luz-led-para-celular-vl60b1",
   "titulo": "Luz LED para celular VL60B1",
-  "codigo_proveedor": "VL60B1",
+  "codigo_proveedor": "LJ-1045",
   "precio": 99900,
   "precio_antes": null,
   "descuento": null,
@@ -39373,14 +39687,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "VL60B1"
   },
   "codigo": "TEC-0319"
  },
  {
   "slug": "luz-led-para-celular-wl-62",
   "titulo": "Luz LED para celular WL-62",
-  "codigo_proveedor": "WL-62",
+  "codigo_proveedor": "LJ-1047",
   "precio": 54900,
   "precio_antes": null,
   "descuento": null,
@@ -39413,14 +39728,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "WL-62"
   },
   "codigo": "TEC-0320"
  },
  {
   "slug": "luz-led-para-celular-m12",
   "titulo": "Luz LED para celular M12",
-  "codigo_proveedor": "M12",
+  "codigo_proveedor": "LJ-1050",
   "precio": 109900,
   "precio_antes": null,
   "descuento": null,
@@ -39453,14 +39769,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "M12"
   },
   "codigo": "TEC-0321"
  },
  {
   "slug": "microfono-de-diadema-para-cabina",
   "titulo": "Micrófono de diadema para cabina",
-  "codigo_proveedor": "AE0176/AE0319",
+  "codigo_proveedor": "LJ-1069",
   "precio": 89900,
   "precio_antes": null,
   "descuento": null,
@@ -39493,14 +39810,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "AE0176/AE0319"
   },
   "codigo": "TEC-0322"
  },
  {
   "slug": "pantalla-carplay-para-moto-q5s",
   "titulo": "Pantalla CarPlay para moto Q5S",
-  "codigo_proveedor": "Q5S",
+  "codigo_proveedor": "LJ-1080",
   "precio": 449900,
   "precio_antes": null,
   "descuento": null,
@@ -39533,14 +39851,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "Q5S"
   },
   "codigo": "TEC-0323"
  },
  {
   "slug": "telon-con-tripode-para-proyector-653-b",
   "titulo": "Telón con trípode para proyector 653-B",
-  "codigo_proveedor": "653-B",
+  "codigo_proveedor": "LJ-1091",
   "precio": 214900,
   "precio_antes": null,
   "descuento": null,
@@ -39573,14 +39892,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "653-B"
   },
   "codigo": "TEC-0324"
  },
  {
   "slug": "adaptador-carplay-gt01wifi",
   "titulo": "Adaptador CarPlay GT01WIFI",
-  "codigo_proveedor": "GT01WIFI",
+  "codigo_proveedor": "LJ-1118",
   "precio": 299900,
   "precio_antes": null,
   "descuento": null,
@@ -39613,14 +39933,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "GT01WIFI"
   },
   "codigo": "TEC-0326"
  },
  {
   "slug": "power-bank-i-1030",
   "titulo": "Power bank I-1030",
-  "codigo_proveedor": "I-1030",
+  "codigo_proveedor": "LJ-58",
   "precio": 129900,
   "precio_antes": null,
   "descuento": null,
@@ -39653,14 +39974,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "I-1030"
   },
   "codigo": "TEC-0327"
  },
  {
   "slug": "cargador-c8006baax4",
   "titulo": "Cargador C8006BAAX4",
-  "codigo_proveedor": "C8006BAAX4",
+  "codigo_proveedor": "LJ-1035",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -39693,14 +40015,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "C8006BAAX4"
   },
   "codigo": "TEC-0328"
  },
  {
   "slug": "parlante-para-computador-892",
   "titulo": "Parlante para computador",
-  "codigo_proveedor": "S1",
+  "codigo_proveedor": "LJ-892",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -39733,14 +40056,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "S1"
   },
   "codigo": "TEC-0329"
  },
  {
   "slug": "mouse-wb110",
   "titulo": "Mouse WB110",
-  "codigo_proveedor": "WB110",
+  "codigo_proveedor": "LJ-511",
   "precio": 44900,
   "precio_antes": null,
   "descuento": null,
@@ -39773,14 +40097,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "WB110"
   },
   "codigo": "TEC-0330"
  },
  {
   "slug": "teclado-genius-star230",
   "titulo": "Teclado Genius STAR230",
-  "codigo_proveedor": "STAR230",
+  "codigo_proveedor": "LJ-595",
   "precio": 51900,
   "precio_antes": null,
   "descuento": null,
@@ -39813,14 +40138,15 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "STAR230"
   },
   "codigo": "TEC-0331"
  },
  {
   "slug": "combo-teclado-y-mouse-my-7083",
   "titulo": "Combo teclado y mouse MY-7083",
-  "codigo_proveedor": "MY-7083",
+  "codigo_proveedor": "LJ-612",
   "precio": 49900,
   "precio_antes": null,
   "descuento": null,
@@ -39853,7 +40179,8 @@
    "precio": "P.V.P. sugerido por el proveedor",
    "imagen": "recortada del catálogo (automática)",
    "descripcion": "provisional: solo nombre",
-   "lote": 2
+   "lote": 2,
+   "ref_modelo": "MY-7083"
   },
   "codigo": "TEC-0332"
  }
