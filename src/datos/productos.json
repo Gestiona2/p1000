@@ -35164,5 +35164,4485 @@
    "descartado_por_domicilio": true
   },
   "codigo": "TEC-0211"
+ },
+ {
+  "slug": "protector-de-voltaje-con-8-salidas-mpc-341",
+  "titulo": "Protector de voltaje con 8 salidas MPC-341",
+  "codigo_proveedor": "MPC-341",
+  "precio": 119900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/protector-de-voltaje-con-8-salidas-mpc-341.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Protector de voltaje con 8 salidas MPC-341. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 26,
+   "precio_mayorista": 73000,
+   "pvp_sugerido": 119900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0212"
+ },
+ {
+  "slug": "protector-de-voltaje-con-4-salidas-mpc-502",
+  "titulo": "Protector de voltaje con 4 salidas MPC-502",
+  "codigo_proveedor": "MPC-502",
+  "precio": 84900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/protector-de-voltaje-con-4-salidas-mpc-502.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Protector de voltaje con 4 salidas MPC-502. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 27,
+   "precio_mayorista": 53000,
+   "pvp_sugerido": 84900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0213"
+ },
+ {
+  "slug": "cargador-lj-107",
+  "titulo": "Cargador LJ-107",
+  "codigo_proveedor": "LJ-107",
+  "precio": 64900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-lj-107.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador LJ-107. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 90,
+   "precio_mayorista": 29000,
+   "pvp_sugerido": 64900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0214"
+ },
+ {
+  "slug": "cargador-lj-111",
+  "titulo": "Cargador LJ-111",
+  "codigo_proveedor": "LJ-111",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-lj-111.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador LJ-111. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 95,
+   "precio_mayorista": 29000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0215"
+ },
+ {
+  "slug": "cargador-p-71",
+  "titulo": "Cargador P-71",
+  "codigo_proveedor": "P-71",
+  "precio": 159900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-p-71.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador P-71. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 346,
+   "precio_mayorista": 115000,
+   "pvp_sugerido": 159900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0216"
+ },
+ {
+  "slug": "cargador-p-73",
+  "titulo": "Cargador P-73",
+  "codigo_proveedor": "P-73",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-p-73.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador P-73. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 354,
+   "precio_mayorista": 22000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0217"
+ },
+ {
+  "slug": "cargador-p-67",
+  "titulo": "Cargador P-67",
+  "codigo_proveedor": "P-67",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-p-67.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador P-67. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 362,
+   "precio_mayorista": 20000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0218"
+ },
+ {
+  "slug": "cargador-p-66",
+  "titulo": "Cargador P-66",
+  "codigo_proveedor": "P-66",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-p-66.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador P-66. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 363,
+   "precio_mayorista": 19000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0219"
+ },
+ {
+  "slug": "cargador-p69",
+  "titulo": "Cargador P69",
+  "codigo_proveedor": "P69",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-p69.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador P69. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 366,
+   "precio_mayorista": 45000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0220"
+ },
+ {
+  "slug": "cargador-p-70",
+  "titulo": "Cargador P-70",
+  "codigo_proveedor": "P-70",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-p-70.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador P-70. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 367,
+   "precio_mayorista": 23000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0221"
+ },
+ {
+  "slug": "cargador-p77",
+  "titulo": "Cargador P77",
+  "codigo_proveedor": "P77",
+  "precio": 69900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-p77.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador P77. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 368,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 69900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0222"
+ },
+ {
+  "slug": "cargador-a03",
+  "titulo": "Cargador A03",
+  "codigo_proveedor": "A03",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-a03.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador A03. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 386,
+   "precio_mayorista": 40000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0223"
+ },
+ {
+  "slug": "cargador-c971",
+  "titulo": "Cargador C971",
+  "codigo_proveedor": "C971",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-c971.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador C971. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 388,
+   "precio_mayorista": 18000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0224"
+ },
+ {
+  "slug": "cargador-c968",
+  "titulo": "Cargador C968",
+  "codigo_proveedor": "C968",
+  "precio": 59000,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-c968.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador C968. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 390,
+   "precio_mayorista": 35000,
+   "pvp_sugerido": 59000,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0225"
+ },
+ {
+  "slug": "cargador-c969",
+  "titulo": "Cargador C969",
+  "codigo_proveedor": "C969",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-c969.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador C969. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 391,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0226"
+ },
+ {
+  "slug": "cargador-c967",
+  "titulo": "Cargador C967",
+  "codigo_proveedor": "C967",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-c967.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador C967. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 393,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0227"
+ },
+ {
+  "slug": "cargador-c960s",
+  "titulo": "Cargador C960S",
+  "codigo_proveedor": "C960S",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-c960s.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador C960S. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 394,
+   "precio_mayorista": 22000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0228"
+ },
+ {
+  "slug": "audifonos-l36",
+  "titulo": "Audífonos L36",
+  "codigo_proveedor": "L36",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "audifonos"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/audifonos-l36.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Audífonos L36. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 470,
+   "precio_mayorista": 35000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0229"
+ },
+ {
+  "slug": "power-bank-v01",
+  "titulo": "Power bank V01",
+  "codigo_proveedor": "V01",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/power-bank-v01.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Power bank V01. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 473,
+   "precio_mayorista": 25000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0230"
+ },
+ {
+  "slug": "power-bank-v02",
+  "titulo": "Power bank V02",
+  "codigo_proveedor": "V02",
+  "precio": 49900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/power-bank-v02.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Power bank V02. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 474,
+   "precio_mayorista": 25000,
+   "pvp_sugerido": 49900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0231"
+ },
+ {
+  "slug": "power-bank-v16",
+  "titulo": "Power bank V16",
+  "codigo_proveedor": "V16",
+  "precio": 129900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/power-bank-v16.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Power bank V16. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 479,
+   "precio_mayorista": 65000,
+   "pvp_sugerido": 129900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0232"
+ },
+ {
+  "slug": "power-bank-pzx-v26",
+  "titulo": "Power bank Pzx V26",
+  "codigo_proveedor": "V26",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": "Pzx",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/power-bank-pzx-v26.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Power bank Pzx V26. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 480,
+   "precio_mayorista": 45000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0233"
+ },
+ {
+  "slug": "power-bank-ramitech-ram-sl111",
+  "titulo": "Power bank Ramitech RAM-SL111",
+  "codigo_proveedor": "RAM-SL111",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": "Ramitech",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/power-bank-ramitech-ram-sl111.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Power bank Ramitech RAM-SL111. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 485,
+   "precio_mayorista": 27000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0234"
+ },
+ {
+  "slug": "power-bank-niatec-30-000-mah",
+  "titulo": "Power bank Niatec 30.000 mAh",
+  "codigo_proveedor": "NIATEC",
+  "precio": 129900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/power-bank-niatec-30-000-mah.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Power bank Niatec 30.000 mAh. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 486,
+   "precio_mayorista": 89000,
+   "pvp_sugerido": 129900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0235"
+ },
+ {
+  "slug": "power-bank-ramitech-ram-pd05",
+  "titulo": "Power bank Ramitech RAM-PD05",
+  "codigo_proveedor": "RAM-PD05",
+  "precio": 64900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": "Ramitech",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/power-bank-ramitech-ram-pd05.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Power bank Ramitech RAM-PD05. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 487,
+   "precio_mayorista": 39000,
+   "pvp_sugerido": 64900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0236"
+ },
+ {
+  "slug": "soporte-para-carro-c970",
+  "titulo": "Soporte para carro C970",
+  "codigo_proveedor": "C970",
+  "precio": 69900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "carro"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-para-carro-c970.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte para carro C970. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 491,
+   "precio_mayorista": 45000,
+   "pvp_sugerido": 69900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0237"
+ },
+ {
+  "slug": "cargador-my-7273",
+  "titulo": "Cargador MY-7273",
+  "codigo_proveedor": "MY-7273",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-my-7273.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador MY-7273. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 870,
+   "precio_mayorista": 28000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0238"
+ },
+ {
+  "slug": "cargador",
+  "titulo": "Cargador",
+  "codigo_proveedor": "C8006B MIXTO",
+  "precio": 49900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1034,
+   "precio_mayorista": 29000,
+   "pvp_sugerido": 49900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0239"
+ },
+ {
+  "slug": "cargador-c8005bn9v",
+  "titulo": "Cargador C8005BN9V",
+  "codigo_proveedor": "C8005BN9V",
+  "precio": 49900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-c8005bn9v.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador C8005BN9V. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1036,
+   "precio_mayorista": 25000,
+   "pvp_sugerido": 49900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0240"
+ },
+ {
+  "slug": "cargador-beston-c8001bn2700x4",
+  "titulo": "Cargador Beston C8001BN2700X4",
+  "codigo_proveedor": "C8001BN2700X4",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "cargadores"
+  ],
+  "marca": "Beston",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cargador-beston-c8001bn2700x4.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cargador Beston C8001BN2700X4. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1038,
+   "precio_mayorista": 38000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0241"
+ },
+ {
+  "slug": "barra-de-sonido-elite-80",
+  "titulo": "Barra de sonido ELITE-80",
+  "codigo_proveedor": "ELITE-80",
+  "precio": 349900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/barra-de-sonido-elite-80.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Barra de sonido ELITE-80. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 38,
+   "precio_mayorista": 280000,
+   "pvp_sugerido": 349900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0242"
+ },
+ {
+  "slug": "cabina-de-sonido-sonivox-vs-ss305",
+  "titulo": "Cabina de sonido Sonivox VS-SS305",
+  "codigo_proveedor": "VS-SS305",
+  "precio": 549900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": "Sonivox",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cabina-de-sonido-sonivox-vs-ss305.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cabina de sonido Sonivox VS-SS305. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 684,
+   "precio_mayorista": 440000,
+   "pvp_sugerido": 549900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0243"
+ },
+ {
+  "slug": "cabina-de-sonido-ps1pro",
+  "titulo": "Cabina de sonido PS1PRO",
+  "codigo_proveedor": "PS1PRO",
+  "precio": 329900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/cabina-de-sonido-ps1pro.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cabina de sonido PS1PRO. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 690,
+   "precio_mayorista": 240000,
+   "pvp_sugerido": 329900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0244"
+ },
+ {
+  "slug": "radio-portatil-sonivox-vs-r118",
+  "titulo": "Radio portátil Sonivox VS-R118",
+  "codigo_proveedor": "VS-R118",
+  "precio": 55900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": "Sonivox",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/radio-portatil-sonivox-vs-r118.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Radio portátil Sonivox VS-R118. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 722,
+   "precio_mayorista": 36000,
+   "pvp_sugerido": 55900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0245"
+ },
+ {
+  "slug": "radio-portatil-con-mp3-vs-r116",
+  "titulo": "Radio portátil con MP3 VS-R116",
+  "codigo_proveedor": "VS-R116",
+  "precio": 87900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/radio-portatil-con-mp3-vs-r116.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Radio portátil con MP3 VS-R116. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 723,
+   "precio_mayorista": 47000,
+   "pvp_sugerido": 87900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0246"
+ },
+ {
+  "slug": "radio-portatil-bp-p131s",
+  "titulo": "Radio portátil BP-P131S",
+  "codigo_proveedor": "BP-P131S",
+  "precio": 109000,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/radio-portatil-bp-p131s.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Radio portátil BP-P131S. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 725,
+   "precio_mayorista": 80000,
+   "pvp_sugerido": 109000,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0247"
+ },
+ {
+  "slug": "radio-portatil-ktf-1489s",
+  "titulo": "Radio portátil KTF-1489S",
+  "codigo_proveedor": "KTF-1489S",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/radio-portatil-ktf-1489s.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Radio portátil KTF-1489S. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 735,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0248"
+ },
+ {
+  "slug": "radio-portatil-ktf-1715",
+  "titulo": "Radio portátil KTF-1715",
+  "codigo_proveedor": "KTF-1715",
+  "precio": 64900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/radio-portatil-ktf-1715.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Radio portátil KTF-1715. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 736,
+   "precio_mayorista": 33000,
+   "pvp_sugerido": 64900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0249"
+ },
+ {
+  "slug": "radio-portatil-con-usb-bp-r021usb",
+  "titulo": "Radio portátil con USB BP-R021USB",
+  "codigo_proveedor": "BP-R021USB",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/radio-portatil-con-usb-bp-r021usb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Radio portátil con USB BP-R021USB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 737,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0250"
+ },
+ {
+  "slug": "radio-portatil-r-69bt",
+  "titulo": "Radio portátil R-69BT",
+  "codigo_proveedor": "R-69BT",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/radio-portatil-r-69bt.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Radio portátil R-69BT. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 738,
+   "precio_mayorista": 27000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0251"
+ },
+ {
+  "slug": "parlante-para-computador",
+  "titulo": "Parlante para computador",
+  "codigo_proveedor": "S2",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/parlante-para-computador.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Parlante para computador. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 893,
+   "precio_mayorista": 35000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0252"
+ },
+ {
+  "slug": "parlante-para-computador-894",
+  "titulo": "Parlante para computador",
+  "codigo_proveedor": "S3",
+  "precio": 49900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/parlante-para-computador-894.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Parlante para computador. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 894,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 49900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0253"
+ },
+ {
+  "slug": "parlante-genius-sp-u125",
+  "titulo": "Parlante Genius SP-U125",
+  "codigo_proveedor": "SP-U125",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": "Genius",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/parlante-genius-sp-u125.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Parlante Genius SP-U125. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 903,
+   "precio_mayorista": 33000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0254"
+ },
+ {
+  "slug": "control-inalambrico-para-ps4",
+  "titulo": "Control inalámbrico para PS4",
+  "codigo_proveedor": "PS4",
+  "precio": 74900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/control-inalambrico-para-ps4.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Control inalámbrico para PS4. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 20,
+   "precio_mayorista": 43000,
+   "pvp_sugerido": 74900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0255"
+ },
+ {
+  "slug": "mouse-jr322",
+  "titulo": "Mouse JR322",
+  "codigo_proveedor": "JR322",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-jr322.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse JR322. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 514,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0256"
+ },
+ {
+  "slug": "mouse-jr321",
+  "titulo": "Mouse JR321",
+  "codigo_proveedor": "JR321",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-jr321.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse JR321. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 515,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0257"
+ },
+ {
+  "slug": "mouse-xp-15",
+  "titulo": "Mouse XP-15",
+  "codigo_proveedor": "XP-15",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-xp-15.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse XP-15. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 519,
+   "precio_mayorista": 22000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0258"
+ },
+ {
+  "slug": "mouse-xp-10",
+  "titulo": "Mouse XP-10",
+  "codigo_proveedor": "XP-10",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-xp-10.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse XP-10. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 521,
+   "precio_mayorista": 20000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0259"
+ },
+ {
+  "slug": "mouse-nx-7125",
+  "titulo": "Mouse NX-7125",
+  "codigo_proveedor": "NX-7125",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-nx-7125.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse NX-7125. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 529,
+   "precio_mayorista": 38000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0260"
+ },
+ {
+  "slug": "mouse-genius",
+  "titulo": "Mouse Genius",
+  "codigo_proveedor": "ERGO 8250S",
+  "precio": 99900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Genius",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-genius.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse Genius. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 533,
+   "precio_mayorista": 62000,
+   "pvp_sugerido": 99900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0261"
+ },
+ {
+  "slug": "mouse-genius-nx-7000se",
+  "titulo": "Mouse Genius NX-7000SE",
+  "codigo_proveedor": "NX-7000SE",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Genius",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-genius-nx-7000se.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse Genius NX-7000SE. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 537,
+   "precio_mayorista": 28000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0262"
+ },
+ {
+  "slug": "mouse-genius-nx-7123",
+  "titulo": "Mouse Genius NX-7123",
+  "codigo_proveedor": "NX-7123",
+  "precio": 57900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Genius",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-genius-nx-7123.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse Genius NX-7123. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 540,
+   "precio_mayorista": 34000,
+   "pvp_sugerido": 57900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0263"
+ },
+ {
+  "slug": "mouse-genius-nx-7010",
+  "titulo": "Mouse Genius NX-7010",
+  "codigo_proveedor": "NX-7010",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Genius",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-genius-nx-7010.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse Genius NX-7010. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 541,
+   "precio_mayorista": 37000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0264"
+ },
+ {
+  "slug": "mouse",
+  "titulo": "Mouse",
+  "codigo_proveedor": "D5",
+  "precio": 64900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 547,
+   "precio_mayorista": 29000,
+   "pvp_sugerido": 64900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0265"
+ },
+ {
+  "slug": "teclado-jk540",
+  "titulo": "Teclado JK540",
+  "codigo_proveedor": "JK540",
+  "precio": 99900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-jk540.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado JK540. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 557,
+   "precio_mayorista": 58000,
+   "pvp_sugerido": 99900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0266"
+ },
+ {
+  "slug": "mouse-jertech-gp10",
+  "titulo": "Mouse Jertech GP10",
+  "codigo_proveedor": "GP10",
+  "precio": 64900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Jertech",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-jertech-gp10.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse Jertech GP10. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 559,
+   "precio_mayorista": 34000,
+   "pvp_sugerido": 64900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0267"
+ },
+ {
+  "slug": "combo-teclado-y-mouse-jertech-km400",
+  "titulo": "Combo teclado y mouse Jertech KM400",
+  "codigo_proveedor": "KM400",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Jertech",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/combo-teclado-y-mouse-jertech-km400.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Combo teclado y mouse Jertech KM400. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 574,
+   "precio_mayorista": 40000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0268"
+ },
+ {
+  "slug": "teclado-b033",
+  "titulo": "Teclado B033",
+  "codigo_proveedor": "B033",
+  "precio": 84900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-b033.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado B033. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 575,
+   "precio_mayorista": 60000,
+   "pvp_sugerido": 84900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0269"
+ },
+ {
+  "slug": "teclado-rt-mwk02",
+  "titulo": "Teclado RT-MWK02",
+  "codigo_proveedor": "RT-MWK02",
+  "precio": 84900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-rt-mwk02.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado RT-MWK02. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 576,
+   "precio_mayorista": 60000,
+   "pvp_sugerido": 84900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0270"
+ },
+ {
+  "slug": "teclado-k339",
+  "titulo": "Teclado K339",
+  "codigo_proveedor": "K339",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-k339.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado K339. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 577,
+   "precio_mayorista": 20000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0271"
+ },
+ {
+  "slug": "teclado-kbt231",
+  "titulo": "Teclado KBT231",
+  "codigo_proveedor": "KBT231",
+  "precio": 99900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-kbt231.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado KBT231. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 578,
+   "precio_mayorista": 75000,
+   "pvp_sugerido": 99900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0272"
+ },
+ {
+  "slug": "combo-teclado-y-mouse-km500",
+  "titulo": "Combo teclado y mouse KM500",
+  "codigo_proveedor": "KM500",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/combo-teclado-y-mouse-km500.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Combo teclado y mouse KM500. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 579,
+   "precio_mayorista": 41000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0273"
+ },
+ {
+  "slug": "teclado",
+  "titulo": "Teclado",
+  "codigo_proveedor": "ERGO KB-700",
+  "precio": 149900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 590,
+   "precio_mayorista": 96000,
+   "pvp_sugerido": 149900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0274"
+ },
+ {
+  "slug": "teclado-kb-116",
+  "titulo": "Teclado KB-116",
+  "codigo_proveedor": "KB-116",
+  "precio": 49900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-kb-116.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado KB-116. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 591,
+   "precio_mayorista": 30000,
+   "pvp_sugerido": 49900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0275"
+ },
+ {
+  "slug": "teclado-kb-7200",
+  "titulo": "Teclado KB-7200",
+  "codigo_proveedor": "KB-7200",
+  "precio": 79900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-kb-7200.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado KB-7200. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 592,
+   "precio_mayorista": 47000,
+   "pvp_sugerido": 79900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0276"
+ },
+ {
+  "slug": "teclado-593",
+  "titulo": "Teclado",
+  "codigo_proveedor": "STAR 126",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/teclado-593.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Teclado. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 593,
+   "precio_mayorista": 35000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0277"
+ },
+ {
+  "slug": "combo-teclado-y-mouse-km-100se",
+  "titulo": "Combo teclado y mouse KM-100SE",
+  "codigo_proveedor": "KM-100SE",
+  "precio": 79900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/combo-teclado-y-mouse-km-100se.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Combo teclado y mouse KM-100SE. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 599,
+   "precio_mayorista": 42000,
+   "pvp_sugerido": 79900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0278"
+ },
+ {
+  "slug": "combo-teclado-y-mouse-km-160",
+  "titulo": "Combo teclado y mouse KM-160",
+  "codigo_proveedor": "KM-160",
+  "precio": 64900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/combo-teclado-y-mouse-km-160.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Combo teclado y mouse KM-160. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 601,
+   "precio_mayorista": 45000,
+   "pvp_sugerido": 64900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0279"
+ },
+ {
+  "slug": "combo-teclado-y-mouse-k908",
+  "titulo": "Combo teclado y mouse K908",
+  "codigo_proveedor": "K908",
+  "precio": 64900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/combo-teclado-y-mouse-k908.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Combo teclado y mouse K908. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 606,
+   "precio_mayorista": 37000,
+   "pvp_sugerido": 64900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0280"
+ },
+ {
+  "slug": "audifonos-genius-hs-400a",
+  "titulo": "Audífonos Genius HS-400A",
+  "codigo_proveedor": "HS-400A",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "audifonos"
+  ],
+  "marca": "Genius",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/audifonos-genius-hs-400a.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Audífonos Genius HS-400A. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 619,
+   "precio_mayorista": 40000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0281"
+ },
+ {
+  "slug": "audifonos",
+  "titulo": "Audífonos",
+  "codigo_proveedor": "H-MIC",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "audifonos"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/audifonos.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Audífonos. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 622,
+   "precio_mayorista": 58000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0282"
+ },
+ {
+  "slug": "audifonos-ram-a65",
+  "titulo": "Audífonos RAM-A65",
+  "codigo_proveedor": "RAM-A65",
+  "precio": 49900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "audifonos"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/audifonos-ram-a65.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Audífonos RAM-A65. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 623,
+   "precio_mayorista": 26000,
+   "pvp_sugerido": 49900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0283"
+ },
+ {
+  "slug": "mouse-gms-x6",
+  "titulo": "Mouse GMS-X6",
+  "codigo_proveedor": "GMS-X6",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/mouse-gms-x6.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Mouse GMS-X6. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 888,
+   "precio_mayorista": 50000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0284"
+ },
+ {
+  "slug": "memoria-micro-sd-maxell-64-gb",
+  "titulo": "Memoria micro SD Maxell 64 GB",
+  "codigo_proveedor": "MICRO 64 GB",
+  "precio": 74900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-micro-sd-maxell-64-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria micro SD Maxell 64 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 908,
+   "precio_mayorista": 43000,
+   "pvp_sugerido": 74900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0285"
+ },
+ {
+  "slug": "memoria-micro-sd-maxell-32-gb",
+  "titulo": "Memoria micro SD Maxell 32 GB",
+  "codigo_proveedor": "MICRO 32 GB",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-micro-sd-maxell-32-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria micro SD Maxell 32 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 909,
+   "precio_mayorista": 36000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0286"
+ },
+ {
+  "slug": "memoria-usb-maxell-128-gb",
+  "titulo": "Memoria USB Maxell 128 GB",
+  "codigo_proveedor": "USB 128 GB",
+  "precio": 129900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-usb-maxell-128-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria USB Maxell 128 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 912,
+   "precio_mayorista": 85000,
+   "pvp_sugerido": 129900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0287"
+ },
+ {
+  "slug": "memoria-usb-maxell-16-gb",
+  "titulo": "Memoria USB Maxell 16 GB",
+  "codigo_proveedor": "USB 16 GB",
+  "precio": 43900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-usb-maxell-16-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria USB Maxell 16 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 913,
+   "precio_mayorista": 22000,
+   "pvp_sugerido": 43900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0288"
+ },
+ {
+  "slug": "memoria-usb-maxell-64-gb",
+  "titulo": "Memoria USB Maxell 64 GB",
+  "codigo_proveedor": "64 GB",
+  "precio": 74900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-usb-maxell-64-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria USB Maxell 64 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 916,
+   "precio_mayorista": 56000,
+   "pvp_sugerido": 74900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0289"
+ },
+ {
+  "slug": "memoria-usb-metalica-maxell-32-gb",
+  "titulo": "Memoria USB metálica Maxell 32 GB",
+  "codigo_proveedor": "32GB METAL",
+  "precio": 52900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-usb-metalica-maxell-32-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria USB metálica Maxell 32 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 917,
+   "precio_mayorista": 36000,
+   "pvp_sugerido": 52900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0290"
+ },
+ {
+  "slug": "memoria-usb-metalica-maxell-64-gb",
+  "titulo": "Memoria USB metálica Maxell 64 GB",
+  "codigo_proveedor": "64GB METAL",
+  "precio": 68900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-usb-metalica-maxell-64-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria USB metálica Maxell 64 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 918,
+   "precio_mayorista": 48000,
+   "pvp_sugerido": 68900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0291"
+ },
+ {
+  "slug": "memoria-usb-otg-maxell-64-gb",
+  "titulo": "Memoria USB OTG Maxell 64 GB",
+  "codigo_proveedor": "64GB METAL",
+  "precio": 94900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": "Maxell",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/memoria-usb-otg-maxell-64-gb.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Memoria USB OTG Maxell 64 GB. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 919,
+   "precio_mayorista": 76000,
+   "pvp_sugerido": 94900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0292"
+ },
+ {
+  "slug": "lapiz-optico-rs57",
+  "titulo": "Lápiz óptico RS57",
+  "codigo_proveedor": "RS57",
+  "precio": 74900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "computador"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/lapiz-optico-rs57.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Lápiz óptico RS57. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1104,
+   "precio_mayorista": 45000,
+   "pvp_sugerido": 74900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0293"
+ },
+ {
+  "slug": "soporte-multifuncional-giratorio-my-7714",
+  "titulo": "Soporte multifuncional giratorio MY-7714",
+  "codigo_proveedor": "MY-7714",
+  "precio": 62900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-multifuncional-giratorio-my-7714.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte multifuncional giratorio MY-7714. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 81,
+   "precio_mayorista": 42000,
+   "pvp_sugerido": 62900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0294"
+ },
+ {
+  "slug": "linterna-recargable-baihuo-my-7643",
+  "titulo": "Linterna recargable Baihuo MY-7643",
+  "codigo_proveedor": "MY-7643",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": "Baihuo",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/linterna-recargable-baihuo-my-7643.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Linterna recargable Baihuo MY-7643. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 812,
+   "precio_mayorista": 65000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0295"
+ },
+ {
+  "slug": "linterna-recargable-cb-c78",
+  "titulo": "Linterna recargable CB-C78",
+  "codigo_proveedor": "CB-C78",
+  "precio": 99900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/linterna-recargable-cb-c78.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Linterna recargable CB-C78. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 813,
+   "precio_mayorista": 62000,
+   "pvp_sugerido": 99900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0296"
+ },
+ {
+  "slug": "linterna-recargable-cb-107-tg",
+  "titulo": "Linterna recargable CB-107-TG",
+  "codigo_proveedor": "CB-107-TG",
+  "precio": 99900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/linterna-recargable-cb-107-tg.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Linterna recargable CB-107-TG. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 814,
+   "precio_mayorista": 62000,
+   "pvp_sugerido": 99900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0297"
+ },
+ {
+  "slug": "linterna-recargable-cb-g580",
+  "titulo": "Linterna recargable CB-G580",
+  "codigo_proveedor": "CB-G580",
+  "precio": 129900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/linterna-recargable-cb-g580.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Linterna recargable CB-G580. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 815,
+   "precio_mayorista": 93000,
+   "pvp_sugerido": 129900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0298"
+ },
+ {
+  "slug": "linterna-recargable-bl-902",
+  "titulo": "Linterna recargable BL-902",
+  "codigo_proveedor": "BL-902",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/linterna-recargable-bl-902.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Linterna recargable BL-902. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 826,
+   "precio_mayorista": 23000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0299"
+ },
+ {
+  "slug": "soporte-para-carro-baihuo-my-7267",
+  "titulo": "Soporte para carro Baihuo MY-7267",
+  "codigo_proveedor": "MY-7267",
+  "precio": 42900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "carro"
+  ],
+  "marca": "Baihuo",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-para-carro-baihuo-my-7267.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte para carro Baihuo MY-7267. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 845,
+   "precio_mayorista": 24000,
+   "pvp_sugerido": 42900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0300"
+ },
+ {
+  "slug": "soporte-para-carro-baihuo-my-7414",
+  "titulo": "Soporte para carro Baihuo MY-7414",
+  "codigo_proveedor": "MY-7414",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "carro"
+  ],
+  "marca": "Baihuo",
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-para-carro-baihuo-my-7414.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte para carro Baihuo MY-7414. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 868,
+   "precio_mayorista": 22000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0301"
+ },
+ {
+  "slug": "soporte-de-tv-con-brazo-tm-p1",
+  "titulo": "Soporte de TV con brazo TM-P1",
+  "codigo_proveedor": "TM-P1",
+  "precio": 79900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-de-tv-con-brazo-tm-p1.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte de TV con brazo TM-P1. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 925,
+   "precio_mayorista": 45000,
+   "pvp_sugerido": 79900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0302"
+ },
+ {
+  "slug": "soporte-de-tv-con-brazo-ae0239",
+  "titulo": "Soporte de TV con brazo AE0239",
+  "codigo_proveedor": "AE0239",
+  "precio": 69900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-de-tv-con-brazo-ae0239.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte de TV con brazo AE0239. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 926,
+   "precio_mayorista": 37000,
+   "pvp_sugerido": 69900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0303"
+ },
+ {
+  "slug": "soporte-de-tv-con-brazo-ae0236",
+  "titulo": "Soporte de TV con brazo AE0236",
+  "codigo_proveedor": "AE0236",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-de-tv-con-brazo-ae0236.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte de TV con brazo AE0236. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 927,
+   "precio_mayorista": 29000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0304"
+ },
+ {
+  "slug": "soporte-de-tv-con-brazo-x-400",
+  "titulo": "Soporte de TV con brazo X-400",
+  "codigo_proveedor": "X-400",
+  "precio": 49900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-de-tv-con-brazo-x-400.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte de TV con brazo X-400. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 930,
+   "precio_mayorista": 25000,
+   "pvp_sugerido": 49900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0305"
+ },
+ {
+  "slug": "soporte-fijo-de-tv-ns-32-85",
+  "titulo": "Soporte fijo de TV NS-32-85",
+  "codigo_proveedor": "NS-32-85",
+  "precio": 44900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-fijo-de-tv-ns-32-85.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte fijo de TV NS-32-85. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 932,
+   "precio_mayorista": 23000,
+   "pvp_sugerido": 44900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0306"
+ },
+ {
+  "slug": "soporte-para-portatil-mk-62",
+  "titulo": "Soporte para portátil MK-62",
+  "codigo_proveedor": "MK-62",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-para-portatil-mk-62.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte para portátil MK-62. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 946,
+   "precio_mayorista": 33000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0307"
+ },
+ {
+  "slug": "soporte-de-pecho-para-celular-y-camara-5-1b",
+  "titulo": "Soporte de pecho para celular y cámara 5-1B",
+  "codigo_proveedor": "5-1B",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "camaras"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-de-pecho-para-celular-y-camara-5-1b.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte de pecho para celular y cámara 5-1B. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 962,
+   "precio_mayorista": 15000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0308"
+ },
+ {
+  "slug": "soporte-para-microfono-sx70",
+  "titulo": "Soporte para micrófono SX70",
+  "codigo_proveedor": "SX70",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "microfonos"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-para-microfono-sx70.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte para micrófono SX70. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 981,
+   "precio_mayorista": 25000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0311"
+ },
+ {
+  "slug": "soporte-magnetico-para-telefono-my-7940",
+  "titulo": "Soporte magnético para teléfono MY-7940",
+  "codigo_proveedor": "MY-7940",
+  "precio": 59900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/soporte-magnetico-para-telefono-my-7940.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Soporte magnético para teléfono MY-7940. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 983,
+   "precio_mayorista": 42000,
+   "pvp_sugerido": 59900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0312"
+ },
+ {
+  "slug": "camara-de-seguridad-wifi-tc193-ed2d5-xc",
+  "titulo": "Cámara de seguridad WiFi TC193-ED2D5-XC",
+  "codigo_proveedor": "TC193-ED2D5-XC",
+  "precio": 159900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "camaras"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/camara-de-seguridad-wifi-tc193-ed2d5-xc.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cámara de seguridad WiFi TC193-ED2D5-XC. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 999,
+   "precio_mayorista": 95000,
+   "pvp_sugerido": 159900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0313"
+ },
+ {
+  "slug": "camara-de-seguridad-solar-4g-con-luz-yx-ld9s-4g",
+  "titulo": "Cámara de seguridad solar 4G con luz YX-LD9S-4G",
+  "codigo_proveedor": "YX-LD9S-4G",
+  "precio": 549900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "camaras"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/camara-de-seguridad-solar-4g-con-luz-yx-ld9s-4g.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cámara de seguridad solar 4G con luz YX-LD9S-4G. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1005,
+   "precio_mayorista": 420000,
+   "pvp_sugerido": 549900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0314"
+ },
+ {
+  "slug": "camara-de-seguridad-solar-4g-yt02-4g",
+  "titulo": "Cámara de seguridad solar 4G YT02-4G",
+  "codigo_proveedor": "YT02-4G",
+  "precio": 349900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "camaras"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/camara-de-seguridad-solar-4g-yt02-4g.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cámara de seguridad solar 4G YT02-4G. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1006,
+   "precio_mayorista": 185000,
+   "pvp_sugerido": 349900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0315"
+ },
+ {
+  "slug": "camara-de-seguridad-4g-yw23-4g",
+  "titulo": "Cámara de seguridad 4G YW23-4G",
+  "codigo_proveedor": "YW23-4G",
+  "precio": 120900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "camaras"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/camara-de-seguridad-4g-yw23-4g.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Cámara de seguridad 4G YW23-4G. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1007,
+   "precio_mayorista": 105000,
+   "pvp_sugerido": 120900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0316"
+ },
+ {
+  "slug": "gafas-de-sol-con-camara-s110",
+  "titulo": "Gafas de sol con cámara S110",
+  "codigo_proveedor": "S110",
+  "precio": 239900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "camaras"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/gafas-de-sol-con-camara-s110.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Gafas de sol con cámara S110. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1009,
+   "precio_mayorista": 195000,
+   "pvp_sugerido": 239900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0317"
+ },
+ {
+  "slug": "luz-led-para-celular-my-7474",
+  "titulo": "Luz LED para celular MY-7474",
+  "codigo_proveedor": "MY-7474",
+  "precio": 39900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/luz-led-para-celular-my-7474.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Luz LED para celular MY-7474. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1043,
+   "precio_mayorista": 20000,
+   "pvp_sugerido": 39900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0318"
+ },
+ {
+  "slug": "luz-led-para-celular-vl60b1",
+  "titulo": "Luz LED para celular VL60B1",
+  "codigo_proveedor": "VL60B1",
+  "precio": 99900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/luz-led-para-celular-vl60b1.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Luz LED para celular VL60B1. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1045,
+   "precio_mayorista": 50000,
+   "pvp_sugerido": 99900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0319"
+ },
+ {
+  "slug": "luz-led-para-celular-wl-62",
+  "titulo": "Luz LED para celular WL-62",
+  "codigo_proveedor": "WL-62",
+  "precio": 54900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/luz-led-para-celular-wl-62.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Luz LED para celular WL-62. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1047,
+   "precio_mayorista": 28000,
+   "pvp_sugerido": 54900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0320"
+ },
+ {
+  "slug": "luz-led-para-celular-m12",
+  "titulo": "Luz LED para celular M12",
+  "codigo_proveedor": "M12",
+  "precio": 109900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "luces-y-ventiladores"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/luz-led-para-celular-m12.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Luz LED para celular M12. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1050,
+   "precio_mayorista": 50000,
+   "pvp_sugerido": 109900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0321"
+ },
+ {
+  "slug": "microfono-de-diadema-para-cabina",
+  "titulo": "Micrófono de diadema para cabina",
+  "codigo_proveedor": "AE0176/AE0319",
+  "precio": 89900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "parlantes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/microfono-de-diadema-para-cabina.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Micrófono de diadema para cabina. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1069,
+   "precio_mayorista": 50000,
+   "pvp_sugerido": 89900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0322"
+ },
+ {
+  "slug": "pantalla-carplay-para-moto-q5s",
+  "titulo": "Pantalla CarPlay para moto Q5S",
+  "codigo_proveedor": "Q5S",
+  "precio": 449900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "carro"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/pantalla-carplay-para-moto-q5s.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Pantalla CarPlay para moto Q5S. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1080,
+   "precio_mayorista": 365000,
+   "pvp_sugerido": 449900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0323"
+ },
+ {
+  "slug": "telon-con-tripode-para-proyector-653-b",
+  "titulo": "Telón con trípode para proyector 653-B",
+  "codigo_proveedor": "653-B",
+  "precio": 214900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "soportes-y-tripodes"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/telon-con-tripode-para-proyector-653-b.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Telón con trípode para proyector 653-B. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1091,
+   "precio_mayorista": 185000,
+   "pvp_sugerido": 214900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0324"
+ },
+ {
+  "slug": "adaptador-carplay-gt01wifi",
+  "titulo": "Adaptador CarPlay GT01WIFI",
+  "codigo_proveedor": "GT01WIFI",
+  "precio": 299900,
+  "precio_antes": null,
+  "descuento": null,
+  "categoria": "tecnologia",
+  "categorias": [],
+  "subcategorias": [
+   "carro"
+  ],
+  "marca": null,
+  "color": null,
+  "colores": [],
+  "modelo": null,
+  "material": null,
+  "tallas": [],
+  "stock": true,
+  "destacado": false,
+  "promo_flash": false,
+  "promo_flash_vence": null,
+  "promo_flash_donde": null,
+  "imagenes": [
+   "/img/productos/tecnologia/adaptador-carplay-gt01wifi.webp"
+  ],
+  "caracteristicas": [],
+  "descripcion": "Adaptador CarPlay GT01WIFI. Consulta colores, modelos y disponibilidad por WhatsApp.",
+  "origen": {
+   "fuente": "catalogo-lj-mayorista-2026-12-07",
+   "pagina_pdf": 1118,
+   "precio_mayorista": 250000,
+   "pvp_sugerido": 299900,
+   "precio": "P.V.P. sugerido por el proveedor",
+   "imagen": "recortada del catálogo (automática)",
+   "descripcion": "provisional: solo nombre",
+   "lote": 2
+  },
+  "codigo": "TEC-0326"
  }
 ]

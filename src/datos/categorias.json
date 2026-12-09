@@ -366,6 +366,11 @@
     "slug": "carro",
     "nombre": "Carro",
     "grupo": "Tipo"
+   },
+   {
+    "slug": "computador",
+    "nombre": "Computador y gamer",
+    "grupo": "Tipo"
    }
   ]
  }
